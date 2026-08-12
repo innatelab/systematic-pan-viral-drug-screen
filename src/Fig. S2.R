@@ -8,8 +8,11 @@ library(UpSetR)
 library(dplyr)
 library(tidyverse)
 
+project_root <- if (dir.exists(file.path("data"))) "." else if (dir.exists(file.path("..", "data"))) ".." else "."
+data_dir <- file.path(project_root, "data")
+
 #Load z-scoring data
-drug_zscore <- read.csv("V:/37 Alexander H/0_Publication/Source data/Fig1&FigS1/20260125_drug_zscore_AH_autofl_VSV_SFV_YFV_removed.csv")
+drug_zscore <- read.csv(file.path(data_dir, "20260125_drug_zscore_AH_autofl_VSV_SFV_YFV_removed.csv"))
 
 #Create a Hit column
 drug_zscore_hits <- drug_zscore %>% 

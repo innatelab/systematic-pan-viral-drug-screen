@@ -17,8 +17,11 @@ library(RColorBrewer)
 #Analyze Cytotox screen data (Fig. S4A) 
 #======================================================================
 
+project_root <- if (dir.exists(file.path("data"))) "." else if (dir.exists(file.path("..", "data"))) ".." else "."
+data_dir <- file.path(project_root, "data")
+
 #Load cytotox data
-Cytotoxscreen_allReps <- read.csv2("V:/37 Alexander H/0_Publication/Source data/Fig. 3 & Supplement/Cytotox/Cyto_allReps_forPAPER.csv")
+Cytotoxscreen_allReps <- read.csv2(file.path(data_dir, "Cyto_allReps_forPAPER.csv"))
 #Remove timestamp
 Cytotoxscreen_allReps$Date.Time <- NULL
 
@@ -110,7 +113,7 @@ cyto_heatmap <- pheatmap(heatmap_matrix_transposed,
 ########### Analyze IAV specific drugs #############
 #====================================================
 #Load data
-IAV_Drugs <- read.csv2("V:/37 Alexander H/0_Publication/Source data/Fig. 3 & Supplement/IAV-specific drugs/IAV_Drugs_forPAPER.csv")
+IAV_Drugs <- read.csv2(file.path(data_dir, "IAV_Drugs_forPAPER.csv"))
 #Remove Timestamp
 IAV_Drugs$Date.Time <- NULL
 
@@ -422,7 +425,7 @@ ggsave("20260512_IAV-specific_drugs_against_RVFV.pdf",
 ########### Analyze HSV-1 specific drugs #############
 #====================================================
 #Load the raw data (all viruses in one file)
-STS_HSV.1_specific_allReps_forPAPER <- read.csv2("V:/37 Alexander H/0_Publication/Source data/Fig. 3 & Supplement/HSV-1 specific drugs/STS_HSV-1_specific_allReps_forPAPER.csv")
+STS_HSV.1_specific_allReps_forPAPER <- read.csv2(file.path(data_dir, "STS_HSV-1_specific_allReps_forPAPER.csv"))
 STS_HSV.1_specific_allReps_forPAPER$Date.Time <- NULL
 
 #Bring to long format
@@ -528,7 +531,7 @@ pheatmap(
 
 #Plot the two HSV-1 specific drugs (Cyproheptadine and LY2090314) that were tested in a 2nd batch
 #Import data
-AH_HSV1_specific_allReps_forPAPER <- read.csv2("V:/37 Alexander H/0_Publication/Source data/Fig. 3 & Supplement/HSV-1 specific drugs/AH_HSV1_specific_allReps_forPAPER.csv")
+AH_HSV1_specific_allReps_forPAPER <- read.csv2(file.path(data_dir, "AH_HSV1_specific_allReps_forPAPER.csv"))
 
 #Remove timestamp
 AH_HSV1_specific_allReps_forPAPER$Date.Time <- NULL
@@ -623,8 +626,8 @@ ggsave("20260504_HSV1_LY209_Cypro_line.pdf",
 #========================== Start BSA analysis===================================================
 #BSA drugs (Fig.4C)
 #================================================================================================
-#AllVirus_AllRep_in_one_df_timepoints_manually_adjusted_AdV <- read.csv2("//nas.ads.mwn.de/ge49mif/TUM-PC/Desktop/PhD/Paper/Eigenes paper/Results important for the paper/Fig3 (Validation)/Sarahs stuff/Broad acting drugs (one dose)/csv-files for R/AllVirus_AllRep_in_one_df_timepoints_manually_adjusted_AdV.csv")
-BSA_allReps <- read.csv2("V:/37 Alexander H/0_Publication/Source data/Fig. 3 & Supplement/Broad/BSA_allReps_forPAPER.csv")
+#The original source file for this analysis is now stored in the repository data folder.
+BSA_allReps <- read.csv2(file.path(data_dir, "BSA_allReps_forPAPER.csv"))
 
 #Remove Timestaps (Bepridil was measured in another batch)
 BSA_allReps$Date.Time <- NULL
@@ -739,7 +742,7 @@ pheatmap(
 #===========================================================
 #Plot BSA data for SFV and YFV (A549 data)
 #==========================================================
-SFV_YFV_A549 <- read.csv2("V:/37 Alexander H/0_Publication/Source data/Fig. 3 & Supplement/Broad/20260518_YFV_SFV_allReps_forPAPER.csv")
+SFV_YFV_A549 <- read.csv2(file.path(data_dir, "20260518_YFV_SFV_allReps_forPAPER.csv"))
 
 SFV_YFV_A549$Date.Time <- NULL
 

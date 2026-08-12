@@ -13,11 +13,14 @@ library(car)
 library(pheatmap)
 library(VennDiagram)
 
+project_root <- if (dir.exists(file.path("data"))) "." else if (dir.exists(file.path("..", "data"))) ".." else "."
+data_dir <- file.path(project_root, "data")
+
 ##### Determine cytotoxic drugs
 
 #Load cytotox data
 source('./src/read_files.R')
-data_path <- 'V:/37 Alexander H/0_Publication/Source data/Fig1&FigS1/Incucyte_raw'
+data_path <- file.path(data_dir, "Incucyte_raw")
 
 cytotox_raw_df <- tibble()
 viruses <- c( "Cytotox_48h")
@@ -32,7 +35,7 @@ cytotox_df <- cytotox_raw_df
 cytotox_df <- cytotox_df %>% filter(!is.na(value))
 
 #Annotate the drug names
-Drug.annotation <- read.delim("V:/37 Alexander H/0_Publication/Source data/Library source data/Drug annotation.txt")
+Drug.annotation <- read.csv(file.path(data_dir, "Drug annotation_wCAS_wSMILES.csv"), sep = ";")
 Drugs <- Drug.annotation %>% 
   rename(well=Plate.Number...Position.Number) %>% 
   rename(plate=Plate) %>% 
@@ -120,8 +123,8 @@ ggsave("20260330_1st_screen_cytotox_violin_plot.pdf",
 # ------ Library characterization---------
 
 #Load Library documentation
-Prestwick.Chemical.Library_Ver20 <- read.csv("V:/37 Alexander H/0_Publication/Source data/Library source data/Prestwick Chemical Library_Ver20.csv", sep=";", comment.char="#")
-Selleck_Highly.Selective.Inhibitor.Library.96.well <- Selleck_Highly.Selective.Inhibitor.Library.96.well <- read.csv("V:/37 Alexander H/0_Publication/Source data/Library source data/Selleck_Highly-Selective-Inhibitor-Library-96-well.csv", sep=";")
+Prestwick.Chemical.Library_Ver20 <- read.csv(file.path(data_dir, "Prestwick Chemical Library_Ver20.csv"), sep=";", comment.char="#")
+Selleck_Highly.Selective.Inhibitor.Library.96.well <- Selleck_Highly.Selective.Inhibitor.Library.96.well <- read.csv(file.path(data_dir, "Selleck_Highly-Selective-Inhibitor-Library-96-well.csv"), sep=";")
 
 #Check drug overlap by CAS-Number
 #CAS_Prestwick library
@@ -189,7 +192,7 @@ print(Target_overlap)
 #=======================================================
 
 source('./src/read_files.R')
-data_path <- 'V:/37 Alexander H/0_Publication/Source data/Fig1&FigS1/Incucyte_raw'
+data_path <- file.path(data_dir, "Incucyte_raw")
 
 # Load virus datasets (SFV plate 22, 23, 25 and YFV plate 22 were removed manually due to pipetting mistakes prior to this analysis)
 all_viruses_raw_df <- tibble()

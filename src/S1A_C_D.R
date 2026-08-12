@@ -6,13 +6,16 @@ library(tidyverse)
 library(dplyr)
 library(ggrepel)
 
+project_root <- if (dir.exists(file.path("data"))) "." else if (dir.exists(file.path("..", "data"))) ".." else "."
+data_dir <- file.path(project_root, "data")
+
 #Fig. S1A
 #Load data
-HSV_YFV_GFPInt_RFPInt <- read.delim2("V:/37 Alexander H/0_Publication/Source data/Fig1&FigS1/Determine MOI and measurement timepoint for screen/HSV_YFV_GFPInt_RFPInt.txt")
-IAV_RVFV_GFPInt_RFPInt <- read.delim2("V:/37 Alexander H/0_Publication/Source data/Fig1&FigS1/Determine MOI and measurement timepoint for screen/IAV_RVFV_GFPInt_RFPInt.txt")
-SFV_RedInt_GFPInt <- read.delim2("V:/37 Alexander H/0_Publication/Source data/Fig1&FigS1/Determine MOI and measurement timepoint for screen/SFV_RedInt_GFPInt.txt")
-VACV_GFPInt_RFPInt_forR <- read.delim2("V:/37 Alexander H/0_Publication/Source data/Fig1&FigS1/Determine MOI and measurement timepoint for screen/VACV_GFPInt_RFPInt_forR.txt")
-VSV_GFPInt_RFPInt_forPAPER <- read.delim2("V:/37 Alexander H/0_Publication/Source data/Fig1&FigS1/Determine MOI and measurement timepoint for screen/VSV_GFPInt_RFPInt_forPAPER.txt")
+HSV_YFV_GFPInt_RFPInt <- read.delim2(file.path(data_dir, "HSV_YFV_GFPInt_RFPInt.txt"))
+IAV_RVFV_GFPInt_RFPInt <- read.delim2(file.path(data_dir, "IAV_RVFV_GFPInt_RFPInt.txt"))
+SFV_RedInt_GFPInt <- read.delim2(file.path(data_dir, "SFV_RedInt_GFPInt.txt"))
+VACV_GFPInt_RFPInt_forR <- read.delim2(file.path(data_dir, "VACV_GFPInt_RFPInt_forR.txt"))
+VSV_GFPInt_RFPInt_forPAPER <- read.delim2(file.path(data_dir, "VSV_GFPInt_RFPInt_forPAPER.txt"))
 
 # Merge all dataframes
 merged_data <- bind_rows(HSV_YFV_GFPInt_RFPInt, IAV_RVFV_GFPInt_RFPInt, SFV_RedInt_GFPInt, VACV_GFPInt_RFPInt_forR, VSV_GFPInt_RFPInt_forPAPER)  
@@ -109,7 +112,7 @@ for (virus in viruses) {
 #===========================================================
 #####Plot IFN (Fig. S1B&C)
 #Load data
-IFN_testing <- read.csv2("V:/37 Alexander H/0_Publication/Source data/Fig1&FigS1/Antiviral testing/IFN_testing_forR_forPAPER.csv")
+IFN_testing <- read.csv2(file.path(data_dir, "IFN_testing_forR_forPAPER.csv"))
 
 #Remove Timestamp
 IFN_testing$Date.Time <- NULL

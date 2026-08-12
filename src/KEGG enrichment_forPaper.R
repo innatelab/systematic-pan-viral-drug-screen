@@ -160,9 +160,12 @@ write.csv(KEGG_noID_found, "20260424_KEGG_noID_found.csv", row.names = FALSE)
 # Merge manually curated data back to results_name
 #=========================================================================
 
+project_root <- if (dir.exists(file.path("data"))) "." else if (dir.exists(file.path("..", "data"))) ".." else "."
+data_dir <- file.path(project_root, "data")
+
 #Import manually curated multiple matches and manually added KEGG Drug-ID data
-multiple_matches_manual_review <- read.csv("V:/37 Alexander H/0_Publication/Source data/Fig2&FigS2/20260424_multiple_matches_manual_REVIEWED.csv", sep=";")
-KEGG_noID_found_added <-read.csv("V:/37 Alexander H/0_Publication/Source data/Fig2&FigS2/20260424_KEGG_noID_found_SEARCHED.csv", sep=";")
+multiple_matches_manual_review <- read.csv(file.path(data_dir, "20260424_multiple_matches_manual_REVIEWED.csv"), sep=";")
+KEGG_noID_found_added <- read.csv(file.path(data_dir, "20260424_KEGG_noID_found_SEARCHED.csv"), sep=";")
 
 
 # Remove multiple matches from original df to add the manually curated one
@@ -414,7 +417,7 @@ KEGG_class_pathway_target_library_information <- bind_rows(results_list)
 write.csv(KEGG_class_pathway_target_library_information, "20260601_KEGG_annotation_complete.csv", row.names = FALSE)
 
 #Add the z-scores and Vendor's target annotation
-drug_zscore <- read.csv("V:/37 Alexander H/0_Publication/Source data/Fig1&FigS1/20260125_drug_zscore_AH_autofl_VSV_SFV_YFV_removed.csv")
+drug_zscore <- read.csv(file.path(data_dir, "20260125_drug_zscore_AH_autofl_VSV_SFV_YFV_removed.csv"))
 
 KEGG_annotated_Drugs_z_score <- KEGG_class_pathway_target_library_information %>% 
   left_join(drug_zscore, by = "Drug_ID" ) %>% 

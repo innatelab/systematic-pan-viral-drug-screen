@@ -9,8 +9,11 @@ library(ggrepel)
 library(stringr)
 library(DescTools)
 
+project_root <- if (dir.exists(file.path("data"))) "." else if (dir.exists(file.path("..", "data"))) ".." else "."
+data_dir <- file.path(project_root, "data")
+
 #Import dataframe
-CellTiterglow_df <- read.csv2("V:/37 Alexander H/0_Publication/Source data/Fig. 3 & Supplement/CellTiterGlow/CellTiterglow_replicates_mean_forR.csv")
+CellTiterglow_df <- read.csv2(file.path(data_dir, "CellTiterglow_replicates_mean_forR.csv"))
 
 #Calculate mean and sd
 CellTiterglow_df_mean <- CellTiterglow_df %>% 
@@ -108,10 +111,10 @@ ggsave("20260803_CellTiterGlow_A549_48h.pdf",
 #Plot Celltiter glo data normalized to cell count
 #=====================================================
 #Load Cellpose cell count
-Cellpose_Cellcount_Cropped0.7 <- read.csv("V:/37 Alexander H/0_Publication/Source data/Fig. 3 & Supplement/CellTiterGlow/Cellpose_Cellcount_Cropped0.7.csv", sep=";")
+Cellpose_Cellcount_Cropped0.7 <- read.csv(file.path(data_dir, "Cellpose_Cellcount_Cropped0.7.csv"), sep=";")
 
 #Load CellTiterGlo 
-CellTiterGlo_allReps_singleWells_A549_5k <- read.csv("V:/37 Alexander H/0_Publication/Source data/Fig. 3 & Supplement/CellTiterGlow/CellTiterGlo_allReps_singleWells_A549_5k.csv", sep=";")
+CellTiterGlo_allReps_singleWells_A549_5k <- read.csv(file.path(data_dir, "CellTiterGlo_allReps_singleWells_A549_5k.csv"), sep=";")
 
 #Bring CellTiterGlo to long format
 CellTiterGlo_long <- CellTiterGlo_allReps_singleWells_A549_5k %>% 
@@ -132,7 +135,7 @@ ggplot(df_merged_norm, aes(x = Well, y = Norm)) +
   facet_wrap(~ Rep)
 
 #Add Conditions to the wells
-Well_to_condition <- read.csv("V:/37 Alexander H/0_Publication/Source data/Fig. 3 & Supplement/CellTiterGlow/Well_to_condition.csv", sep=";")
+Well_to_condition <- read.csv(file.path(data_dir, "Well_to_condition.csv"), sep=";")
 df_merged_norm <- df_merged_norm %>% 
   inner_join(Well_to_condition, by = "Well") 
 
@@ -227,7 +230,7 @@ ggsave("20260806_CellTiterGlo_normalized_A549_48h.pdf",
 #=========================================================================================
 
 #Load data
-PI_area <- read.csv2("V:/37 Alexander H/0_Publication/Source data/Fig. 3 & Supplement/CellTiterGlow/PI_area.csv")
+PI_area <- read.csv2(file.path(data_dir, "PI_area.csv"))
 
 #Bring CellTiterGlo to long format
 PI_area_long <- PI_area %>% 
@@ -248,7 +251,7 @@ ggplot(PI_area_merged_norm, aes(x = Well, y = Norm)) +
   facet_wrap(~ Rep)
 
 #Add Conditions to the wells
-Well_to_condition <- read.csv("V:/37 Alexander H/0_Publication/Source data/Fig. 3 & Supplement/CellTiterGlow/Well_to_condition.csv", sep=";")
+Well_to_condition <- read.csv(file.path(data_dir, "Well_to_condition.csv"), sep=";")
 PI_area_merged_norm <- PI_area_merged_norm %>% 
   inner_join(Well_to_condition, by = "Well") 
 

@@ -7,8 +7,11 @@ library(circlize)
 library(ComplexHeatmap)
 library(ggrepel)
 
+project_root <- if (dir.exists(file.path("data"))) "." else if (dir.exists(file.path("..", "data"))) ".." else "."
+data_dir <- file.path(project_root, "data")
+
 #Load z-scoring and Cytotox data
-screen.all <- read.csv("V:/37 Alexander H/0_Publication/Source data/Fig1&FigS1/20260125_drug_zscore_AH_autofl_VSV_SFV_YFV_removed.csv")
+screen.all <- read.csv(file.path(data_dir, "20260125_drug_zscore_AH_autofl_VSV_SFV_YFV_removed.csv"))
 
 drug_id2drug_name=screen.all %>% select(c(Chemical.name,Drug_ID)) %>% unique()
 

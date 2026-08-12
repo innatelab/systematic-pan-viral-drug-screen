@@ -6,8 +6,11 @@ library(tidyverse)
 library(ggplot2)
 library(DescTools)
 
+project_root <- if (dir.exists(file.path("data"))) "." else if (dir.exists(file.path("..", "data"))) ".." else "."
+data_dir <- file.path(project_root, "data")
+
 #Import data 
-ALL_replicates.grouped_timecourse <- read.csv2("V:/37 Alexander H/0_Publication/Source data/Fig. 4/SeV against LY209_SM/ALL_replicates grouped_timecourse.csv")
+ALL_replicates.grouped_timecourse <- read.csv2(file.path(data_dir, "ALL_replicates grouped_timecourse.csv"))
 
 #Filter out first replicate (First replicate is excluded due to a virus dilution mistake)
 replicates.grouped_wo_Rep1 <- ALL_replicates.grouped_timecourse %>% 

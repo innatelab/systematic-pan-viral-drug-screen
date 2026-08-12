@@ -17,8 +17,11 @@ library(RColorBrewer)
 #Analysis Salinomycin pretreatment (Fig. 6c&D)
 #===============================================================================
 
+project_root <- if (dir.exists(file.path("data"))) "." else if (dir.exists(file.path("..", "data"))) ".." else "."
+data_dir <- file.path(project_root, "data")
+
 #Load data
-Salinomycin.raw.data_pretreated <- read.csv("V:/37 Alexander H/0_Publication/Source data/Fig. 5/Salinomycin raw data_pretreated.csv", sep=";")
+Salinomycin.raw.data_pretreated <- read.csv(file.path(data_dir, "Salinomycin raw data_pretreated.csv"), sep=";")
 
 #Tidy column names
 Salinomycin.raw.data_pretreated$Cells...Parent <- as.numeric(gsub("%", "", gsub(",", ".", Salinomycin.raw.data_pretreated$Cells...Parent)))
@@ -167,7 +170,7 @@ ggsave("20260518_Organoids_SM_pretreated_death_normalized.pdf",
 #SM treatment and HSV-1 infection in parallel
 #===========================================================================
 #Load data
-Salinomycin.raw.data_parallel <- read.csv("V:/37 Alexander H/0_Publication/Source data/Fig. 5/Salinomycin raw data_parallel.csv", sep=";")
+Salinomycin.raw.data_parallel <- read.csv(file.path(data_dir, "Salinomycin raw data_parallel.csv"), sep=";")
 
 #Tidy column names
 Salinomycin.raw.data_parallel$Cells...Parent <- as.numeric(gsub("%", "", gsub(",", ".", Salinomycin.raw.data_parallel$Cells...Parent)))

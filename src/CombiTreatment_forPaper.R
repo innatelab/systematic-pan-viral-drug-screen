@@ -15,11 +15,14 @@ library(drc)
 library(DescTools)
 library(RColorBrewer)
 
+project_root <- if (dir.exists(file.path("data"))) "." else if (dir.exists(file.path("..", "data"))) ".." else "."
+data_dir <- file.path(project_root, "data")
+
 #=========================================================
 #Plot Salinomycin
 #=========================================================
 #Load data
-SMallRepeats_with_technicalReps_in_one_file <- read.csv2("V:/37 Alexander H/0_Publication/Source data/Fig. 5/Combi Treatments/SMallRepeats_with_technicalReps_in_one_file.csv")
+SMallRepeats_with_technicalReps_in_one_file <- read.csv2(file.path(data_dir, "SMallRepeats_with_technicalReps_in_one_file.csv"))
 #Remove timestamp
 SMallRepeats_with_technicalReps_in_one_file$Date.Time <- NULL
 
