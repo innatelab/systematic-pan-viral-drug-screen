@@ -1,0 +1,1996 @@
+Plate Number / Position Number	Chemical name	Therapeutic class	Target type	Target name	Plate	Drug_ID
+01A02	Azaguanine-8	Oncology	Enzyme	Purine antimetabolite	1	2
+01A03	Allantoin	Dermatology	GPCR	Vasopressin V2 receptor	1	3
+01A04	Acetazolamide	Metabolism	Enzyme	Carbonic anhydrase I, II, IV, XII	1	4
+01A05	Metformin hydrochloride	Endocrinology	Enzyme	Mitochondrial complex I (NADH dehydrogenase)	1	5
+01A06	Atracurium besylate	Neuromuscular	Ionotropic receptor	Muscle-type nicotinic acetylcholine receptor	1	6
+01A07	Isoflupredone acetate	Endocrinology	Nuclear receptor	Glucocorticoid receptor	1	7
+01A08	Amiloride hydrochloride dihydrate	Metabolism	Ionotropic receptor	Amiloride-sensitive Na+ channel	1	8
+01A09	Amprolium hydrochloride	Infectiology	Carrier	Thiamine carrier	1	9
+01A10	Hydrochlorothiazide	Metabolism	Carrier	Solute carrier family 12 member 3	1	10
+01A11	Sulfaguanidine	Infectiology	Enzyme	Folic acid synthesis	1	11
+01B02	Meticrane	Metabolism	Enzyme	Carbonic anhydrase	1	12
+01B03	Benzonatate	Neuromuscular	Ion channel	Sodium channel protein type IX and III alpha subunit	1	13
+01B04	Hydroflumethiazide	Metabolism	Protein	Na+ Cl- transporter	1	14
+01B05	Sulfacetamide sodic hydrate	Dermatology	Enzyme	Folic acid synthesis	1	15
+01B06	Heptaminol hydrochloride	Cardiovascular	Ion channel	Voltage-dependent L-type calcium channel subunit alpha-1C4	1	16
+01B07	Sulfathiazole	Infectiology	Enzyme	Folic acid synthesis	1	17
+01B08	Levodopa	Central Nervous System	Enzyme	Tyrosine aminotransferase	1	18
+01B09	Idoxuridine	Infectiology	Enzyme	Nucleic acid synthesis	1	19
+01B10	Captopril	Cardiovascular	Enzyme	Angiotensin-converting enzyme	1	20
+01B11	Minoxidil	Cardiovascular	Ion channel	ATP-sensitive inward rectifier potassium channel 1	1	21
+01C02	Sulfaphenazole	Infectiology	Enzyme	Folic acid synthesis	1	22
+01C03	(D)-Panthenol	Metabolism	Not identified		1	23
+01C04	Sulfadiazine	Infectiology	Enzyme	Folic acid synthesis	1	24
+01C05	Norethynodrel	Endocrinology	Nuclear receptor	Progesterone receptor	1	25
+01C06	Thiamphenicol	Infectiology	Ribosome	Bacterial 70S ribosome	1	26
+01C07	Cimetidine	Gastroenterology	GPCR	Histaminergic H2 receptor	1	27
+01C08	Doxylamine succinate	Allergology	GPCR	Histaminergic H1 receptor	1	28
+01C09	Ethambutol dihydrochloride	Infectiology	Enzyme	Arabinosyl transferase	1	29
+01C10	Antipyrine	Central Nervous System	Enzyme	Cyclooxygenase-1, 2	1	30
+01C11	Antipyrine, 4-hydroxy	Metabolism	Enzyme	euchromatic histone-lysine N-methyltransferase 2	1	31
+01D02	Chloramphenicol	Infectiology	Ribosome	Ribosomal peptidyltransferase	1	32
+01D03	Epirizole	Central Nervous System	Nuclear receptor		1	33
+01D04	Diprophylline	Cardiovascular	Enzyme	Phosphodiesterases	1	34
+01D05	Triamterene	Metabolism	Ionotropic receptor	Amiloride-sensitive Na+ channel	1	35
+01D06	Dapsone	Infectiology	Enzyme	Folic acid synthesis	1	36
+01D07	Troleandomycin	Infectiology	Ribosome	50S unit	1	37
+01D08	Pyrimethamine	Infectiology	Enzyme	Folic acid synthesis	1	38
+01D09	Hexamethonium dibromide dihydrate	Cardiovascular	Ionotropic receptor	Nicotinic receptors	1	39
+01D10	Diflunisal	Central Nervous System	Enzyme	Cyclooxygenase-2	1	40
+01D11	Niclosamide	Infectiology	DNA	Helmintic DNA	1	41
+01E02	Procaine hydrochloride	Neuromuscular	Ion channel	Voltage-gated Na+ channel	1	42
+01E03	Moxisylyte hydrochoride	Cardiovascular	GPCR	Adrenergic Alpha receptors	1	43
+01E04	Betazole hydrochloride	Gastroenterology	GPCR	Histaminergic H2 receptor	1	44
+01E05	Isoxicam	Central Nervous System	Enzyme	Cyclooxygenases	1	45
+01E06	(S)-Naproxen	Central Nervous System	Enzyme	Cyclooxygenase-1 and 2	1	46
+01E07	Naphazoline hydrochloride	Cardiovascular	GPCR	Adrenergic receptor Alpha1a, 1b	1	47
+01E08	Ticlopidine hydrochloride	Hematology	GPCR	Purinergic P2Y12 receptor	1	48
+01E09	Dicyclomine hydrochloride	Gastroenterology	GPCR	Muscarinic receptor M1 M3	1	49
+01E10	Amyleine hydrochloride	Neuromuscular	Ion channel	Voltage-gated Na+ channel	1	50
+01E11	Lidocaine hydrochloride	Cardiovascular	Ion channel	Voltage-gated Na+ channel	1	51
+01F02	Mupirocin	Infectiology	Enzyme	Isoleucyl-tRNA synthetase	1	52
+01F03	Carbamazepine	Central Nervous System	Ion channel	Voltage-gated Na+ channel	1	53
+01F04	Triflupromazine hydrochloride	Central Nervous System	GPCR	Dopamine D1, D2 receptors	1	54
+01F05	Mefenamic acid	Central Nervous System	Enzyme	Cyclooxygenase-2	1	55
+01F06	Acetohexamide	Endocrinology	Transmembrane receptor	Sulfonylurea receptor K-ATP channel	1	56
+01F07	Sulpiride	Central Nervous System	GPCR	Dopamine D2, D3 receptor	1	57
+01F08	Benoxinate hydrochloride	Neuromuscular	Ion channel	Na+	1	58
+01F09	Oxethazaine	Neuromuscular	Ion channel	Na+	1	59
+01F10	Pheniramine maleate	Allergology	GPCR	Histaminergic H1 receptor	1	60
+01F11	Tolazoline hydrochloride	Cardiovascular	GPCR	Histamine H1 receptor	1	61
+01G02	Morantel tartrate	Infectiology	Enzyme	Acetylcholine esterase	1	62
+01G03	(R,S) Homatropine hydrobromide	Diagnostic	GPCR	Muscarinic receptors	1	63
+01G04	Nifedipine	Cardiovascular	Ion channel	Voltage-gated L-type Ca2+ channel	1	64
+01G05	Chlorpromazine hydrochloride	Cardiovascular	GPCR	Dopamine D1, D2 receptor	1	65
+01G06	Diphenhydramine hydrochloride	Allergology	GPCR	Histaminergic H1 receptor	1	66
+01G07	Minaprine dihydrochloride	Central Nervous System	Enzyme	Acetylcholine esterase	1	67
+01G08	Miconazole	Infectiology	Enzyme	Sterol 14-demethylase	1	68
+01G09	Isoxsuprine hydrochloride	Cardiovascular	GPCR	Adrenergic Beta receptors	1	69
+01G10	Acebutolol hydrochloride	Cardiovascular	GPCR	Adrenergic  beta-1 receptor	1	70
+01G11	Tolnaftate	Infectiology	Enzyme	Squalene monooxygenase	1	71
+01H02	Todralazine hydrochloride	Cardiovascular	Enzyme	Lysosomal alpha-glucosidase	1	72
+01H03	Imipramine hydrochloride	Central Nervous System	Carrier	5-HT uptake	1	73
+01H04	Sulindac	Central Nervous System	Enzyme	Cyclooxygenase	1	74
+01H05	Amitryptiline hydrochloride	Central Nervous System	Carrier	Monoamines reuptake	1	75
+01H06	Adiphenine hydrochloride	Neuromuscular	Ionotropic receptor	Nicotinic acetylcholine receptor alpha1/ beta1/epsilon/ delta	1	76
+01H07	Dibucaine	Neuromuscular	Ion channel	Voltage-gated Na+ channel	1	77
+01H08	Prednisone	Dermatology	Nuclear receptor	Glucocorticoid receptor	1	78
+01H09	Thioridazine hydrochloride	Central Nervous System	GPCR	Dopamine D1, D2 receptor	1	79
+01H10	Diphemanil methylsulfate	Gastroenterology	GPCR	Muscarinic acetylcholine receptor	1	80
+01H11	Trimethobenzamide hydrochloride	Central Nervous System	GPCR	Dopamine D2 receptor	1	81
+02A02	Metronidazole	Infectiology	DNA		2	82
+02A03	Fulvestrant	Endocrinology	Nuclear receptor	Estrogen receptor alpha	2	83
+02A04	Edrophonium chloride	Diagnostic	Enzyme	Cholinesterase	2	84
+02A05	Moroxidine hydrochloride	Infectiology	Enzyme	DNA polymerase	2	85
+02A06	Baclofen	Central Nervous System	GPCR	GABA-B receptor	2	86
+02A07	Acyclovir	Metabolism	Enzyme	Human herpesvirus 1 DNA polymerase	2	87
+02A08	Diazoxide	Cardiovascular	Ion channel	ATP-dependent K+ channels	2	88
+02A09	Amidopyrine	Central Nervous System	Enzyme	Cyclooxygenase	2	89
+02A10	Busulfan	Oncology	DNA	DNA	2	90
+02A11	Pindolol	Cardiovascular	GPCR	Adrenergic  beta receptor	2	91
+02B02	Khellin	Cardiovascular	Coenzyme	Cytochrome P450 1A1	2	92
+02B03	Zimelidine dihydrochloride monohydrate	Central Nervous System	Carrier	Serotonin transporter	2	93
+02B04	Azacyclonol	Central Nervous System	GPCR	Histaminergic H1 receptor	2	94
+02B05	Azathioprine	Oncology	Enzyme	Thiopurine methyltransferase	2	95
+02B06	Lynestrenol	Endocrinology	Nuclear receptor	Estrogen receptor alpha	2	96
+02B07	Guanabenz acetate	Central Nervous System	GPCR	Adrenergic Alpha receptors	2	97
+02B08	Disulfiram	Metabolism	Enzyme	Aldehyde dehydrogenase 1A1	2	98
+02B09	Acetylsalicylsalicylic acid	Central Nervous System	Enzyme	Cyclooxygenases	2	99
+02B10	Mianserine hydrochloride	Cardiovascular	GPCR	Catecholaminergic receptors	2	100
+02B11	Nocodazole	Oncology	Protein	Tubuline	2	101
+02C02	R(-) Apomorphine hydrochloride hemihydrate	Central Nervous System	GPCR	Dopamine D1, D2 receptors	2	102
+02C03	Amoxapine	Central Nervous System	GPCR	Dopamine receptor	2	103
+02C04	Cyproheptadine hydrochloride	Allergology	GPCR	Histamine H1 receptor	2	104
+02C05	Famotidine	Gastroenterology	GPCR	Histamine H2 receptor	2	105
+02C06	Danazol	Endocrinology	Nuclear receptors	Estrogen receptor	2	106
+02C07	Nicorandil	Cardiovascular	Ion channel	ATP-sensitive inward rectifier potassium channel 8	2	107
+02C08	Pioglitazone	Endocrinology	Nuclear receptor	Peroxisome proliferator-activated gamma receptor	2	108
+02C09	Nomifensine maleate	Central Nervous System	Carrier	Dopamine uptake	2	109
+02C10	Aliskiren hemifumarate	Cardiovascular	Enzyme	Renin	2	110
+02C11	Oxandrolone	Endocrinology	Nuclear receptors	Androgen Receptor	2	111
+02D02	Naloxone hydrochloride	Central Nervous System	GPCR	Opioid receptors Kappa, Delta, Mu	2	112
+02D03	Metolazone	Cardiovascular	Carrier	Thiazide-sensitive sodium-chloride cotransporter	2	113
+02D04	Ciprofloxacin hydrochloride monohydrate	Infectiology	Enzyme	Topoisomerase I	2	114
+02D05	Ampicillin trihydrate	Infectiology	Protein	Bacterial penicillin-binding protein	2	115
+02D06	Haloperidol	Central Nervous System	GPCR	Dopamine D2, D4 receptor	2	116
+02D07	Naltrexone hydrochloride dihydrate	Central Nervous System	GPCR	Opioid receptors Mu Kappa Delta	2	117
+02D08	Chlorpheniramine maleate	Allergology	GPCR	Histamine H1 receptor	2	118
+02D09	Nalbuphine hydrochloride	Central Nervous System	GPCR	Mu opioid receptor	2	119
+02D10	Picotamide monohydrate	Hematology	Receptor	Eicosenoid receptor	2	120
+02D11	Triamcinolone	Endocrinology	Nuclear receptor	Glucocorticoid receptor	2	121
+02E02	Bromocryptine mesylate	Central Nervous System	GPCR	Dopamine D1, D2, D3 receptor	2	122
+02E03	Amfepramone hydrochloride	Central Nervous System	Carrier	Dopamine transporter	2	123
+02E04	Dehydrocholic acid	Gastroenterology	Protein	Homeobox protein CDX-2	2	124
+02E05	Tioconazole	Infectiology	Enzyme	Cytochrome P450 51	2	125
+02E06	Perphenazine	Central Nervous System	GPCR	Dopamine D2 receptors	2	126
+02E07	Mefloquine hydrochloride	Infectiology	Enzyme	Heme polymerase	2	127
+02E08	Isoconazole	Infectiology	Enzyme	Sterol 14-demethylase	2	128
+02E09	Spironolactone	Endocrinology	Nuclear receptor	Mineralocorticoid receptor	2	129
+02E10	Pirenzepine dihydrochloride	Gastroenterology	GPCR	Muscarinic M1 receptor	2	130
+02E11	Dexamethasone acetate	Endocrinology	Nuclear receptor	Glucocorticoid receptor	2	131
+02F02	Glipizide	Endocrinology	Transmembrane receptor	Sulfonylurea receptor K-ATP channel	2	132
+02F03	Loxapine succinate	Central Nervous System	GPCR	Dopamine receptors	2	133
+02F04	Hydroxyzine dihydrochloride	Allergology	GPCR	Histaminergic H1 receptor	2	134
+02F05	Diltiazem hydrochloride	Cardiovascular	Ion channel	Voltage-gated L-type Ca2+ channel	2	135
+02F06	Azilsartan medoxomil	Cardiovascular	GPCR	Angiotensin II Receptor	2	136
+02F07	Astemizole	Allergology	GPCR	Histaminergic H1 receptor	2	137
+02F08	Clindamycin hydrochloride	Infectiology	Ribosome	50S unit	2	138
+02F09	Terfenadine	Allergology	GPCR	Histamine H1 receptor	2	139
+02F10	Cefotaxime sodium salt	Infectiology	Enzyme	Bacterial transpeptidase	2	140
+02F11	Tetracycline hydrochloride	Infectiology	Ribosome	30S unit	2	141
+02G02	Verapamil hydrochloride	Cardiovascular	Ion channel	Voltage-gated L-type Ca2+ channel	2	142
+02G03	Dipyridamole	Cardiovascular	Enzyme	Phosphodiesterases	2	143
+02G04	Chlorhexidine	Infectiology	Membrane	bacterial cell wall	2	144
+02G05	Loperamide hydrochloride	Gastroenterology	Ion channel	Ca2+ channel	2	145
+02G06	Chlortetracycline hydrochloride	Infectiology	Ribosome	30S unit	2	146
+02G07	Tamoxifen citrate	Endocrinology	Nuclear receptor	Estrogen receptor	2	147
+02G08	Nicergoline	Cardiovascular	GPCR	Adrenergic Alpha receptors	2	148
+02G09	Canrenoic acid potassium salt	Endocrinology	Nuclear receptor	Mineralocorticoid receptor	2	149
+02G10	Thioproperazine dimesylate	Central Nervous System	GPCR	Dopamine receptors	2	150
+02G11	Dihydroergotamine tartrate	Central Nervous System	GPCR	Serotonin 5-HT1d, a, b, c receptor	2	151
+02H02	Erythromycin	Infectiology	Ribosome	50S unit	2	152
+02H03	Chloroxine	Dermatology	Not identified		2	153
+02H04	Didanosine	Infectiology	Enzyme	Transcriptase reverse	2	154
+02H05	Josamycin	Infectiology	Ribosome	30S unit	2	155
+02H06	Paclitaxel	Oncology	Protein	Tubulin beta-1 chain	2	156
+02H07	Ivermectin	Infectiology	Ionotropic receptor	Glutamate receptors	2	157
+02H08	Gallamine triethiodide	Neuromuscular	GPCR	Muscarinic M2 receptor	2	158
+02H09	Neomycin sulfate	Infectiology	Ribosome	30S unit	2	159
+02H10	Dihydrostreptomycin sulfate	Infectiology	Ribosome	30S unit	2	160
+02H11	Gentamicine sulfate	Infectiology	Ribosome	30S unit	2	161
+03A02	Isoniazid	Infectiology	Enzyme	Catalase-peroxidase	3	162
+03A03	Pentylenetetrazole	Central Nervous System	Ionotropic receptor	GABA receptors	3	163
+03A04	Chlorzoxazone	Central Nervous System	Ion channel	Intermediate conductance calcium-activated potassium channel protein 4	3	164
+03A05	Ornidazole	Infectiology	Enzyme	Bacterial DNA gyrase	3	165
+03A06	Ethosuximide	Central Nervous System	Ion channel	Ca2+ channel voltage dependant	3	166
+03A07	Mafenide hydrochloride	Infectiology	Enzyme	Carbonic anhydrase II, I	3	167
+03A08	Riluzole hydrochloride	Central Nervous System	Ion channel	Calcium-activated potassium channel subunit alpha-1	3	168
+03A09	Nitrofurantoin	Infectiology	DNA	DNA	3	169
+03A10	Hydralazine hydrochloride	Cardiovascular	GPCR	Adrenergic receptors	3	170
+03A11	Phenelzine sulfate	Central Nervous System	Enzyme	Monoamine oxidase A B	3	171
+03B02	Tranexamic acid	Hematology	Enzyme	Plasminogen	3	172
+03B03	Etofylline	Cardiovascular	Enzyme	Phosphoric diester hydrolase activity	3	173
+03B04	Tranylcypromine hydrochloride	Central Nervous System	Enzyme	Monoamine oxidase A, B	3	174
+03B05	Alverine citrate salt	Neuromuscular	Ion channel	Voltage-gated L-type calcium channel	3	175
+03B06	Aceclofenac	Central Nervous System	Enzyme	Cyclooxygenase-2	3	176
+03B07	Iproniazide phosphate	Cardiovascular	Enzyme	Monoamine oxidase	3	177
+03B08	Sulfamethoxazole	Infectiology	Enzyme	Folic acid synthesis	3	178
+03B09	Mephenesin	Central Nervous System	Ionotropic receptor	Glutamate NMDA receptor	3	179
+03B10	Phenformin hydrochloride	Endocrinology	Enzyme	5-AMP activated protein kinase	3	180
+03B11	Flutamide	Oncology	Nuclear receptor	Androgen Receptor	3	181
+03C02	Ampyrone	Central Nervous System	Enzyme	Cyclooxygenase-2	3	182
+03C03	Levamisole hydrochloride	Immunology	Enzyme	Alkaline phosphatase, tissue-nonspecific	3	183
+03C04	Pargyline hydrochloride	Cardiovascular	Enzyme	Monoamine oxidase B	3	184
+03C05	Methocarbamol	Central Nervous System	Enzyme	Carbonic anhydrase I	3	185
+03C06	Aztreonam	Infectiology	Enzyme	Bacterial transpeptidase	3	186
+03C07	Cloxacillin sodium salt	Infectiology	Enzyme	Bacterial transpeptidase	3	187
+03C08	Lacosamide	Central Nervous System	Ion channel	Voltage-gated sodium channels	3	188
+03C09	Pentolinium bitartrate	Cardiovascular	Ionotropic receptor	Nicotinic receptors	3	189
+03C10	Aminopurine, 6-benzyl	Endocrinology	Enzyme	Kinase	3	190
+03C11	Tolbutamide	Endocrinology	Transmembrane receptor	Sulfonylurea receptor K-ATP channel	3	191
+03D02	Midodrine hydrochloride	Cardiovascular	GPCR	Adrenergic  alpha-1 receptor	3	192
+03D03	Thalidomide	Central Nervous System	Nuclear receptor	Nuclear factor NF-kappa-B p105 subunit	3	193
+03D04	Oxolinic acid	Metabolism	Enzyme	Topoisomerase II	3	194
+03D05	Nimesulide	Metabolism	Enzyme	Cyclooxygenase-1, 2	3	195
+03D06	Asenapine maleate	Central Nervous System	GPCR	5-hydroxytryptamine receptor 2A	3	196
+03D07	Pentoxifylline	Cardiovascular	Enzyme	Phosphodiesterases	3	197
+03D08	Metaraminol bitartrate	Cardiovascular	GPCR	Adrenergic receptor alpha 1	3	198
+03D09	Salbutamol	Neuromuscular	GPCR	Adrenergic  beta-2,1,3 receptor	3	199
+03D10	Prilocaine hydrochloride	Neuromuscular	Ion channel	Voltage-gated Na+ channel	3	200
+03D11	(S,+) Camptothecine	Oncology	Enzyme	DNA Topoisomerase I	3	201
+03E02	Ranitidine hydrochloride	Gastroenterology	GPCR	Histamine H2 receptor	3	202
+03E03	Tiratricol	Endocrinology	Nuclear receptor	Thyroid hormone receptor	3	203
+03E04	Flufenamic acid	Central Nervous System	Enzyme	Cyclooxygenase 1, 2	3	204
+03E05	Flumequine	Infectiology	Enzyme	Topoisomerase II	3	205
+03E06	Tolfenamic acid	Central Nervous System	Enzyme	Cyclooxygenase-2	3	206
+03E07	Meclofenamic acid sodium salt monohydrate	Central Nervous System	Enzyme	Cyclooxygenase	3	207
+03E08	Tibolone	Endocrinology	Nuclear receptors	Estrogen receptor alpha, beta	3	208
+03E09	Trimethoprim	Infectiology	Enzyme	Folic acid synthesis	3	209
+03E10	Metoclopramide monohydrochloride	Central Nervous System	GPCR	Dopamine D2 receptor	3	210
+03E11	Fenbendazole	Infectiology	Protein	Tubulin beta chain	3	211
+03F02	Piroxicam	Central Nervous System	Enzyme	Cyclooxygenase-1, 2	3	212
+03F03	Pyrantel tartrate	Infectiology	Enzyme	Fumarate reductase	3	213
+03F04	Fenspiride hydrochloride	Respiratory	GPCR	Bradykinin receptor	3	214
+03F05	Gemfibrozil	Metabolism	Nuclear receptor	Peroxisome proliferator-activated alpha receptor	3	215
+03F06	Mefexamide hydrochloride	Central Nervous System	Protein	integrin subunit alpha 4	3	216
+03F07	Tiapride hydrochloride	Central Nervous System	GPCR	Dopamine receptors	3	217
+03F08	Mebendazole	Infectiology	Protein	Microtubule	3	218
+03F09	Fenbufen	Central Nervous System	Enzyme	Prostaglandin G/H synthase 2, 1	3	219
+03F10	Ketoprofen	Central Nervous System	Enzyme	Cyclooxygenase-1, 2	3	220
+03F11	Indapamide	Metabolism	Carrier	Thiazide-sensitive sodium-chloride cot	3	221
+03G02	Norfloxacin	Infectiology	Enzyme	Topoisomerase II	3	222
+03G03	Antimycin A	Infectiology	Enzyme	Cytochrome C reductase	3	223
+03G04	Xylometazoline hydrochloride	Cardiovascular	GPCR	Adrenergic alpha receptors	3	224
+03G05	Oxymetazoline hydrochloride	Respiratory	GPCR	Serotoninergic 5-HT receptors	3	225
+03G06	Nifenazone	Central Nervous System	Enzyme	Cyclooxygenases	3	226
+03G07	Griseofulvin	Infectiology	Protein	Microtubule	3	227
+03G08	Clemizole hydrochloride	Allergology	GPCR	Histaminergic H1 receptor	3	228
+03G09	Tropicamide	Neuromuscular	GPCR	Muscarinic acetylcholine receptor M3	3	229
+03G10	Nefopam hydrochloride	Central Nervous System	Carrier	Dopamine transporter	3	230
+03G11	Phentolamine hydrochloride	Cardiovascular	GPCR	Adrenergic Alpha 1, 2 receptors	3	231
+03H02	Etodolac	Central Nervous System	Enzyme	Cyclooxygenase-1, 2	3	232
+03H03	Scopolamin-N-oxide hydrobromide	Neuromuscular	GPCR	Muscarinic receptors	3	233
+03H04	(L) Hyoscyamine	Central Nervous System	GPCR	Cholinergic receptors	3	234
+03H05	Chlorphensin carbamate	Central Nervous System	Transmembrane protein	integrin subunit alpha 4	3	235
+03H06	Carmofur	Metabolism	Enzyme	Acid ceramidase	3	236
+03H07	Dilazep dihydrochloride	Cardiovascular	Carrier	Adenosine uptake	3	237
+03H08	Ofloxacin	Infectiology	Enzyme	Topoisomerase II	3	238
+03H09	Lomefloxacin hydrochloride	Infectiology	Enzyme	Topoisomerase II	3	239
+03H10	Orphenadrine hydrochloride	Allergology	GPCR	Histaminergic H1 receptor	3	240
+03H11	Proglumide	Gastroenterology	GPCR	Cholecystokinin A, B receptor	3	241
+04A02	Mexiletine hydrochloride	Cardiovascular	Ion channel	Sodium channel protein type 9 subunit alpha	4	242
+04A03	Flavoxate hydrochloride	Metabolism	Enzyme	Phosphodiesterase 4	4	243
+04A04	Bufexamac	Central Nervous System	Enzyme	Histone deacetylase 6, 10	4	244
+04A05	Glutethimide, para-amino	Oncology	Coenzyme	Cytochrome P450 19A1, 11A1	4	245
+04A06	Dropropizine	Respiratory	GPCR	 dopamine receptor D2	4	246
+04A07	Pinacidil monohydrate	Cardiovascular	Ion channel	K+ channel Ca2+ dependant	4	247
+04A08	Albendazole	Metabolism	Cell	Tubulin	4	248
+04A09	Clonidine hydrochloride	Cardiovascular	GPCR	Adrenergic  alpha-2 receptor	4	249
+04A10	Bupropion hydrochloride	Central Nervous System	Carrier	Dopamine transporter	4	250
+04A11	Alprenolol hydrochloride	Cardiovascular	GPCR	Adrenergic  beta-1, 2, 3 receptor	4	251
+04B02	Chlorothiazide	Metabolism	Carrier	Thiazide-sensitive sodium-chloride cotr	4	252
+04B03	Diphenidol hydrochloride	Central Nervous System	GPCR	Muscarinic acetylcholine receptor M1, M2, M3, M4, M5	4	253
+04B04	Norethindrone	Endocrinology	Nuclear receptor	Progesterone receptor	4	254
+04B05	Nortriptyline hydrochloride	Central Nervous System	Carrier	Noradrenaline uptake	4	255
+04B06	Niflumic acid	Central Nervous System	Ion channel	Voltage-gated T-type calcium channel	4	256
+04B07	Isotretinoin	Dermatology	Nuclear receptor	Estrogen receptor 1	4	257
+04B08	Retinoic acid	Dermatology	Nuclear receptor	Retinoic acid receptor	4	258
+04B09	Antazoline hydrochloride	Allergology	GPCR	Histaminergic H1 receptor	4	259
+04B10	Ethacrynic acid	Metabolism	Carrier	Solute carrier family 12 member 1	4	260
+04B11	Praziquantel	Infectiology	Ion channel	Voltage-activated calcium channel beta 1, 2 subunit	4	261
+04C02	Ethisterone	Endocrinology	Nuclear receptor	Progesterone receptor	4	262
+04C03	Triprolidine hydrochloride	Allergology	GPCR	HistamineH1 receptor	4	263
+04C04	Doxepin hydrochloride	Allergology	Carrier	Monoamines reuptake	4	264
+04C05	Dyclonine hydrochloride	Neuromuscular	Ion channel	Voltage-gated Na+ channel	4	265
+04C06	Dimenhydrinate	Allergology	GPCR	Histaminergic H1 receptor	4	266
+04C07	Disopyramide	Cardiovascular	Ionotropic receptor	Voltage-gated Na+ channel	4	267
+04C08	Clotrimazole	Infectiology	Ion channel	Ca2+ activated K+ channels	4	268
+04C09	Vinpocetine	Cardiovascular	Enzyme	Phosphodiesterase 1	4	269
+04C10	Clomipramine hydrochloride	Central Nervous System	Carrier	Serotonin reuptake	4	270
+04C11	Fendiline hydrochloride	Cardiovascular	Ion channel	Ca2+ channel	4	271
+04D02	Vincamine	Central Nervous System	Ion channel	"Sodium channel alpha subunits; brain (Types I, II, III)"	4	272
+04D03	Indomethacin	Central Nervous System	Enzyme	Cyclooxygenase-1, 2	4	273
+04D04	Cortisone	Endocrinology	Nuclear receptor	Glucocorticoid receptor	4	274
+04D05	Prednisolone	Endocrinology	Nuclear receptor	Glucocorticoid receptor	4	275
+04D06	Fenofibrate	Metabolism	Nuclear receptor	Peroxisome proliferator-activated alpha receptor	4	276
+04D07	Bumetanide	Metabolism	Carrier	Solute carrier family 12 member 1	4	277
+04D08	Labetalol hydrochloride	Cardiovascular	GPCR	Adrenergic  alpha receptor	4	278
+04D09	Cinnarizine	Allergology	GPCR	Histaminergic H1 receptor	4	279
+04D10	Methylprednisolone, 6-alpha	Endocrinology	Nuclear receptor	Glucocorticoid receptor	4	280
+04D11	Quinidine hydrochloride monohydrate	Cardiovascular	Enzyme	Heme polymerase	4	281
+04E02	Fludrocortisone acetate	Dermatology	Nuclear receptor	Mineralocorticoid receptor	4	282
+04E03	Fenoterol hydrobromide	Neuromuscular	GPCR	Adrenergic  beta-2, 1, 3 receptor	4	283
+04E04	Homochlorcyclizine dihydrochloride	Allergology	GPCR	Histaminergic H1 receptor	4	284
+04E05	Diethylcarbamazine citrate	Infectiology	Enzyme	Lipoxygenase	4	285
+04E06	Chenodiol	Gastroenterology	GPCR	Bile acid receptor FXR	4	286
+04E07	Perhexiline maleate	Cardiovascular	Ion channel	Ca2+ channel	4	287
+04E08	Oxybutynin chloride	Neuromuscular	GPCR	Muscarinic M2, M1, M3 receptor	4	288
+04E09	Spiperone	Central Nervous System	GPCR	Dopamine D2, D3, D4 receptor	4	289
+04E10	Pyrilamine maleate	Allergology	GPCR	Histaminergic H1 receptor	4	290
+04E11	Sulfinpyrazone	Hematology	Transmembrane protein	Canalicular multispecific organic anion transporter 1	4	291
+04F02	Dantrolene sodium salt	Neuromuscular	Ionotropic receptor	Ryanodine 1 receptor	4	292
+04F03	Trazodone hydrochloride	Central Nervous System	Carrier	5-HT uptake	4	293
+04F04	Glafenine hydrochloride	Metabolism	Carrier	ATP binding cassette B1	4	294
+04F05	Pimethixene maleate	Allergology	GPCR	Histaminergic H1 receptor	4	295
+04F06	Pergolide mesylate	Central Nervous System	GPCR	Dopamine D1, D2, D3 receptor	4	296
+04F07	Acemetacin	Metabolism	Enzyme	Cyclooxygenase	4	297
+04F08	Benzydamine hydrochloride	Central Nervous System	Enzyme	Prostaglandin synthetase	4	298
+04F09	Fipexide hydrochloride	Central Nervous System	Ionotropic receptor	Glutamate receptors	4	299
+04F10	Mifepristone	Endocrinology	Nuclear receptor	Glucocorticoid receptor	4	300
+04F11	Diperodon hydrochloride	Neuromuscular	Carrier	Sodium ion transmembrane transport	4	301
+04G02	Lisinopril	Cardiovascular	Enzyme	HMG-CoA reductase	4	302
+04G03	Lincomycin hydrochloride	Infectiology	Ribosome	50S unit	4	303
+04G04	Telenzepine dihydrochloride	Gastroenterology	GPCR	Muscarinic M1, M2, M3, M4 receptors	4	304
+04G05	Econazole nitrate	Infectiology	Coenzyme	Cytochrome P450 51	4	305
+04G06	Bupivacaine hydrochloride	Neuromuscular	Ion channel	Voltage-gated Na+ channel	4	306
+04G07	Clemastine fumarate	Allergology	GPCR	Histaminergic H1 receptor	4	307
+04G08	Oxytetracycline dihydrate	Infectiology	Ribosome	30S unit	4	308
+04G09	Pimozide	Central Nervous System	GPCR	Dopamine receptors	4	309
+04G10	Amodiaquine dihydrochloride dihydrate	Infectiology	Enzyme	Heme polymerase	4	310
+04G11	Mebeverine hydrochloride	Neuromuscular	GPCR	Muscarinic receptors	4	311
+04H02	Ifenprodil tartrate	Cardiovascular	GPCR	Adrenergic receptor Alpha-1	4	312
+04H03	Flunarizine dihydrochloride	Central Nervous System	Ion channel	Voltage-gated T-type calcium channel	4	313
+04H04	Trifluoperazine dihydrochloride	Central Nervous System	GPCR	Dopamine D1, D2, D3, D4 receptor	4	314
+04H05	Enalapril maleate	Cardiovascular	Enzyme	Angiotensin-converting enzyme	4	315
+04H06	Minocycline hydrochloride	Infectiology	Ribosome	30S unit	4	316
+04H07	Glibenclamide	Endocrinology	Transmembrane receptor	Sulfonylurea receptor K-ATP channel	4	317
+04H08	Guanethidine sulfate	Central Nervous System	Carrier	Noradrenaline uptake	4	318
+04H09	Quinacrine dihydrochloride hydrate	Infectiology	Enzyme	Monoamines oxidases	4	319
+04H10	Clofilium tosylate	Cardiovascular	Ion channel	Potassium voltage-gated channel 	4	320
+04H11	Fluphenazine dihydrochloride	Central Nervous System	GPCR	Dopamin D1 D2 receptors	4	321
+05A02	Streptomycin sulfate	Infectiology	Ribosome	50S unit	5	322
+05A03	Alfuzosin hydrochloride	Cardiovascular	GPCR	Adrenergic  alpha-1d, 1a, 1b receptor	5	323
+05A04	Chlorpropamide	Endocrinology	Transmembrane receptor	Sulfonylurea receptor K-ATP channel	5	324
+05A05	Phenylpropanolamine hydrochloride	Respiratory	GPCR	Adrenergic Alpha 1a, 1b, 1d receptors	5	325
+05A06	Ascorbic acid	Metabolism	Nuclear receptor	nuclear factor kappa B kinase alpha subunit	5	326
+05A07	(L) Methyldopa	Cardiovascular	Enzyme	L-aromatic aminoacid decarboxylase	5	327
+05A08	Cefoperazone dihydrate	Infectiology	Enzyme	Bacterial transpeptidase	5	328
+05A09	Zoxazolamine	Metabolism	Carrier	Uric acid uptake	5	329
+05A10	Tacrine hydrochloride	Central Nervous System	Enzyme	Acetylcholinesterase	5	330
+05A11	Bisoprolol hemifumarate	Cardiovascular	GPCR	Adrenergic  beta-1 receptor	5	331
+05B02	Lopinavir	Infectiology	Enzyme	HIV-1 protease	5	332
+05B03	Practolol	Cardiovascular	GPCR	Adrenergic  beta-1, 2 receptor	5	333
+05B04	Zidovudine	Infectiology	Enzyme	Transcriptase reverse	5	334
+05B05	Sulfisoxazole	Infectiology	Enzyme	Bacterial dihydropteroate synthase	5	335
+05B06	Zaprinast	Cardiovascular	Enzyme	Phosphodiesterase 5	5	336
+05B07	Chlormezanone	Central Nervous System	Not identified		5	337
+05B08	Procainamide hydrochloride	Cardiovascular	Ion channel	Sodium channel alpha subunit	5	338
+05B09	N6-methyladenosine	Oncology	GPCR	adenosine A3 A1 receptor 	5	339
+05B10	Guanfacine hydrochloride	Cardiovascular	GPCR	Adrenergic Alpha 2a receptor	5	340
+05B11	Domperidone	Central Nervous System	GPCR	Dopamine D2, D3 receptor	5	341
+05C02	Furosemide	Metabolism	Carrier	Solute carrier family 12 member 1	5	342
+05C03	Methapyrilene hydrochloride	Allergology	GPCR	Histaminergic H1 receptor	5	343
+05C04	Desipramine hydrochloride	Central Nervous System	Carrier	Norepinephrine transporte	5	344
+05C05	Clorgyline hydrochloride	Central Nervous System	Enzyme	Monoamine oxidase A	5	345
+05C06	Clenbuterol hydrochloride	Neuromuscular	GPCR	Adrenergic  beta-2 receptor	5	346
+05C07	Maprotiline hydrochloride	Central Nervous System	Carrier	Norepinephrine transporter	5	347
+05C08	Thioguanosine	Metabolism	Enzyme	Hypoxanthine-guanine phosphoribosyl transferase	5	348
+05C09	Chlorprothixene hydrochloride	Central Nervous System	GPCR	Dopamine D1, D2 receptor	5	349
+05C10	Ritodrine hydrochloride	Neuromuscular	GPCR	Adrenergic Beta-2 beta-1 receptors	5	350
+05C11	Clozapine	Central Nervous System	GPCR	Serotoninergic 5-HT receptors	5	351
+05D02	Chlorthalidone	Metabolism	Ion channel	Na+	5	352
+05D03	Dobutamine hydrochloride	Cardiovascular	GPCR	Adrenergic Beta-1, beta-2 receptors	5	353
+05D04	Moclobemide	Central Nervous System	Enzyme	Monoamine oxidase A	5	354
+05D05	Clopamide	Metabolism	Carrier	Na+ l-	5	355
+05D06	Hycanthone	Infectiology	Enzyme	DNA-(apurinic or apyrimidinic site) lyase	5	356
+05D07	Adenosine 5'-monophosphate monohydrate	Cardiovascular	Ion channel	Ca2+ channel	5	357
+05D08	Amoxicillin	Metabolism	Enzyme	Bacterial transpeptidase	5	358
+05D09	Pemirolast potassium	Ophthalmology	Not identified		5	359
+05D10	Dextromethorphan hydrobromide monohydrate	Central Nervous System	Nuclear receptor	Sigma opioid receptor	5	360
+05D11	Droperidol	Central Nervous System	GPCR	Alpha-1a adrenergic receptor	5	361
+05E02	Bambuterol hydrochloride	Neuromuscular	GPCR	Adrenergic  beta-2 receptor	5	362
+05E03	Betamethasone	Endocrinology	Nuclear receptor	Glucocorticoid receptor	5	363
+05E04	Colchicine	Metabolism	Protein	Tubulin beta chain	5	364
+05E05	Metergoline	Central Nervous System	GPCR	Serotoninergic 5-HT 2b, 1d receptors	5	365
+05E06	Brinzolamide	Metabolism	Enzyme	Carbonic anhydrase II	5	366
+05E07	Ambroxol hydrochloride	Respiratory	Enzyme	Beta-glucocerebrosidase	5	367
+05E08	Benfluorex	Central Nervous System	Carrier	Dopamine reuptake	5	368
+05E09	Bepridil hydrochloride	Cardiovascular	Ion channel	Ca2+ channel	5	369
+05E10	Meloxicam	Metabolism	Enzyme	Cyclooxygenase-1, 2	5	370
+05E11	Benzbromarone	Cardiovascular	Carrier	Uric acid uptake	5	371
+05F02	Ketotifen fumarate	Allergology	GPCR	Histaminergic H1 receptor	5	372
+05F03	Debrisoquin sulfate	Cardiovascular	Enzyme	Monoamine oxidase B, A	5	373
+05F04	Amethopterin	Immunology	Enzyme	Dihydrofolate reductase	5	374
+05F05	Methylergometrine maleate	Neuromuscular	GPCR	Serotoninergic 5-HT 1a, 2b,2c  receptors	5	375
+05F06	Cefditoren Pivoxil	Infectiology	Protein	Penicillin-binding protein 2B, 1A, 2X	5	376
+05F07	Clofazimine	Infectiology	DNA	DNA	5	377
+05F08	Nafronyl oxalate	Cardiovascular	GPCR	Serotoninergic 5-HT receptors	5	378
+05F09	Bezafibrate	Metabolism	Nuclear receptor	Peroxisome proliferator-activated alpha receptor	5	379
+05F10	Nefazodone hydrochloride	Central Nervous System	GPCR	Serotoninergic 5-HT 1a, 2a receptors	5	380
+05F11	Clebopride maleate	Central Nervous System	GPCR	Dopamine D2 receptor	5	381
+05G02	Lidoflazine	Cardiovascular	Ion channel	HERG K(+)channel	5	382
+05G03	Betaxolol hydrochloride	Cardiovascular	GPCR	Adrenergic  beta-1, 2 receptor	5	383
+05G04	Nicardipine hydrochloride	Cardiovascular	Ion channel	Voltage-gated L-type Ca2+ channel	5	384
+05G05	Probucol	Metabolism	Nuclear receptor	ATP-binding cassette sub-family A member 1	5	385
+05G06	Mitoxantrone dihydrochloride	Oncology	Enzyme	DNA topoisomerase II	5	386
+05G07	GBR 12909 dihydrochloride	Central Nervous System	Carrier	Dopamine reuptake	5	387
+05G08	Carbetapentane citrate	Central Nervous System	GPCR	Sigma1 receptor	5	388
+05G09	Dequalinium dichloride	Infectiology	Enzyme	Protein kinase C alpha, beta	5	389
+05G10	Ketoconazole	Infectiology	Enzyme	Sterol 14-demethylase	5	390
+05G11	Fusidic acid sodium salt	Infectiology	Ribosome	Bacterial elongation factor G	5	391
+05H02	Terbutaline hemisulfate	Respiratory	GPCR	Adrenergic  beta-2 receptor	5	392
+05H03	Ketanserin tartrate hydrate	Cardiovascular	GPCR	Serotoninergic 5-HT2a receptor	5	393
+05H04	Hemicholinium bromide	Neuromuscular	Carrier	Acetylcholine uptake	5	394
+05H05	Kanamycin A sulfate	Infectiology	Ribosome	50S unit	5	395
+05H06	Amikacin hydrate	Infectiology	Ribosome	50S unit	5	396
+05H07	Etoposide	Oncology	Enzyme	DNA topoisomerase II	5	397
+05H08	(Z,E) Clomiphene citrate	Endocrinology	Nuclear receptors	Androgen receptor	5	398
+05H09	Oxantel pamoate	Infectiology	Enzyme	Fumarate reductase	5	399
+05H10	Prochlorperazine dimaleate	Central Nervous System	GPCR	Dopamine D2 receptor	5	400
+05H11	Hesperidin	Dermatology	Ion channel	calcium voltage-gated channel subunit alpha1	5	401
+06A02	Testosterone propionate	Endocrinology	Nuclear receptor	Androgen Receptor	6	402
+06A03	Haloprogin	Infectiology	GPCR	Dopamine D1, D3 receptor	6	403
+06A04	(L) Thyroxine	Endocrinology	Nuclear receptor	Thyroid hormone receptor alpha, beta-1	6	404
+06A05	Idebenone	Oncology	Enzyme	NADH oxidase (complexes I, III and IV)	6	405
+06A06	Pepstatin A	Infectiology	Enzyme	Aspartic proteases irreversible	6	406
+06A07	Delavirdine	Infectiology	Enzyme	nonnucleoside reverse transcriptase	6	407
+06A08	Adamantamine fumarate	Infectiology	Ionotropic receptor	Glutamate [NMDA] receptor	6	408
+06A09	Butoconazole nitrate	Infectiology	Coenzyme	Cytochrome P450 51	6	409
+06A10	Amiodarone hydrochloride	Cardiovascular	Ion channel	Voltage-gated T-type calcium channel	6	410
+06A11	Amphotericin B	Infectiology	Protein	Ergosterol	6	411
+06B02	Dienogest	Endocrinology	Nuclear receptor	Progesterone receptor	6	412
+06B03	Amifostine	Diagnostic	Enzyme	Alkaline phosphatase placental-like	6	413
+06B04	Carbarsone	Infectiology	Protein	nonstructural protein 1 (Influenza A virus)	6	414
+06B05	Amlodipine	Cardiovascular	Ion channel	Voltage-gated L-type Ca2+ channel	6	415
+06B06	Modafinil	Central Nervous System	Carrier	Dopamine reuptake	6	416
+06B07	Bacampicillin hydrochloride	Infectiology	Enzyme	Bacterial transpeptidase	6	417
+06B08	Lamivudine	Infectiology	Enzyme	HIV reverse transcriptase	6	418
+06B09	Biotin	Metabolism	Enzyme	ABL proto-oncogene 1, non-receptor tyrosine kinase	6	419
+06B10	Bisacodyl	Gastroenterology	Ion channel	Na+	6	420
+06B11	Erlotinib	Oncology	Enzyme	Serine/threonine-protein kinase B-raf	6	421
+06C02	Suloctidil	Neuromuscular	Ion channel	calcium channel activity	6	422
+06C03	Zotepine	Central Nervous System	GPCR	Dopamine D2 / 5-HT2 receptors	6	423
+06C04	Carisoprodol	Central Nervous System	Ionotropic receptor	GABA-A receptor	6	424
+06C05	Cephalosporanic acid, 7-amino	Infectiology	Enzyme	Bacterial transpeptidase	6	425
+06C06	Linagliptin	Metabolism	Enzyme	Dipeptidyl peptidase 4	6	426
+06C07	Buflomedil hydrochloride	Cardiovascular	Enzyme	3-beta-hydroxysteroid-delta(8),delta(7)-isomerase	6	427
+06C08	Dibenzepine hydrochloride	Central Nervous System	GPCR	Muscarinic acetylcholine receptor	6	428
+06C09	Roxatidine acetate hydrochloride	Gastroenterology	GPCR	Histamine H2 receptor	6	429
+06C10	Valacyclovir hydrochloride	Infectiology	Enzyme	Human herpesvirus 1 DNA polymerase	6	430
+06C11	Cisapride	Gastroenterology	GPCR	Serotoninergic 5-HT4 receptor	6	431
+06D02	Pefloxacin	Infectiology	Enzyme	DNA gyrase	6	432
+06D03	Corticosterone	Endocrinology	Nuclear receptor	Glucocorticoid receptor	6	433
+06D04	Cyanocobalamin	Metabolism	Enzyme	Methionine synthase	6	434
+06D05	Cefadroxil	Infectiology	Enzyme	Bacterial transpeptidase	6	435
+06D06	Cyclosporin A	Immunology	Enzyme	Calcineurine phosphatase	6	436
+06D07	Digitoxigenin	Cardiovascular	Enzyme	Na+ K+ ATPase	6	437
+06D08	Digoxin	Cardiovascular	Enzyme	Na+ K+ ATPase	6	438
+06D09	Doxorubicin hydrochloride	Infectiology	Enzyme	DNA topoisomerase II	6	439
+06D10	Carbimazole	Metabolism	Enzyme	Thyroid peroxidase	6	440
+06D11	Epiandrosterone	Endocrinology	Ion channel	Voltage-gated L-type calcium channel	6	441
+06E02	Estradiol-17 beta	Endocrinology	Nuclear receptor	Estrogen receptor alpha, beta	6	442
+06E03	Clobutinol hydrochloride	Central Nervous System	Ion channel	HERG	6	443
+06E04	Nebivolol hydrochloride	Cardiovascular	GPCR	Beta-1 adrenergic receptor	6	444
+06E05	Oxcarbazepine	Central Nervous System	Ion channel	Voltage-gated Na+ channel	6	445
+06E06	Cyclobenzaprine hydrochloride	Neuromuscular	GPCR	Serotonin 2 (5-HT2) receptor	6	446
+06E07	Carteolol hydrochloride	Cardiovascular	GPCR	Adrenergic  beta-1, 2 receptor	6	447
+06E08	Hydrocortisone	Endocrinology	Nuclear receptor	Glucocorticoid receptor	6	448
+06E09	Pitavastatin calcium	Metabolism	Enzyme	HMG-CoA reductase	6	449
+06E10	Pilocarpine nitrate	Ophthalmology	GPCR	Muscarinic acetylcholine receptor	6	450
+06E11	Dicloxacillin sodium salt hydrate	Infectiology	Enzyme	Bacterial transpeptidase	6	451
+06F02	Alizapride hydrochloride	Central Nervous System	GPCR	Dopamine D2 receptors	6	452
+06F03	Stanozolol	Endocrinology	Nuclear receptor	3-Ketosteroid receptor	6	453
+06F04	Calcipotriene	Dermatology	Nuclear receptor	Vitamin D receptor	6	454
+06F05	Linezolid	Infectiology	Enzyme	Transpeptidase	6	455
+06F06	Mebhydroline 1,5-naphtalenedisulfonate	Allergology	GPCR	Histaminergic H1 receptor	6	456
+06F07	Meclocycline sulfosalicylate	Infectiology	Ribosome	30S unit	6	457
+06F08	Meclozine dihydrochloride	Allergology	GPCR	Histaminergic H1 receptor	6	458
+06F09	Melatonin	Central Nervous System	GPCR	Melatonin receptor 1A, 1B	6	459
+06F10	Butalbital	Central Nervous System	Ion channel	"GABA-A receptor; anion channel"	6	460
+06F11	Dinoprost trometamol	Endocrinology	GPCR	Prostanoid FP receptor	6	461
+06G02	Tropisetron hydrochloride	Central Nervous System	Ionotropic receptor	Serotoninergic 5-HT3 receptor	6	462
+06G03	Cefixime	Infectiology	Protein	Bacterial penicillin-binding protein	6	463
+06G04	Metrizamide	Diagnostic	Not identified		6	464
+06G05	Quetiapine hemifumarate	Central Nervous System	GPCR	Dopamine receptors	6	465
+06G06	Tosufloxacin hydrochloride	Infectiology	Enzyme	Bacterial DNA gyrase	6	466
+06G07	Efavirenz	Infectiology	Enzyme	Reverse transcriptase	6	467
+06G08	Rifapentine	Infectiology	Enzyme	DNA-dependent RNA polymerase	6	468
+06G09	Neostigmine bromide	Diagnostic	Enzyme	Acetylcholinesterase	6	469
+06G10	Niridazole	Infectiology	DNA	DNA biosynthetic process	6	470
+06G11	Ceforanide	Infectiology	Protein	Bacterial penicillin-binding protei	6	471
+06H02	Vatalanib	Oncology	Enzyme	Kinase	6	472
+06H03	Itopride	Metabolism	GPCR	Dopamine D2 receptor	6	473
+06H04	Cefotetan	Infectiology	Protein	Bacterial penicillin-binding protein	6	474
+06H05	Fentiazac	Metabolism	Enzyme	Cyclooxygenase	6	475
+06H06	Brompheniramine maleate	Allergology	GPCR	Histaminergic H1 receptor	6	476
+06H07	Primaquine diphosphate	Infectiology	Enzyme	Heme polymerase	6	477
+06H08	Progesterone	Endocrinology	Nuclear receptor	Progesterone receptor 	6	478
+06H09	Felodipine	Neuromuscular	Ion channel	Voltage-gated L-type Ca2+ channel	6	479
+06H10	Raclopride	Central Nervous System	GPCR	Dopamine D2, D3, D4 receptors	6	480
+06H11	Closantel	Infectiology	Not identified		6	481
+07A02	Serotonin hydrochloride	Central Nervous System	GPCR	Serotoninergic 5-HT receptors	7	482
+07A03	Cefotiam hydrochloride	Infectiology	Protein	Bacterial penicillin-binding protein	7	483
+07A04	Rofecoxib	Metabolism	Enzyme	Cyclooxygenase 2	7	484
+07A05	Benperidol	Central Nervous System	GPCR	Dopamine D2 receptor	7	485
+07A06	Cefaclor hydrate	Infectiology	Enzyme	Bacterial transpeptidase	7	486
+07A07	Colistin sulfate	Infectiology	Membrane		7	487
+07A08	Daunorubicin hydrochloride	Infectiology	Enzyme	DNA topoisomerase I and II alpha	7	488
+07A09	Dosulepin hydrochloride	Central Nervous System	Protein	Tumor protein p53	7	489
+07A10	Ceftazidime pentahydrate	Infectiology	Protein	Penicillin-binding protein 1A, 1B, 2,3,4	7	490
+07A11	Iobenguane sulfate	Oncology	Coenzyme	Cytochrome P450	7	491
+07B02	Metixene hydrochloride	Central Nervous System	GPCR	Muscarinic acetylcholine receptor	7	492
+07B03	Nitrofural	Infectiology	DNA	DNA	7	493
+07B04	Omeprazole	Gastroenterology	Enzyme	Potassium-transporting ATPase	7	494
+07B05	Propylthiouracil	Metabolism	Enzyme	Thyroid peroxidase	7	495
+07B06	Terconazole	Infectiology	Enzyme	Sterol 14-demethylase	7	496
+07B07	Tiaprofenic acid	Central Nervous System	Enzyme	Cyclooxygenase	7	497
+07B08	Vancomycin hydrochloride	Infectiology	Enzyme	Bacterial mucopeptide biosynthesis	7	498
+07B09	Artemisinin	Infectiology	Not identified	PfATP6, Plasmodium falciparum	7	499
+07B10	Propafenone hydrochloride	Cardiovascular	GPCR	Adrenergic Beta receptors	7	500
+07B11	Ethamivan	Central Nervous System	Coenzyme	Cytochrome P450 family 1A2	7	501
+07C02	Vigabatrin hydrochloride	Central Nervous System	Enzyme	Gamma-amino-N-butyrate transaminase	7	502
+07C03	Biperiden hydrochloride	Central Nervous System	GPCR	Muscarinic receptor M1	7	503
+07C04	Cetirizine dihydrochloride	Allergology	GPCR	Histamine H1 receptor	7	504
+07C05	Etifenin	Diagnostic	Not identified	Chelating agent	7	505
+07C06	Metaproterenol sulfate	Respiratory	GPCR	Beta-2 adrenergic receptor	7	506
+07C07	Sisomicin sulfate	Infectiology	Ribosome	50S unit	7	507
+07C08	Sibutramine hydrochloride	Central Nervous System	Carrier	Sodium-dependent noradrenaline transporter	7	508
+07C09	Acenocoumarol	Hematology	Enzyme	Vitamin K epoxide reductase	7	509
+07C10	Bromperidol	Central Nervous System	GPCR	Dopamine D2 receptor	7	510
+07C11	Cyclizine hydrochloride	Allergology	GPCR	Histamine H1 receptor	7	511
+07D02	Fluoxetine hydrochloride	Central Nervous System	Carrier	Serotonin transporter	7	512
+07D03	Iohexol	Diagnostic	Not identified	Vessels and anatomical structures	7	513
+07D04	Norcyclobenzaprine	Gastroenterology	GPCR	5-hydroxytryptamine receptor 2A	7	514
+07D05	Pyrazinamide	Infectiology	Enzyme	Fatty acid synthase	7	515
+07D06	Trimethadione	Central Nervous System	Ion channel	Ca2+ channel voltage dependant	7	516
+07D07	Lovastatin	Metabolism	Enzyme	HMG-CoA reductase	7	517
+07D08	Nystatine	Infectiology	Membrane		7	518
+07D09	Budesonide	Endocrinology	Coenzyme	Cytochrome P450 3A4	7	519
+07D10	Imipenem	Infectiology	Enzyme	D-alanyl-D-alanine carboxypeptidase DacA DacB	7	520
+07D11	Sulfasalazine	Infectiology	Enzyme	15-Hydroxydehydrogenase	7	521
+07E02	Lofexidine	Cardiovascular	GPCR	Adrenergic Alpha 2 receptors	7	522
+07E03	Thiostrepton	Infectiology	Protein	Forkhead box protein M1	7	523
+07E04	Miglitol	Endocrinology	Enzyme	 Alpha-glucosidase	7	524
+07E05	Tiabendazole	Infectiology	Protein	Microtubule	7	525
+07E06	Rifampicin	Infectiology	Enzyme	DNA-directed RNA polymerase subunit beta	7	526
+07E07	Ethionamide	Infectiology	Enzyme	Enoyl-[acyl-carrier-protein] reductase	7	527
+07E08	Tenoxicam	Central Nervous System	Enzyme	Cyclooxygenase	7	528
+07E09	Triflusal	Hematology	Enzyme	Cyclooxygenase-1	7	529
+07E10	Mesoridazine besylate	Central Nervous System	GPCR	Dopamine D2 receptor	7	530
+07E11	Trolox	Metabolism	Not identified	Oxidative Stress	7	531
+07F02	Pirenperone	Central Nervous System	GPCR	Serotonine 5-HT2b, 2a, 2c, 7 receptor	7	532
+07F03	Grepafloxacin	Infectiology	Enzyme	DNA topoisomerase II	7	533
+07F04	Phenacetin	Central Nervous System	Enzyme	Cyclooxygenase-1, 2	7	534
+07F05	Atovaquone	Infectiology	Protein	Cytochrome b	7	535
+07F06	Methoxamine hydrochloride	Cardiovascular	GPCR	Adrenergic Alpha 1D, 1A receptors	7	536
+07F07	(S,-) Atenolol	Cardiovascular	GPCR	Adrenergic  beta-1 receptor	7	537
+07F08	Piracetam	Central Nervous System	Ionotropic receptor	Glutamate receptor ionotropic, AMPA 1, 2 and 3	7	538
+07F09	Phenindione	Hematology	Enzyme	Vitamin k epoxide reductase complex subunit 1	7	539
+07F10	Thiocolchicoside	Central Nervous System	Ionotropic receptor	GABAa receptor	7	540
+07F11	Clorsulon	Infectiology	Enzyme	Fasciola phosphoglycerate kinase	7	541
+07G02	Ciclopirox ethanolamine	Infectiology	Cell	Aluminium	7	542
+07G03	Probenecid	Metabolism	Carrier	Solute carrier family 22 member 11, 6, 8	7	543
+07G04	Betahistine mesylate	Allergology	GPCR	Histamine H3 receptor	7	544
+07G05	Tobramycin	Infectiology	Ribosome	30S ribosomal protein S12	7	545
+07G06	Tetramisole hydrochloride	Immunology	Enzyme	Alkaline phosphatase	7	546
+07G07	Pregnenolone	Endocrinology	GPCR	Cannabinoid CB1 receptor	7	547
+07G08	Molsidomine	Cardiovascular	Not identified	NO production	7	548
+07G09	Chloroquine diphosphate	Infectiology	Enzyme	Heme polymerase	7	549
+07G10	Trimetazidine dihydrochloride	Cardiovascular	Enzyme	Trifunctional enzyme subunit beta, mitochondrial	7	550
+07G11	Ropivacaine hydrochloride	Neuromuscular	Ion channel	Sodium channel protein type V alpha subunit	7	551
+07H02	Hexetidine	Infectiology	Membrane		7	552
+07H03	Selegiline hydrochloride	Central Nervous System	Enzyme	Monoamine oxidase B, A	7	553
+07H04	Pentamidine isethionate	Infectiology	Enzyme	tRNA (cytosine(38)-C(5))-methyltransferase	7	554
+07H05	Tolazamide	Metabolism	Transmembrane receptor	Sulfonylurea receptor K-ATP channel	7	555
+07H06	Nifuroxazide	Infectiology	DNA	Signal transducer and activator of transcription 3	7	556
+07H07	Mirtazapine	Central Nervous System	GPCR	Adrenergic receptor alpha-2	7	557
+07H08	Dirithromycin	Infectiology	Ribosome	Bacterial 70S ribosome	7	558
+07H09	Gliclazide	Metabolism	Ion channel	K+ channel voltage dependant	7	559
+07H10	Tazarotene	Dermatology	Nuclear receptor	Retinoic acid receptor alpha, beta, gamma	7	560
+07H11	Prenylamine lactate	Cardiovascular	Ion channel	Ca2+ channel	7	561
+08A02	Ziprasidone  hydrochloride monohydrate	Central Nervous System	GPCR	Dopamine D2 receptor	8	562
+08A03	Pomalidomide	Oncology	Receptor	    Tumor necrosis factor receptor	8	563
+08A04	Pyridostigmine iodide	Central Nervous System	Enzyme	Acetylcholinesterase	8	564
+08A05	Pentobarbital	Central Nervous System	Ionotropic receptor	"GABA-A receptor; anion channel"	8	565
+08A06	Atropine sulfate monohydrate	Ophthalmology	GPCR	Muscarinic receptor M1, M2, M3	8	566
+08A07	Eserine hemisulfate salt	Central Nervous System	Enzyme	Acetylholinesterase	8	567
+08A08	Itraconazole	Infectiology	Coenzyme	Cytochrome P450 51	8	568
+08A09	Acarbose	Endocrinology	Enzyme	Lysosomal Alpha-glucosidase	8	569
+08A10	Entacapone	Central Nervous System	Enzyme	Catechol O-methyltransferase	8	570
+08A11	Nicotinamide	Dermatology	Enzyme	NAD-dependent deacetylase sirtuin 3, 1, 2	8	571
+08B02	Tetracaine hydrochloride	Neuromuscular	Ion channel	Voltage-gated Na+ channel	8	572
+08B03	Mometasone furoate	Endocrinology	Nuclear receptor	Glucocorticoid receptor	8	573
+08B04	Troglitazone	Metabolism	Nuclear receptor	Peroxisome proliferator-activated gamma receptor	8	574
+08B05	Dacarbazine	Oncology	DNA	Alkylating agent	8	575
+08B06	Tenatoprazole	Metabolism	Pump	H+ pump	8	576
+08B07	Acetopromazine maleate salt	Central Nervous System	GPCR	Dopamine receptors	8	577
+08B08	Escitalopram oxalate	Central Nervous System	Carrier	Serotonin transporter	8	578
+08B09	Ropinirole hydrochloride	Central Nervous System	GPCR	Dopamine D2 receptor	8	579
+08B10	Lacidipine	Cardiovascular	Ion channel	Voltage-gated L-type Ca2+ channel	8	580
+08B11	Argatroban	Hematology	Enzyme	Thrombine	8	581
+08C02	Reboxetine mesylate	Central Nervous System	Carrier	Noradrenaline uptake	8	582
+08C03	Camylofine chlorhydrate	Gastroenterology	GPCR	Muscarinic acetylcholine receptor	8	583
+08C04	Papaverine hydrochloride	Cardiovascular	Enzyme	Phosphodiesterase 10A	8	584
+08C05	Yohimbine hydrochloride	Cardiovascular	GPCR	Serotonin receptor 5-HT1B,  5-HT1D	8	585
+08C06	Voriconazole	Infectiology	Enzyme	Ergosterol synthesis	8	586
+08C07	Teriflunomide	Immunology	Enzyme	Dihydroorotate dehydrogenase	8	587
+08C08	Cilostazol	Hematology	Enzyme	Phosphodiesterase 3	8	588
+08C09	Galanthamine hydrobromide	Central Nervous System	Enzyme	Acetylcholinesterase	8	589
+08C10	Azelastine hydrochloride	Immunology	GPCR	Histamine H1 receptor	8	590
+08C11	Etretinate	Dermatology	Nuclear receptor	Retinoic acid receptor alpha	8	591
+08D02	Emedastine difumarate	Allergology	GPCR	Histaminergic H1 receptor	8	592
+08D03	Etofenamate	Metabolism	Enzyme	Cyclooxygenase-1,2	8	593
+08D04	Zaleplon	Central Nervous System	Ionotropic receptor	GABA-A receptor alpha-1, beta-2, gamma-2	8	594
+08D05	Diclofenac sodium	Central Nervous System	Enzyme	Cyclooxygenase-1, 2	8	595
+08D06	Exemestane	Endocrinology	Coenzyme	Cytochrome P450 19A1	8	596
+08D07	Fomepizole	Metabolism	Enzyme	Alcohol dehydrogenase	8	597
+08D08	Temozolomide	Oncology	DNA	DNA	8	598
+08D09	Xylazine	Central Nervous System	GPCR	Adrenergic Alpha 2 receptor	8	599
+08D10	Celiprolol hydrochloride	Cardiovascular	GPCR	Adrenergic  beta-1 receptor	8	600
+08D11	Zopiclone	Central Nervous System	Ionotropic receptor	GABA-A receptor	8	601
+08E02	Tranilast	Allergology	Not identified	Prostaglandin Synthesis and Regulation	8	602
+08E03	Tizanidine hydrochloride	Metabolism	GPCR	Adrenergic receptor alpha-2	8	603
+08E04	Zafirlukast	Respiratory	GPCR	Cysteinyl leukotriene receptor	8	604
+08E05	Butenafine hydrochloride	Infectiology	Enzyme	Ergosterol synthesis	8	605
+08E06	Carbadox	Infectiology	Not identified		8	606
+08E07	Rimantadine hydrochloride	Infectiology	Protein	Matrix protein 2	8	607
+08E08	Tirofiban hydrochloride	Hematology	Receptor	Platelet glycoprotein  IIb/IIIa receptor	8	608
+08E09	Oxibendazol	Metabolism	Protein	Tubulin alpha chain	8	609
+08E10	Ipsapirone	Central Nervous System	GPCR	Serotoninergic 5-HT1A receptor	8	610
+08E11	Hydroxychloroquine sulfate	Metabolism	Receptor	Toll-like receptor7, 9	8	611
+08F02	Dithiazanine iodide	Infectiology	Not identified		8	612
+08F03	Fenipentol	Metabolism	Not identified		8	613
+08F04	Diosmin	Cardiovascular	Not identified	Signal transducer and activator of transcription 3	8	614
+08F05	Carbidopa	Central Nervous System	Enzyme	Aromatic-L-amino-acid decarboxylase	8	615
+08F06	(-) Emtricitabine	Infectiology	Enzyme	Human immunodeficiency virus type 1 reverse transcriptase	8	616
+08F07	Demecarium bromide	Ophthalmology	Enzyme	Acetylcholinesterase	8	617
+08F08	Tolvaptan	Cardiovascular	GPCR	Arginine vasopressin receptor 2	8	618
+08F09	Acipimox	Metabolism	GPCR	Hydroxycarboxylic acid receptor 2	8	619
+08F10	Diflorasone Diacetate	Endocrinology	Nuclear receptor	Glucocorticoid receptor	8	620
+08F11	Acamprosate calcium	Central Nervous System	Ionotropic receptor	NMDA receptors	8	621
+08G02	Mizolastine	Allergology	GPCR	Histaminergic H1 receptor	8	622
+08G03	Amisulpride	Central Nervous System	GPCR	Dopamine D2, D3 receptor	8	623
+08G04	Pyridoxine hydrochloride	Metabolism	Protein	Alpha-1-antichymotrypsin	8	624
+08G05	Mercaptopurine	Immunology	Enzyme	Hypoxanthine-guanine phosphoribosyltransferase	8	625
+08G06	Cytarabine	Oncology	Ribosome	30S unit	8	626
+08G07	Racecadotril	Gastroenterology	Enzyme	Enkephalinase	8	627
+08G08	Folic acid	Metabolism	Not identified	folic acid-containing compound metabolic process	8	628
+08G09	Benazepril hydrochloride	Cardiovascular	Enzyme	Angiotensin-converting enzyme	8	629
+08G10	Aniracetam	Central Nervous System	Ionotropic receptor	Glutamate receptor ionotropic AMPA	8	630
+08G11	Dimethisoquin hydrochloride	Neuromuscular	Receptor	"Neuronal acetylcholine receptor; alpha4/beta4"	8	631
+08H02	Alendronate sodium	Metabolism	Enzyme	Farnesyl pyrophosphate synthase	8	632
+08H03	Dipivefrin hydrochloride	Ophthalmology	GPCR	Alpha-2a, 1a adrenergic receptor	8	633
+08H04	Thiorphan	Gastroenterology	Enzyme	Membrane metallo-endopeptidase	8	634
+08H05	Tomoxetine hydrochloride	Central Nervous System	Carrier	Noradrenaline uptake	8	635
+08H06	Aceclidine hydrochloride	Ophthalmology	GPCR	Muscarinic acetylcholine receptor M4, M3, M2	8	636
+08H07	Penciclovir	Infectiology	Enzyme	DNA viral polymerase	8	637
+08H08	Levetiracetam	Central Nervous System	Protein	Synaptic vesicle glycoprotein 2A	8	638
+08H09	Dexfenfluramine hydrochloride	Central Nervous System	GPCR	Serotoninergic 5-HT receptors	8	639
+08H10	Etoricoxib	Central Nervous System	Enzyme	Cyclooxygenase 2	8	640
+08H11	Sertindole	Central Nervous System	GPCR	Dopamine D2 / 5-HT2 receptors	8	641
+09A02	Sulmazole	Cardiovascular	Enzyme	Phosphodiesterase 3	9	642
+09A03	Gefitinib	Oncology	Receptor	Epidermal growth factor receptor B1	9	643
+09A04	Flunisolide	Endocrinology	Nuclear receptor	Glucocorticoid receptor	9	644
+09A05	Citiolone	Respiratory	Not identified		9	645
+09A06	Flurandrenolide	Dermatology	Nuclear receptor	Glucocorticoid receptor	9	646
+09A07	Oxiconazole nitrate	Infectiology	Enzyme	Ergosterol synthetase	9	647
+09A08	Rebamipide	Metabolism	Enzyme	AMP-activated protein kinase	9	648
+09A09	Nilvadipine	Cardiovascular	Ion channel	Voltage-gated L-type Ca2+ channel	9	649
+09A10	Etanidazole	Oncology	Enzyme	Glutathione-S-transferase	9	650
+09A11	Pinaverium bromide	Neuromuscular	Ion channel	Voltage-gated L-type calcium channel alpha-1C subunit	9	651
+09B02	Glimepiride	Endocrinology	Transmembrane receptor	Sulfonylurea receptor K-ATP channel	9	652
+09B03	Picrotoxinin	Central Nervous System	Ionotropic receptor	GABA-A receptor	9	653
+09B04	Mepenzolate bromide	Neuromuscular	GPCR	Muscarinic receptors M3, M2, M1	9	654
+09B05	Benfotiamine	Metabolism	Not identified		9	655
+09B06	Halcinonide	Dermatology	Nuclear receptor	Glucocorticoid receptor	9	656
+09B07	Lanatoside C	Cardiovascular	Enzyme	Na+ K+ ATPase	9	657
+09B08	Benzamil hydrochloride	Metabolism	Ion channel	Amiloride-sensitive sodium channel alpha-subunit	9	658
+09B09	Suxibuzone	Central Nervous System	Enzyme	Prostaglandin G/H synthase 2	9	659
+09B10	Kinetin	Dermatology	Not identified		9	660
+09B11	Avermectin B1	Infectiology	Ionotropic receptor	Glutamate receptors	9	661
+09C02	Pranlukast	Respiratory	GPCR	Cysteinyl leukotriene receptor 1	9	662
+09C03	D,L-Penicillamine	Central Nervous System	Not identified	Copper	9	663
+09C04	Zileuton	Respiratory	Enzyme	Arachidonate 5-lipoxygenase	9	664
+09C05	Loratadine	Allergology	GPCR	Histaminergic H1 receptor	9	665
+09C06	Tetraethylenepentamine pentahydrochloride	Metabolism	Not identified	Bile acid sequestrant	9	666
+09C07	Nisoldipine	Cardiovascular	Ion channel	Voltage-gated L-type Ca2+ channel	9	667
+09C08	Acefylline	Central Nervous System	GPCR	Adenosine A2b receptor	9	668
+09C09	Acitretin	Dermatology	Nuclear receptors	Retinoid X receptor gamma/retinoic acid receptor alpha	9	669
+09C10	Zonisamide	Central Nervous System	Enzyme	Carbonic anhydrase	9	670
+09C11	Irsogladine maleate	Metabolism	Enzyme	Phosphodiesterase 4	9	671
+09D02	Dydrogesterone	Endocrinology	Nuclear receptor	Progesterone receptor	9	672
+09D03	Sumatriptan succinate	Central Nervous System	GPCR	Serotonine 5-HT1d, b, a , f receptor	9	673
+09D04	Opipramol dihydrochloride	Central Nervous System	GPCR	Sigma opioid receptor	9	674
+09D05	Nalidixic acid sodium salt	Infectiology	Enzyme	Bacterial DNA gyrase	9	675
+09D06	Oxacillin sodium	Infectiology	Enzyme	Transpeptidase	9	676
+09D07	Beta-Escin	Metabolism	Enzyme	Pancreatic triacylglycerol lipase	9	677
+09D08	Thiamine hydrochloride	Immunology	Enzyme	Thiamin pyrophosphokinase 1	9	678
+09D09	Tazobactam	Infectiology	Enzyme	Beta-lactamase	9	679
+09D10	Ibandronate sodium	Metabolism	Enzyme	Farnesyl pyrophosphate synthase	9	680
+09D11	Warfarin	Hematology	Enzyme	Vitamin K epoxide reductase	9	681
+09E02	Pranoprofen	Metabolism	Not identified	Prostaglandin biosynthetic process	9	682
+09E03	Secnidazole	Infectiology	Not identified	Trichomonas vaginalis	9	683
+09E04	Tadalafil	Cardiovascular	Enzyme	Phosphodiesterase 5A	9	684
+09E05	Mirabegron	Neuromuscular	GPCR	Beta-3 adrenergic receptor	9	685
+09E06	Ibutilide fumarate	Cardiovascular	Ion channel	Voltage-gated L-type calcium channel alpha-1C subunit	9	686
+09E07	Tigecycline	Infectiology	Ribosome	Bacterial 70S ribosome	9	687
+09E08	Tramadol hydrochloride	Central Nervous System	GPCR	Opioid receptor delta, mu, kappa	9	688
+09E09	Estropipate piperazine salt	Endocrinology	Nuclear receptor	Estrogen receptor alpha	9	689
+09E10	N-Butylscopolammonium bromide	Central Nervous System	GPCR	Muscarinic receptor M2, M3	9	690
+09E11	Irinotecan hydrochloride trihydrate	Oncology	Enzyme	DNA topoisomerase I	9	691
+09F02	Tylosin	Infectiology	Ribosome	50S unit	9	692
+09F03	Citalopram hydrobromide	Central Nervous System	Carrier	Serotonin transporter	9	693
+09F04	Promazine hydrochloride	Central Nervous System	GPCR	Dopamine D1, D2, D3, D4 receptor	9	694
+09F05	Sulfamerazine	Infectiology	Enzyme	Folic acid synthesis	9	695
+09F06	Venlafaxine	Central Nervous System	Carrier	Serotonin transporter	9	696
+09F07	Ethotoin	Central Nervous System	Ion channel	Sodium channel protein type V alpha subunit	9	697
+09F08	Dasabuvir	Infectiology	Enzyme	 NS5B palm polymerase	9	698
+09F09	Tetrahydrozoline hydrochloride	Cardiovascular	GPCR	Adrenergic alpha receptor	9	699
+09F10	Hexestrol	Endocrinology	Nuclear receptors	Estrogen receptor beta, alpha	9	700
+09F11	Cefmetazole sodium salt	Infectiology	Enzyme	Bacterial transpeptidase	9	701
+09G02	Trihexyphenidyl-D,L hydrochloride	Central Nervous System	GPCR	Muscarinic receptors M1, M3, M4, M5	9	702
+09G03	Succinylsulfathiazole	Infectiology	Enzyme	Folic acid synthesis	9	703
+09G04	Famprofazone	Central Nervous System	GPCR	cholinergic receptor muscarinic 4	9	704
+09G05	Bromopride	Central Nervous System	GPCR	Dopamine D2 receptor	9	705
+09G06	Methyl benzethonium chloride	Infectiology	Membrane		9	706
+09G07	Chlorcyclizine hydrochloride	Allergology	GPCR	Histaminergic H1 receptor	9	707
+09G08	Diphenylpyraline hydrochloride	Allergology	GPCR	Histaminer H1 receptor	9	708
+09G09	Benzethonium chloride	Infectiology	Membrane		9	709
+09G10	Trioxsalen	Dermatology	DNA	DNA	9	710
+09G11	Doxofylline	Respiratory	Enzyme	Phosphodiesterases	9	711
+09H02	Sulfabenzamide	Infectiology	Enzyme	Folic acid synthesis	9	712
+09H03	Benzocaine	Neuromuscular	Ion channel	Voltage-gated Na+ channel	9	713
+09H04	Dipyrone sodium salt	Central Nervous System	Enzyme	Lysosomal alpha-glucosidase	9	714
+09H05	Isosorbide dinitrate	Cardiovascular	Enzyme	Soluble guanylate cyclase	9	715
+09H06	Sulfachloropyridazine	Infectiology	Enzyme	Folic acid synthesis	9	716
+09H07	Pramoxine hydrochloride	Neuromuscular	Ion channel	Sodium channel alpha subunit	9	717
+09H08	Finasteride	Endocrinology	Enzyme	Steroid 5-alpha-reductase 2	9	718
+09H09	Fluorometholone	Endocrinology	Nuclear receptor	Glucocorticoid receptor	9	719
+09H10	Cephalothin sodium salt	Infectiology	Enzyme	Bacterial transpeptidase	9	720
+09H11	Cefuroxime sodium salt	Infectiology	Enzyme	Bacterial transpeptidase	9	721
+10A02	Althiazide	Metabolism	Protein	Na+ Cl- transporter	10	722
+10A03	Isopyrin hydrochloride	Central Nervous System	Enzyme	Cyclooxygenases	10	723
+10A04	Phenethicillin potassium salt	Infectiology	Enzyme	Bacterial transpeptidase	10	724
+10A05	Sulfamethoxypyridazine	Infectiology	Enzyme	Folic acid synthesis	10	725
+10A06	Deferoxamine mesylate	Diagnostic	Not identified	Iron chelating agent	10	726
+10A07	Mephentermine hemisulfate	Cardiovascular	GPCR	Adrenergic alpha receptors	10	727
+10A08	Liranaftate	Infectiology	Enzyme	Squalene epoxidase fungal	10	728
+10A09	Sulfadimethoxine	Infectiology	Enzyme	Folic acid synthesis	10	729
+10A10	Sulfanilamide	Infectiology	Enzyme	Folic acid synthesis	10	730
+10A11	Balsalazide disodium salt	Gastroenterology	Not identified	arachidonic acid metabolic process	10	731
+10B02	Sulfaquinoxaline sodium salt	Infectiology	Enzyme	Batcerial dihydrofolate synthetase	10	732
+10B03	Streptozotocin	Oncology	Receptor	TGF-beta receptor type-1	10	733
+10B04	Metoprolol-(+)-tartrate salt	Cardiovascular	GPCR	Adrenergic  beta-1 receptor	10	734
+10B05	Flumethasone	Metabolism	Nuclear receptor	Glucocorticoid receptor	10	735
+10B06	Flecainide acetate	Cardiovascular	Ionotropic receptor	Sodium channel protein type V alpha subunit	10	736
+10B07	Cefazolin sodium salt	Metabolism	Enzyme	Bacterial transpeptidase	10	737
+10B08	Trimetozine	Central Nervous System	Not identified	Unknown	10	738
+10B09	Folinic acid calcium salt	Hematology	Enzyme	Dihydrofolate reductase	10	739
+10B10	Levonordefrin	Cardiovascular	GPCR	Adrenergic receptor alpha-2	10	740
+10B11	Amprenavir	Infectiology	Nuclear receptor	Pregnane X receptor	10	741
+10C02	Bimatoprost	Ophthalmology	GPCR	Prostanoid FP receptor	10	742
+10C03	Sulfamethizole	Metabolism	Enzyme	Folic acid synthesis	10	743
+10C04	Medrysone	Metabolism	Nuclear receptor	Glucocorticoid receptor	10	744
+10C05	Flunixin meglumine	Central Nervous System	Enzyme	Prostaglandin G/H synthase 2	10	745
+10C06	Spiramycin	Metabolism	Ribosome	50S unit	10	746
+10C07	Glycopyrrolate bromide	Gastroenterology	GPCR	Muscarinic acetylcholine receptor M1, M2, M3, M4, M5	10	747
+10C08	Aprepitant	Metabolism	GPCR	Neurokinin 1 receptor	10	748
+10C09	Monensin sodium salt	Infectiology	Membrane		10	749
+10C10	Isoetharine mesylate salt	Respiratory	GPCR	Adrenergic  beta-2 receptor	10	750
+10C11	Dronedarone hydrochloride	Cardiovascular	Ion channel	Inward rectifier potassium channel 	10	751
+10D02	Terazosin hydrochloride	Cardiovascular	GPCR	Adrenergic  alpha-1 receptor	10	752
+10D03	Phenazopyridine hydrochloride	Central Nervous System	Protein	microtubule associated protein tau	10	753
+10D04	Demeclocycline hydrochloride	Metabolism	Ribosome	Bacterial 70S ribosome	10	754
+10D05	Fenoprofen calcium salt dihydrate	Metabolism	Enzyme	Cyclooxygenase-2	10	755
+10D06	Piperacillin sodium salt	Metabolism	Enzyme	Bacterial transpeptidase	10	756
+10D07	Diethylstilbestrol	Endocrinology	Nuclear receptor	Estrogen receptor Alpha, beta, 1	10	757
+10D08	Chlorotrianisene	Endocrinology	Nuclear receptor	Estrogen beta receptor	10	758
+10D09	Ribostamycin sulfate salt	Infectiology	Ribosome	Bacterial 70S ribosome	10	759
+10D10	Methacholine chloride	Diagnostic	GPCR	Muscarinic acetylcholine receptor M3	10	760
+10D11	Pipenzolate bromide	Gastroenterology	Ionotropic receptor	Nicotinic receptors	10	761
+10E02	Butamben	Dermatology	Ion channel	Na+	10	762
+10E03	Sulfapyridine	Metabolism	Enzyme	Bacterial dihydropteroate synthas	10	763
+10E04	Meclofenoxate hydrochloride	Central Nervous System	Not identified	Acetylcholine precursor	10	764
+10E05	Furaltadone hydrochloride	Infectiology	DNA		10	765
+10E06	Ethoxyquin	Metabolism	Protein	Heat shock protein HSP 90-beta	10	766
+10E07	Tinidazole	Infectiology	DNA	DNA	10	767
+10E08	Guanadrel sulfate	Cardiovascular	GPCR	Adrenergic receptor alpha-1, alpha-2	10	768
+10E09	Vidarabine	Metabolism	GPCR	Adenosine receptor	10	769
+10E10	Sulfameter	Metabolism	Enzyme	Bacterial dihydropteroate synthase	10	770
+10E11	Isopropamide iodide	Metabolism	GPCR	Muscarinic acetylcholine receptor	10	771
+10F02	Alclometasone dipropionate	Dermatology	Nuclear receptors	Glucocorticoid receptor	10	772
+10F03	Leflunomide	Immunology	Enzyme	Dihydroorotate dehydrogenase	10	773
+10F04	(D-) Norgestrel	Endocrinology	Nuclear receptor	Androgen Receptor	10	774
+10F05	Fluocinonide	Metabolism	Nuclear receptor	Glucocorticoid receptor	10	775
+10F06	Sulfamethazine sodium salt	Metabolism	Enzyme	Folic acid synthesis	10	776
+10F07	Guaifenesin	Respiratory			10	777
+10F08	Alexidine dihydrochloride	Infectiology	Enzyme	Protein-tyrosine phosphatase mitochondrial 1	10	778
+10F09	Alogliptin benzoate	Metabolism	Enzyme	Dipeptidyl peptidase 4	10	779
+10F10	Zomepirac sodium salt	Metabolism	Enzyme	Cyclooxygenase	10	780
+10F11	Cinoxacin	Metabolism	Enzyme	Topoisomerase II, IV	10	781
+10G02	Clobetasol propionate	Metabolism	Nuclear receptor	Glucocorticoid receptor	10	782
+10G03	Podophyllotoxin	Metabolism	Protein	Tubulin	10	783
+10G04	Clofibric acid	Metabolism	Nuclear receptor	Peroxisome proliferator-activated receptor alpha	10	784
+10G05	Bendroflumethiazide	Cardiovascular	Carrier	Solute carrier family 12 member 3	10	785
+10G06	Dicumarol	Hematology	Enzyme	Vitamin K epoxide reductase	10	786
+10G07	Methimazole	Endocrinology	Enzyme	Thyroid peroxidase	10	787
+10G08	Merbromin disodium salt	Infectiology	Not identified		10	788
+10G09	Hexylcaine hydrochloride	Dermatology	Ion channel	Sodium channel alpha subunit	10	789
+10G10	Drofenine hydrochloride	Neuromuscular	Ionotropic receptor	Transient receptor potential cation channel subfamily V member 3	10	790
+10G11	Cycloheximide	Infectiology	Protein	FK506-binding protein 1A	10	791
+10H02	(R) Naproxen sodium salt	Metabolism	Enzyme	UDP-glucuronosyl-transferase 1-1	10	792
+10H03	Propidium iodide	Infectiology	Enzyme	Acetylcholinesterase	10	793
+10H04	Cloperastine hydrochloride	Respiratory	GPCR	Histaminergic receptors H1	10	794
+10H05	Eprosartan mesylate	Cardiovascular	GPCR	Type-1 angiotensin II receptor	10	795
+10H06	Isocarboxazid	Central Nervous System	Enzyme	Monoamine oxidase	10	796
+10H07	Lithocholic acid	Metabolism	Nuclear receptor	Nuclear receptor subfamily 1 group I member 2	10	797
+10H08	Methotrimeprazine maleate salt	Central Nervous System	GPCR	Dopamine D2 receptor	10	798
+10H09	Dienestrol	Endocrinology	Nuclear receptor	Estrogen receptor alpha/beta	10	799
+10H10	Pridinol methanesulfonate salt	Central Nervous System	GPCR	Muscarinic acetylcholine receptor	10	800
+10H11	Amrinone	Cardiovascular	Enzyme	Phosphodiesterases 3B, 3A	10	801
+11A02	Carbinoxamine maleate salt	Allergology	GPCR	Histaminergic H1 receptor	11	802
+11A03	Methazolamide	Metabolism	Enzyme	Carbonic anhydrase I, II, VII, VIII, IX	11	803
+11A04	Pyrithyldione	Central Nervous System	Transmembrane protein	ATP binding cassette B1	11	804
+11A05	Spectinomycin dihydrochloride	Infectiology	Ribosome	Bacterial 70S ribosome	11	805
+11A06	Piromidic acid	Infectiology	Enzyme	Topoisomerase II	11	806
+11A07	Trimipramine maleate salt	Central Nervous System	GPCR	"Adrenergic receptors; alpha-1 A & B"	11	807
+11A08	Chloropyramine hydrochloride	Allergology	GPCR	Histaminergic H1 receptor	11	808
+11A09	Furazolidone	Infectiology	DNA		11	809
+11A10	Dichlorphenamide	Ophthalmology	Enzyme	Carbonic anhydrase	11	810
+11A11	Sulconazole nitrate	Metabolism	Enzyme	Lanosterol 14-alpha demethylase	11	811
+11B02	Auranofin	Metabolism	Enzyme	Peroxiredoxin-5 mitochondrial	11	812
+11B03	Cromolyn disodium salt	Allergology	GPCR	G-protein coupled receptor 35	11	813
+11B04	Bucladesine sodium salt	Cardiovascular	Enzyme	Phosphodiesterases	11	814
+11B05	Cefsulodin sodium salt	Metabolism	Enzyme	Bacterial transpeptidase	11	815
+11B06	Fosfosal	Central Nervous System	Enzyme	Cyclooxygenases	11	816
+11B07	Suprofen	Central Nervous System	Enzyme	Cyclooxygenase	11	817
+11B08	Deflazacort	Immunology	Nuclear receptor	Glucocorticoid receptor	11	818
+11B09	Nadolol	Cardiovascular	GPCR	Adrenergic  beta-1, beta-2 receptor	11	819
+11B10	Moxalactam disodium salt	Metabolism	Enzyme	Bacterial transpeptidase	11	820
+11B11	Aminophylline	Cardiovascular	Enzyme	Phosphodiesterase 4	11	821
+11C02	Azlocillin sodium salt	Metabolism	Enzyme	Bacterial transpeptidase	11	822
+11C03	Clidinium bromide	Neuromuscular	GPCR	Muscarinic acetylcholine receptor M3	11	823
+11C04	Sulfamonomethoxine	Metabolism	Enzyme	batcerial dihydropteroate synthetase	11	824
+11C05	Benzthiazide	Cardiovascular	Protein	Thiazide-sensitive sodium-chloride cotransporter	11	825
+11C06	Trichlormethiazide	Cardiovascular	Carrier	Solute carrier family 12 member 3	11	826
+11C07	Oxolamine citrate salt	Central Nervous System	Not identified		11	827
+11C08	Propantheline bromide	Neuromuscular	GPCR	Muscarinic receptor M1, M2, M3, M4	11	828
+11C09	Viloxazine hydrochloride	Central Nervous System	Carrier	Sodium-dependent noradrenaline transporter	11	829
+11C10	Dimethadione	Central Nervous System	Ion channel	Voltage-gated T-type calcium channel	11	830
+11C11	Ethaverine hydrochloride	Central Nervous System	Ion channel	Voltage-gated L-type calcium channel	11	831
+11D02	Butacaine	Dermatology	Ion channel	Voltage-gated Na+ channel	11	832
+11D03	Cefoxitin sodium salt	Metabolism	Enzyme	D-alanyl-D-alanine carboxypeptidase DacC	11	833
+11D04	Nebularine	Infectiology	Enzyme	Tyrosyl-DNA phosphodiesterase 1	11	834
+11D05	Novobiocin sodium salt	Metabolism	Enzyme	DNA topoisomerase IV, II	11	835
+11D06	Zolmitriptan	Central Nervous System	GPCR	Serotonin 5-HT1d, 1b receptor	11	836
+11D07	Indoprofen	Central Nervous System	Enzyme	Cyclooxygenase	11	837
+11D08	Carbenoxolone disodium salt	Metabolism	Enzyme	11-Beta hydroxysteroid dehydrogenase	11	838
+11D09	Iocetamic acid	Diagnostic	Not identified		11	839
+11D10	Ganciclovir	Metabolism	Enzyme	Human herpesvirus 5 DNA polymerase	11	840
+11D11	Ethopropazine hydrochloride	Central Nervous System	GPCR	Muscarinic acetylcholine receptor	11	841
+11E02	Olanzapine	Central Nervous System	GPCR	Serotonin 5-HT2a receptor	11	842
+11E03	Trimeprazine tartrate	Allergology	GPCR	Histamine H1 receptor	11	843
+11E04	Nafcillin sodium salt monohydrate	Metabolism	Enzyme	Bacterial transpeptidase	11	844
+11E05	Procyclidine hydrochloride	Central Nervous System	GPCR	Muscarinic receptor M1, M2, M3, M4	11	845
+11E06	Amiprilose hydrochloride	Immunology	Protein	Protein skinhead-1 C. elegans	11	846
+11E07	Mestranol	Endocrinology	Nuclear receptor	Estrogen receptor alpha	11	847
+11E08	(-) Levobunolol hydrochloride	Ophthalmology	GPCR	Beta-1 adrenergic receptor	11	848
+11E09	Iodixanol	Diagnostic	Not identified		11	849
+11E10	Clinafloxacin	Infectiology	Enzyme	Topoisomerase IV	11	850
+11E11	Equilin	Endocrinology	Enzyme	Estradiol 17-beta-dehydrogenase 1	11	851
+11F02	Paroxetine hydrochloride	Central Nervous System	Carrier	Serotonin transporter	11	852
+11F03	Nylidrin	Cardiovascular	GPCR	Adrenergic Beta-2 receptor	11	853
+11F04	Liothyronine	Endocrinology	Nuclear receptor	Thyroid hormone  beta-1	11	854
+11F05	Roxithromycin	Metabolism	Ribosome	Bacterial 70S ribosome	11	855
+11F06	Beclomethasone dipropionate	Metabolism	Nuclear receptor	Glucocorticoid receptor	11	856
+11F07	Tolmetin sodium salt dihydrate	Metabolism	Enzyme	Cyclooxygenase-1, 2	11	857
+11F08	(+) Levobunolol hydrochloride	Ophthalmology	GPCR	Adrenergic Beta-1, 2 receptors	11	858
+11F09	Doxazosin mesylate	Cardiovascular	GPCR	Adrenergic receptor alpha-1a, 1b, 1d 	11	859
+11F10	Fluvastatin sodium salt	Cardiovascular	Enzyme	HMG-CoA reductase	11	860
+11F11	Octoclothepin maleate salt	Central Nervous System	GPCR	Dopamine D1a, D2 receptor 	11	861
+11G02	Gabapentin	Central Nervous System	Transmembrane protein	GABA	11	862
+11G03	Raloxifene hydrochloride	Endocrinology	Nuclear receptor	Estrogen receptor alpha, beta	11	863
+11G04	Ciclesonide	Respiratory	Nuclear receptor	Glucocorticoid receptor	11	864
+11G05	Aclidinium bromide	Respiratory	GPCR	Muscarinic M3 receptor	11	865
+11G06	Simvastatin	Cardiovascular	Enzyme	HMG-CoA reductase	11	866
+11G07	Azacytidine-5	Oncology	Enzyme	DNA (cytosine-5)-methyltransferase 3A	11	867
+11G08	Paromomycin sulfate	Metabolism	Ribosome	Bacterial 70S ribosome	11	868
+11G09	Acetaminophen	Central Nervous System	Enzyme	Cyclooxygenases	11	869
+11G10	Phthalylsulfathiazole	Metabolism	Enzyme	Folic acid synthesis	11	870
+11G11	Luteolin	Respiratory	Enzyme	Serine/threonine-protein kinase Aurora-B	11	871
+11H02	Iopamidol	Diagnostic	Not identified	Vessels and anatomical structures	11	872
+11H03	Iopromide	Diagnostic	Not identified	Vessels	11	873
+11H04	Theophylline monohydrate	Cardiovascular	Enzyme	Phosphodiesterase 3, 4	11	874
+11H05	Theobromine	Cardiovascular	GPCR	Adenosine receptor A1, A2a	11	875
+11H06	Reserpine	Central Nervous System	Transmembrane protein	Vesicular amine transporter 1	11	876
+11H07	Bicalutamide	Endocrinology	Nuclear receptor	Androgen Receptor	11	877
+11H08	Scopolamine hydrochloride	Central Nervous System	GPCR	Muscarinic acetylcholine receptor	11	878
+11H09	Ioversol	Diagnostic	Not identified	vessels and anatomical structures	11	879
+11H10	Rabeprazole sodium salt	Metabolism	Enzyme	Potassium-transporting ATPase	11	880
+11H11	Carbachol chloride	Cardiovascular	GPCR	Muscarinic acetylcholine receptor	11	881
+12A02	Niacin	Cardiovascular	GPCR	HM74 nicotinic acid	12	882
+12A03	Bemegride	Central Nervous System	Ionotropic receptor	"GABA-A receptor; anion channel"	12	883
+12A04	Digoxigenin	Diagnostic	Not identified	MCF7	12	884
+12A05	Meglumine	Infectiology	Not identified		12	885
+12A06	Dolasetron mesilate	Central Nervous System	Ionotropic receptor	Serotoninergic 5-HT3 receptor	12	886
+12A07	Clioquinol	Metabolism	Enzyme		12	887
+12A08	Oxybenzone	Dermatology	Not identified		12	888
+12A09	Promethazine hydrochloride	Allergology	GPCR	Histaminergic H1 receptor	12	889
+12A10	Diacerein	Immunology	Protein	Interleukin-1	12	890
+12A11	Esmolol hydrochloride	Cardiovascular	GPCR	Beta-1 adrenergic receptor	12	891
+12B02	Cortisol acetate	Metabolism	Nuclear receptor	Glucocorticoid receptor	12	892
+12B03	Flubendazol	Infectiology	Not identified	tegument of the parasite	12	893
+12B04	Felbinac	Central Nervous System	Enzyme	Cyclooxygenases	12	894
+12B05	Butylparaben	Metabolism	Not identified		12	895
+12B06	Aminohippuric acid	Diagnostic	Not identified		12	896
+12B07	N-Acetyl-L-leucine	Central Nervous System	Not identified	Unknown	12	897
+12B08	Pipemidic acid	Infectiology	Enzyme	Topoisomerase II	12	898
+12B09	Dioxybenzone	Dermatology	Not identified		12	899
+12B10	Adrenosterone	Endocrinology	Nuclear receptors	Solute carrier family 22 member 2	12	900
+12B11	Methylatropine nitrate	Neuromuscular	GPCR	Muscarinic acetylcholiine receptors	12	901
+12C02	Hymecromone	Metabolism	Not identified	Bile secretion	12	902
+12C03	Abacavir sulfate	Infectiology	Enzyme	"HIV type 1 
+reverse transcriptase"	12	903
+12C04	Diloxanide furoate	Metabolism	Not identified		12	904
+12C05	Metyrapone	Endocrinology	Enzyme	Steroid 11-beta-hydroxylase	12	905
+12C06	Urapidil hydrochloride	Cardiovascular	GPCR	Adrenergic  alpha-1 receptor	12	906
+12C07	Fluspirilene	Central Nervous System	Enzyme	Cyclin-dependent kinase 2	12	907
+12C08	(S,+) Ibuprofen	Central Nervous System	Enzyme	Cyclooxygenase-1, 2	12	908
+12C09	Ethynodiol diacetate	Endocrinology	Nuclear receptors	Progesterone receptors	12	909
+12C10	Nabumetone	Central Nervous System	Enzyme	Cyclooxygenase-1, 2	12	910
+12C11	Nisoxetine hydrochloride	Central Nervous System	Carrier	Sodium-dependent noradrenaline transporter	12	911
+12D02	(+) Isoproterenol-(+)-bitartrate salt	Respiratory	GPCR	Adrenergic receptor beta-1, 2, 3	12	912
+12D03	Monobenzone	Dermatology	Enzyme	Tyrosinase	12	913
+12D04	o-Sulfanilamide	Metabolism	Enzyme	Carbonic anhydrase B	12	914
+12D05	Estrone	Endocrinology	Nuclear receptor	Estrogen receptor alpha, beta	12	915
+12D06	Lorglumide sodium salt	Metabolism	Transmembrane receptor	Cholecystokinin receptor antagonist	12	916
+12D07	Nitrendipine	Cardiovascular	Ion channel	Voltage-gated L-type calcium channel alpha-1C ,1D subunit	12	917
+12D08	Flurbiprofen	Central Nervous System	Enzyme	Cyclooxygenase-1, 2	12	918
+12D09	Nimodipine	Cardiovascular	Ion channel	Voltage-gated L-type Calcium channel	12	919
+12D10	Bacitracin	Metabolism	Enzyme	Peptidoglycan synthesis	12	920
+12D11	Gemifloxacin mesylate	Respiratory	Enzyme	DNA gyrase	12	921
+12E02	Nizatidine	Metabolism	GPCR	Histaminergic H2 receptor	12	922
+12E03	Thioperamide maleate	Central Nervous System	GPCR	Histamine H3, H2 receptor	12	923
+12E04	Xamoterol hemifumarate	Cardiovascular	GPCR	Adrenergic Beta 1 receptors	12	924
+12E05	Posaconazole hydrate	Infectiology	Coenzyme	Cytochrome P450 51	12	925
+12E06	Thonzonium bromide	Dermatology	Not identified	osteoclast development	12	926
+12E07	Idazoxan hydrochloride	Central Nervous System	Transmembrane receptor	kappa receptor	12	927
+12E08	Quinapril hydrochloride	Cardiovascular	Enzyme	Angiotensin-converting enzyme	12	928
+12E09	Nilutamide	Oncology	Nuclear receptor	Androgen Receptor	12	929
+12E10	Ketorolac tromethamine	Central Nervous System	Enzyme	Cyclooxygenase	12	930
+12E11	Protriptyline hydrochloride	Central Nervous System	Carrier	Norepinephrine transporter	12	931
+12F02	Propofol	Central Nervous System	Ionotropic receptor	GABA-A receptor	12	932
+12F03	(S,-) Eticlopride hydrochloride	Central Nervous System	GPCR	Dopamine receptor D2, D3, D4	12	933
+12F04	Primidone	Central Nervous System	Ion channel	"GABA-A receptor; anion channel"	12	934
+12F05	Flucytosine	Metabolism	Enzyme	Ergosterol synthesis	12	935
+12F06	Paliperidone	Central Nervous System	GPCR	Dopamine D2 receptor	12	936
+12F07	Bephenium hydroxynaphthoate	Metabolism	Receptor	B-type AChR, nematode	12	937
+12F08	Dehydroisoandosterone 3-acetate	Endocrinology	Not identified		12	938
+12F09	Benserazide hydrochloride	Central Nervous System	Enzyme	DOPA decarboxylase	12	939
+12F10	Iodipamide	Diagnostic	Protein	Cholesteryl ester transfer protein	12	940
+12F11	Allopurinol	Metabolism	Enzyme	Xanthine dehydrogenase	12	941
+12G02	Pentetic acid	Oncology	Not identified	Chelating agent	12	942
+12G03	Bretylium tosylate	Cardiovascular	Carrier	Noradrenaline release	12	943
+12G04	Pralidoxime chloride	Neuromuscular	Enzyme	Cholinesterase	12	944
+12G05	Phenoxybenzamine hydrochloride	Cardiovascular	GPCR	Adrenergic receptors	12	945
+12G06	Salmeterol	Respiratory	GPCR	Adrenergic  beta-2 receptor	12	946
+12G07	Altretamine	Oncology	DNA	DNA	12	947
+12G08	Prazosin hydrochloride	Cardiovascular	GPCR	Adrenergic  alpha-1a, 1b, 1d receptor	12	948
+12G09	Timolol maleate salt	Cardiovascular	GPCR	Adrenergic  beta-1, 2 receptor	12	949
+12G10	Octopamine hydrochloride	Cardiovascular	GPCR	Adrenergic receptor Beta-1, 3	12	950
+12G11	Stavudine	Infectiology	Enzyme	Reverse transcriptase	12	951
+12H02	Crotamiton	Dermatology	Not identified		12	952
+12H03	Toremifene	Endocrinology	Nuclear receptor	Estrogen receptor alpha	12	953
+12H04	(R,+) Atenolol	Cardiovascular	GPCR	Adrenergic  beta-1, 2 receptor	12	954
+12H05	Tyloxapol	Respiratory	Not identified		12	955
+12H06	Florfenicol	Metabolism	Ribosome	50S unit	12	956
+12H07	Megestrol acetate	Endocrinology	Nuclear receptor	Progesterone receptor	12	957
+12H08	Deoxycorticosterone	Endocrinology	Nuclear receptor	Mineralocorticoid receptor	12	958
+12H09	Urosiol	Gastroenterology	Not identified		12	959
+12H10	Proparacaine hydrochloride	Central Nervous System	Ion channel	Voltage-gated odium channel alpha subunit X	12	960
+12H11	Aminocaproic acid	Allergology	Enzyme	Plasmin	12	961
+13A02	Denatonium benzoate	Neuromuscular	GPCR	Taste receptor type 2 member 8, 4, 10, 13	13	962
+13A03	Canrenone	Endocrinology	Nuclear receptors	Aldosterone	13	963
+13A04	Enilconazole	Metabolism	Enzyme	Ergosterol synthesis	13	964
+13A05	Methacycline hydrochloride	Metabolism	Ribosome	Bacterial 70S ribosome	13	965
+13A06	Floxuridine	Oncology	RNA	Antimetabolite	13	966
+13A07	Sotalol hydrochloride	Cardiovascular	GPCR	Beta-1, 2 adrenergic receptor	13	967
+13A08	Gestrinone	Endocrinology	Nuclear receptor	Androgen receptor	13	968
+13A09	Decamethonium bromide	Neuromuscular	Ionotropic receptor	Nicotinic receptors	13	969
+13A10	Darifenacin hydrobromide	Neuromuscular	GPCR	Muscarinic M3 receptor	13	970
+13A11	Indatraline hydrochloride	Central Nervous System	Carrier	Serotonin transporter	13	971
+13B02	Remoxipride hydrochloride	Central Nervous System	GPCR	Dopamine D2 receptor	13	972
+13B03	Rosuvastatin	Metabolism	Enzyme	HMG-CoA reductase	13	973
+13B04	Pirlindole mesylate	Central Nervous System	Enzyme	Monoamines oxidase A	13	974
+13B05	Pronethalol hydrochloride	Cardiovascular	GPCR	Adrenergic receptor beta	13	975
+13B06	Naftopidil dihydrochloride	Cardiovascular	GPCR	Alpha 1B, 1D, 1A adrenergic receptors	13	976
+13B07	Tracazolate hydrochloride	Central Nervous System	Ionotropic receptor	GABA-A receptor	13	977
+13B08	Zardaverine	Respiratory	Enzyme	Phosphodiesterase 3, 4D	13	978
+13B09	Memantine hydrochloride	Central Nervous System	Ionotropic receptor	Glutamate receptor	13	979
+13B10	Ozagrel hydrochloride	Cardiovascular	Enzyme	Thromboxane synthase	13	980
+13B11	Piribedil	Cardiovascular	GPCR	Dopamine D2, D3 receptor	13	981
+13C02	Nitrocaramiphen hydrochloride	Central Nervous System	GPCR	Muscarinic acetylcholine receptor M1 M2	13	982
+13C03	Nandrolone	Endocrinology	Nuclear receptor	Androgen Receptor	13	983
+13C04	Dimaprit dihydrochloride	Ophthalmology	GPCR	Histaminergic H2 receptor	13	984
+13C05	Oxfendazole	Metabolism	Enzyme	Acetylcholinesterase	13	985
+13C06	Guaiacol	Respiratory	Enzyme	Carbonic anhydrase I, II	13	986
+13C07	Capecitabine	Oncology	Enzyme	Thymidylate synthase	13	987
+13C08	Pramipexole dihydrochloride	Central Nervous System	GPCR	Dopamine D2, D3, D4 receptor	13	988
+13C09	Norgestimate	Endocrinology	Nuclear receptor	Progesterone receptor	13	989
+13C10	Chlormadinone acetate	Endocrinology	Nuclear receptor	Androgen receptor	13	990
+13C11	Phenylbutazone	Metabolism	Enzyme	Cyclooxygenase	13	991
+13D02	Gliquidone	Endocrinology	Coenzyme	Cytochrome P450 2C9, 3A4	13	992
+13D03	Pizotifen malate	Allergology	GPCR	Serotonin 5HT 2a, 2b, 2c and 7 	13	993
+13D04	Ribavirin	Metabolism	Enzyme	Inosine-5-monophosphate dehydrogenase	13	994
+13D05	Cyclopenthiazide	Cardiovascular	Carrier	Solute carrier family 12 member 3	13	995
+13D06	Fluvoxamine maleate	Central Nervous System	Carrier	Serotonin transporter	13	996
+13D07	Prothionamide	Infectiology	Enzyme	enoyl-acyl ACP reductase	13	997
+13D08	Fluticasone propionate	Cardiovascular	Nuclear receptors	Glucocorticoid receptor	13	998
+13D09	Zuclopenthixol dihydrochloride	Central Nervous System	GPCR	Adrenergic receptor alpha	13	999
+13D10	Proguanil hydrochloride	Metabolism	Enzyme	Dihydrofolate reductase	13	1000
+13D11	Lymecycline	Infectiology	Ribosome	30S unit	13	1001
+13E02	Alfadolone acetate	Central Nervous System	Ionotropic receptor	GABA-A receptor	13	1002
+13E03	Alfaxalone	Central Nervous System	Ionotropic receptor	GABA-A receptor	13	1003
+13E04	Azapropazone	Central Nervous System	Enzyme	Cyclooxygenases	13	1004
+13E05	Meptazinol hydrochloride	Central Nervous System	GPCR	Mu opioid receptor	13	1005
+13E06	Apramycin	Metabolism	RNA	16S rRNA, bacterial	13	1006
+13E07	Darunavir	Infectiology	Enzyme	Human immunodeficiency virus type 1 protease	13	1007
+13E08	Fursultiamine hydrochloride	Metabolism	Enzyme	Vitamin	13	1008
+13E09	Gabexate mesilate	Hematology	Enzyme	Serine protease	13	1009
+13E10	Pivampicillin	Metabolism	Protein	Bacterial penicillin-binding protein	13	1010
+13E11	Lodoxamide	Allergology	Not identified	histamine secretion mediated by IgE immunoglobulin	13	1011
+13F02	Flucloxacillin sodium	Metabolism	Enzyme	Peptidoglycan synthesis	13	1012
+13F03	Trapidil	Cardiovascular	Enzyme	Phosphodiesterases	13	1013
+13F04	Deptropine citrate	Allergology	GPCR	Histamine H1 receptor	13	1014
+13F05	Sertraline	Central Nervous System	Carrier	Serotonin transporter	13	1015
+13F06	Ethamsylate diethylammonium salt	Cardiovascular	Enzyme	Prostaglandin synthetase	13	1016
+13F07	Moxonidine	Cardiovascular	Receptor	Imidazoline i1 receptor	13	1017
+13F08	Etilefrine hydrochloride	Cardiovascular	GPCR	Beta-1, 2 adrenergic receptor	13	1018
+13F09	Alprostadil	Cardiovascular	GPCR	Prostaglandin EP1 receptor	13	1019
+13F10	Tribenoside	Cardiovascular	Not identified	Vitamin	13	1020
+13F11	Rimexolone	Metabolism	Nuclear receptor	Glucocorticoid receptor	13	1021
+13G02	Isradipine	Cardiovascular	Ion channel	Voltage-gated L-type Calcium channel	13	1022
+13G03	Nifekalant	Cardiovascular	Ion channel	Multidrug and toxin extrusion protein 2	13	1023
+13G04	Isometheptene mucate	Cardiovascular	GPCR	Alpha-2a, 2c adrenergic receptor	13	1024
+13G05	Nifurtimox	Infectiology	Enzyme	Rhodesain	13	1025
+13G06	Letrozole	Oncology	Coenzyme	Cytochrome P450 19A1	13	1026
+13G07	Levofloxacin	Infectiology	Enzyme	DNA gyrase	13	1027
+13G08	Tocainide hydrochloride	Cardiovascular	Ionotropic receptor	Voltage-gated Sodium channel alpha subunit	13	1028
+13G09	Benzathine benzylpenicillin	Metabolism	Enzyme	Peptidoglycan synthesis	13	1029
+13G10	Risperidone	Central Nervous System	GPCR	Serotoninergic 5-HT2a, 1d receptor	13	1030
+13G11	Torsemide	Cardiovascular	Carrier	Sodium-(potassium)-chloride cotrantransporter 2	13	1031
+13H02	Halofantrine hydrochloride	Metabolism	Protein	Ferriprotoporphyrin IX	13	1032
+13H03	Articaine hydrochloride	Central Nervous System	Ion channel	Voltage-gated sodium channel alpha subunit	13	1033
+13H04	Nomegestrol acetate	Endocrinology	Nuclear receptor	Progesterone receptor	13	1034
+13H05	Pancuronium bromide	Neuromuscular	Ionotropic receptor	Muscle-type nicotinic acetylcholine receptor	13	1035
+13H06	Molindone hydrochloride	Central Nervous System	GPCR	Dopamine D2 receptor	13	1036
+13H07	Alcuronium chloride	Neuromuscular	Ionotropic receptor	Nicotinic receptors	13	1037
+13H08	Zalcitabine	Metabolism	Enzyme	Reverse transcriptase	13	1038
+13H09	Methyldopate hydrochloride	Cardiovascular	GPCR	Adrenergic receptor alpha	13	1039
+13H10	Levocabastine hydrochloride	Allergology	GPCR	Histaminergic receptor H1	13	1040
+13H11	Pyrvinium pamoate	Metabolism	Nuclear receptor	Androgen Receptor	13	1041
+14A02	Etomidate	Central Nervous System	Ionotropic receptor	GABAa receptor	14	1042
+14A03	Tridihexethyl chloride	Neuromuscular	GPCR	Muscarinic acetylcholine receptors	14	1043
+14A04	Penbutolol sulfate	Cardiovascular	GPCR	Adrenergic  beta-2, 1 receptor	14	1044
+14A05	Prednicarbate	Metabolism	Nuclear receptors	Glucocorticoid receptor	14	1045
+14A06	Sertaconazole nitrate	Metabolism	Enzyme	Ergosterol synthesis	14	1046
+14A07	Repaglinide	Endocrinology	Transmembrane receptor	Sulfonylurea receptor K-ATP channel	14	1047
+14A08	Piretanide	Cardiovascular	Carrier	Na+ Cl- transporter	14	1048
+14A09	Piperacetazine	Central Nervous System	Not identified		14	1049
+14A10	Oxyphenbutazone	Metabolism	Enzyme	Cyclooxygenase	14	1050
+14A11	Quinethazone	Cardiovascular	Carrier	Thiazide-sensitive sodium-chloride cotransporter	14	1051
+14B02	Moricizine hydrochloride	Cardiovascular	Ion channel	voltage-gated calcium channel	14	1052
+14B03	Iopanoic acid	Diagnostic	Not identified		14	1053
+14B04	Pivmecillinam hydrochloride	Metabolism	Enzyme	Penicillin-binding protein 1A, 2	14	1054
+14B05	Levopropoxyphene napsylate	Central Nervous System	Not identified	Unknown	14	1055
+14B06	Piperidolate hydrochloride	Neuromuscular	GPCR	Cholinergic receptors	14	1056
+14B07	Trifluridine	Metabolism	DNA	DNA	14	1057
+14B08	Oxprenolol hydrochloride	Cardiovascular	GPCR	Adrenergic  beta receptor	14	1058
+14B09	Ondansetron hydrochloride	Central Nervous System	GPCR	Serotoninergic 5-HT3 receptor	14	1059
+14B10	Propoxycaine hydrochloride	Central Nervous System	Ion channel	Voltage-gated Na+ channel	14	1060
+14B11	Oxaprozin	Central Nervous System	Enzyme	Cyclooxygenase-, 2	14	1061
+14C02	Phensuximide	Central Nervous System	Not identified	Unknown	14	1062
+14C03	Ioxaglic acid	Diagnostic	Enzyme	Thrombin	14	1063
+14C04	Naftifine hydrochloride	Infectiology	Enzyme	Squalene monooxygenase	14	1064
+14C05	Meprylcaine hydrochloride	Neuromuscular	Ion channel	Voltage-gated Sodium channel alpha subunit	14	1065
+14C06	Milrinone	Cardiovascular	Enzyme	Phosphodiesterase 3A, 3B	14	1066
+14C07	Methantheline bromide	Neuromuscular	GPCR	Histamine H2 receptor	14	1067
+14C08	Ticarcillin sodium	Infectiology	Enzyme	Peptidoglycan synthesis	14	1068
+14C09	Thiethylperazine maleate	Central Nervous System	GPCR	Dopamine D2 receptor	14	1069
+14C10	Mesalamine	Metabolism	Enzyme	Cyclooxygenase-1, 2	14	1070
+14C11	Vorinostat	Oncology	Enzyme	Histone deacetylase 1, 2, 3, 8, 6	14	1071
+14D02	Imidurea	Infectiology	Not identified	T-lymphocyte activation antigen CD86	14	1072
+14D03	Lansoprazole	Metabolism	Enzyme	Potassium-transporting ATPase	14	1073
+14D04	Bethanechol chloride	Neuromuscular	GPCR	Muscarinic acetylcholine receptor M1, M2, M3, M4	14	1074
+14D05	Cyproterone acetate	Endocrinology	Nuclear receptors	Androgen receptor	14	1075
+14D06	(R) Propranolol hydrochloride	Cardiovascular	GPCR	Adrenergic  beta receptor	14	1076
+14D07	Ciprofibrate	Metabolism	Nuclear receptor	Peroxisome proliferator-activated alpha receptor	14	1077
+14D08	Formestane	Endocrinology	Coenzyme	Cytochrome P450 19A1	14	1078
+14D09	Benzylpenicillin sodium	Infectiology	Enzyme	Peptidoglycan synthesis	14	1079
+14D10	Methicillin sodium	Infectiology	Not identified	Peptidoglycan biosynthetic process	14	1080
+14D11	Methiazole	Infectiology	Not identified		14	1081
+14E02	(S)-(-)-Propranolol hydrochloride	Cardiovascular	GPCR	Adrenergic  beta-1, 2 receptor	14	1082
+14E03	(-) Eseroline fumarate salt	Central Nervous System	Enzyme	Acetylcholine esterase	14	1083
+14E04	Isosorbide mononitrate	Cardiovascular	Enzyme	Soluble guanylate cyclase	14	1084
+14E05	Levalbuterol hydrochloride	Respiratory	GPCR	Adrenergic  beta-2 receptor	14	1085
+14E06	Topiramate	Central Nervous System	Enzyme	Carbonic anhydrase XIII, II, XII, VII, VB	14	1086
+14E07	D-cycloserine	Infectiology	Enzyme	D-alanylalanine synthetase	14	1087
+14E08	Nelarabine	Oncology	DNA	DNA	14	1088
+14E09	Synephrine	Cardiovascular	GPCR	Alpha-2a, 2c adrenergic receptor	14	1089
+14E10	(S,-) Cycloserine	Infectiology	Enzyme	Alanine racemase	14	1090
+14E11	Homosalate	Dermatology	Not identified		14	1091
+14F02	Spaglumic acid	Allergology	Ionotropic receptor	Metabotropic glutamate receptor 3	14	1092
+14F03	Ranolazine	Cardiovascular	Ion channel	Sodium channel protein type V alpha subunit	14	1093
+14F04	Misoprostol	Metabolism	GPCR	Prostanoid EP2 EP3 receptor	14	1094
+14F05	Sulfadoxine	Infectiology	Enzyme	Dihydropteroate synthase	14	1095
+14F06	Cyclopentolate hydrochloride	Ophthalmology	GPCR	Muscarinic acetylcholine receptor	14	1096
+14F07	Estriol	Endocrinology	Nuclear receptor	Estrogen receptor	14	1097
+14F08	(-) Isoproterenol hydrochloride	Cardiovascular	GPCR	Beta-1, 2 adrenergic receptor	14	1098
+14F09	Sarafloxacin	Infectiology	Enzyme	DNA gyrase	14	1099
+14F10	Nialamide	Central Nervous System	Enzyme	Amine oxidase [flavin-containing] A, B	14	1100
+14F11	Toltrazuril	Infectiology	Enzyme	Enzymes of the respiratory chain	14	1101
+14G02	Perindopril	Cardiovascular	Enzyme	Angiotensin-converting enzyme	14	1102
+14G03	Fexofenadine hydrochloride	Allergology	GPCR	Histaminergic H1 receptor	14	1103
+14G04	Aminosalicylic acid	Infectiology	Enzyme	Dihydrofolate reductase	14	1104
+14G05	Clonixin lysinate	Central Nervous System	Enzyme	Cyclooxygenase-1, 2	14	1105
+14G06	Verteporfin	Ophthalmology	Not identified	Positive regulation of vasoconstriction	14	1106
+14G07	Meropenem	Infectiology	Protein	Bacterial penicillin-binding protein	14	1107
+14G08	Ramipril	Cardiovascular	Enzyme	Angiotensin-converting enzyme	14	1108
+14G09	Mephenytoin	Central Nervous System	Ion channel	Sodium channel protein type V alpha subunit	14	1109
+14G10	Rifabutin	Infectiology	Enzyme	DNA-directed RNA polymerase subunit beta	14	1110
+14G11	Parbendazole	Infectiology	Not identified	microtubule polymerization	14	1111
+14H02	Mecamylamine hydrochloride	Cardiovascular	Ionotropic receptor	"Neuronal acetylcholine receptor; alpha3/beta4"	14	1112
+14H03	Procarbazine hydrochloride	Oncology	DNA	DNA alkylating	14	1113
+14H04	Marbofloxacin	Infectiology	Enzyme	Bacterial DNA gyrase	14	1114
+14H05	Saquinavir mesylate	Immunology	Enzyme	Human immunodeficiency virus type 1 protease	14	1115
+14H06	Ronidazole	Infectiology	DNA	DNA	14	1116
+14H07	Dorzolamide hydrochloride	Cardiovascular	Enzyme	Carbonic anhydrase II, IV	14	1117
+14H08	Azaperone	Central Nervous System	GPCR	Dopamine receptors	14	1118
+14H09	Cefepime hydrochloride	Infectiology	Enzyme	Peptidoglycan synthesis	14	1119
+14H10	Clocortolone pivalate	Endocrinology	Nuclear receptors	Glucocorticoid receptor	14	1120
+14H11	Nadifloxacin	Infectiology	Enzyme	Peptidoglycan synthesis	14	1121
+15A02	Buspirone hydrochloride	Central Nervous System	GPCR	Serotonin 1a (5-HT1a) receptor	15	1122
+15A03	Anastrozole	Oncology	Coenzyme	Cytochrome P450 19A1	15	1123
+15A04	Doxycycline hydrochloride	Metabolism	Ribosome	30S ribosomal protein S12	15	1124
+15A05	Sulbactam	Infectiology	Enzyme	Beta-lactamase TEM	15	1125
+15A06	Fleroxacin	Infectiology	Enzyme	Topoisomerase IV	15	1126
+15A07	Clavulanate potassium salt	Infectiology	Enzyme	Beta-lactamase TEM	15	1127
+15A08	Valproic acid	Central Nervous System	Enzyme	GABA transaminase	15	1128
+15A09	Mepivacaine hydrochloride	Neuromuscular	Ion channel	Sodium channel protein type X alpha subunit	15	1129
+15A10	Rifaximin	Infectiology	Coenzyme	Cytochrome P450 3A4	15	1130
+15A11	Estradiol Valerate	Endocrinology	Nuclear receptor	Estrogen receptor alpha, beta	15	1131
+15B02	Acetylcysteine	Metabolism	Enzyme	Glutathione synthetase	15	1132
+15B03	Melengestrol acetate	Endocrinology	Nuclear receptor	Progesterone receptor	15	1133
+15B04	Bromhexine hydrochloride	Respiratory	Not identified	mucopolysaccharide metabolic process	15	1134
+15B05	Anethole-trithione	Metabolism	Enzyme	72 kDa type IV collagenase	15	1135
+15B06	Amcinonide	Metabolism	Nuclear receptors	Glucocorticoid receptor	15	1136
+15B07	Caffeine	Central Nervous System	GPCR	Adenosine receptor A2a, A2b, A1	15	1137
+15B08	Carvedilol	Cardiovascular	GPCR	Adrenergic  receptor alpha, beta	15	1138
+15B09	Methenamine	Infectiology	Not identified		15	1139
+15B10	Phentermine hydrochloride	Central Nervous System	GPCR	Catecholaminergic receptors	15	1140
+15B11	Diclazuril	Infectiology	Not identified	Merozoite production	15	1141
+15C02	Famciclovir	Infectiology	Enzyme	DNA viral synthesis	15	1142
+15C03	Dopamine hydrochloride	Cardiovascular	GPCR	Adrenergic Beta 1 receptors	15	1143
+15C04	Cefdinir	Infectiology	Enzyme	Myeloperoxidase	15	1144
+15C05	Carprofen	Metabolism	Enzyme	Cyclooxygenase-2	15	1145
+15C06	Celecoxib	Metabolism	Enzyme	Cyclooxygenase-2, -1	15	1146
+15C07	Candesartan	Cardiovascular	GPCR	Angiotensin II receptor type 1	15	1147
+15C08	Fludarabine	Oncology	Enzyme	Ribonucleoside-diphosphate reductase M1 chain	15	1148
+15C09	Cladribine	Oncology	Enzyme	Adenosine deaminase	15	1149
+15C10	Vardenafil	Cardiovascular	Enzyme	Phosphodiesterase 5A	15	1150
+15C11	Fluconazole	Metabolism	Enzyme	Ergosterol synthesis	15	1151
+15D02	5-fluorouracil	Oncology	Enzyme	Thymidylate synthase	15	1152
+15D03	Coenzyme M	Oncology	Not identified	4-Hydroxyifosfamide	15	1153
+15D04	Mitotane	Endocrinology	Coenzyme	Cytochrome P450 11A1	15	1154
+15D05	Ambrisentan	Cardiovascular	GPCR	Endothelin receptor ET-A, ET-B	15	1155
+15D06	Triclosan	Infectiology	Enzyme	Enoyl-acyl carrier protein reductase	15	1156
+15D07	Enoxacin	Infectiology	Coenzyme	Topoisomerase IV	15	1157
+15D08	Olopatadine hydrochloride	Allergology	GPCR	Histaminergic H1 receptor	15	1158
+15D09	Granisetron	Endocrinology	GPCR	Serotoninergic 5-HT3 receptor	15	1159
+15D10	Anthralin	Dermatology	Not identified		15	1160
+15D11	Lamotrigine	Central Nervous System	Ion channel	Voltage-gated Sodium channel alpha subunit	15	1161
+15E02	Clofibrate	Metabolism	Nuclear receptor	Peroxisome proliferator-activated alpha receptor	15	1162
+15E03	Dexrazoxane hydrochloride	Cardiovascular	Enzyme	DNA topoisomerase II	15	1163
+15E04	Aripiprazole	Central Nervous System	GPCR	Serotonin 2a (5-HT2a) receptor	15	1164
+15E05	Ethinylestradiol	Endocrinology	Nuclear receptor	Estrogen receptor	15	1165
+15E06	Fluocinolone acetonide	Metabolism	Nuclear receptor	Glucocorticoid receptor	15	1166
+15E07	Sparfloxacin	Infectiology	Enzyme	Bacterial DNA gyrase	15	1167
+15E08	Desloratadine	Allergology	GPCR	Histaminergic H1 receptor	15	1168
+15E09	Clarithromycin	Infectiology	Ribosome	Bacterial 70S ribosome	15	1169
+15E10	Tripelennamine hydrochloride	Allergology	GPCR	Histaminergic H1 receptor	15	1170
+15E11	Tulobuterol hydrochloride	Respiratory	GPCR	Adrenergic  beta-2 receptor	15	1171
+15F02	Topotecan	Oncology	Enzyme	DNA topoisomerase I	15	1172
+15F03	Atorvastatin	Metabolism	Enzyme	HMG-CoA reductase	15	1173
+15F04	Azithromycin	Infectiology	Ribosome	Bacterial 70S ribosome	15	1174
+15F05	Ibudilast	Metabolism	Enzyme	Phosphodiesterase 4A, 10A, 11A, 3A	15	1175
+15F06	Losartan	Cardiovascular	GPCR	Angiotensin II receptor type 1	15	1176
+15F07	Benztropine mesylate	Central Nervous System	GPCR	Muscarinic acetylcholine receptor M1	15	1177
+15F08	Vecuronium bromide	Metabolism	GPCR	Muscle-type nicotinic acetylcholine receptor	15	1178
+15F09	Telmisartan	Cardiovascular	GPCR	Angiotensin II receptor type 1	15	1179
+15F10	Nalmefene hydrochloride	Central Nervous System	GPCR	Opioid receptors mu/kappa/delta	15	1180
+15F11	Bifonazole	Infectiology	Coenzyme	Cytochrome P450 19A1, 51	15	1181
+15G02	Gatifloxacin	Infectiology	Enzyme	DNA gyrase	15	1182
+15G03	Bosentan	Cardiovascular	GPCR	Endothelin receptor A	15	1183
+15G04	Gemcitabine	Oncology	Enzyme	Ribonucleoside-diphosphate reductase M1 chain	15	1184
+15G05	Olmesartan	Cardiovascular	GPCR	Angiotensin II receptor type 1	15	1185
+15G06	Racepinephrine hydrochloride	Cardiovascular	GPCR	Adrenergic receptors	15	1186
+15G07	Montelukast	Respiratory	GPCR	Cysteinyl leukotriene receptor 1	15	1187
+15G08	Docetaxel	Oncology	Protein	Microtubule	15	1188
+15G09	Cilnidipine	Cardiovascular	Ion channel	Voltage-gated L-type Ca2+ channel	15	1189
+15G10	Imiquimod	Dermatology	Receptor	Toll-like receptor 7	15	1190
+15G11	Fosinopril	Cardiovascular	Enzyme	Angiotensin-converting enzyme	15	1191
+15H02	Imatinib	Oncology	Enzyme	Bcr/Abl fusion protein	15	1192
+15H03	Moxifloxacin	Infectiology	Enzyme	Bacterial topoisomerase II,  IV	15	1193
+15H04	Formoterol fumarate	Respiratory	GPCR	Adrenergic  beta-2 receptor	15	1194
+15H05	Rufloxacin	Infectiology	Enzyme	Bacterial DNA gyrase	15	1195
+15H06	Pravastatin	Metabolism	Enzyme	HMG-CoA reductase	15	1196
+15H07	Rosiglitazone hydrochloride	Metabolism	Nuclear receptor	Peroxisome proliferator-activated gamma receptor	15	1197
+15H08	Rivastigmine	Central Nervous System	Enzyme	Acetylcholinesterase	15	1198
+15H09	Sildenafil	Cardiovascular	Enzyme	Phosphodiesterase 5A	15	1199
+15H10	Acetylsalicylic acid	Central Nervous System	Enzyme	Cyclooxygenase	15	1200
+15H11	Hexachlorophene	Infectiology	Enzyme	Glucose-6-phosphate dehydrogenase	15	1201
+16A02	Nelfinavir mesylate	Infectiology	Enzyme	HIV-1 protease	16	1202
+16A03	Silodosin	Cardiovascular	GPCR	Adrenergic  alpha-1 receptor	16	1203
+16A04	Trimebutine	Neuromuscular	GPCR	"Opioid receptors; mu/kappa/delta"	16	1204
+16A05	Nevirapine	Infectiology	Enzyme	Non-nucleoside reverse transcriptase	16	1205
+16A06	Doxapram hydrochloride	Respiratory	Ion channel	Potassium channel subfamily K member 3, 9	16	1206
+16A07	Amlexanox	Allergology	Protein	Interleukin-3	16	1207
+16A08	Amorolfine hydrochloride	Infectiology	Enzyme	D14 reductase / D7-D8 isomerase	16	1208
+16A09	Enrofloxacin	Infectiology	Enzyme	DNA gyrase	16	1209
+16A10	Ubenimex	Oncology	Enzyme	Aminopeptidase N	16	1210
+16A11	Troxipide	Metabolism	Not identified	reactive oxygen species biosynthetic process	16	1211
+16B02	Ipriflavone	Metabolism	Not identified	osteoblast development	16	1212
+16B03	Ezetimibe	Metabolism	Protein	Niemann-Pick C1-like protein 1	16	1213
+16B04	Rizatriptan benzoate	Central Nervous System	GPCR	Serotoninergic 5-HT1d, 1b, 1a,  2a receptor	16	1214
+16B05	Tegaserod maleate	Gastroenterology	GPCR	Serotoninergic 5-HT4 receptor	16	1215
+16B06	Pantoprazole sodium	Metabolism	Enzyme	Potassium-transporting ATPase	16	1216
+16B07	Tegafur	Oncology	Enzyme	Thymidylate synthase	16	1217
+16B08	Tolcapone	Central Nervous System	Enzyme	Catechol O-methyltransferase	16	1218
+16B09	Altrenogest	Endocrinology	Nuclear receptors		16	1219
+16B10	Felbamate	Central Nervous System	Ionotropic receptor	Glutamate [NMDA] receptor subunit epsilon 2	16	1220
+16B11	Estramustine	Oncology	Protein	Microtubule-associated protein 1A, 2	16	1221
+16C02	(R)-Duloxetine hydrochloride	Central Nervous System	Ion channel	neuronal sodium channels	16	1222
+16C03	Donepezil hydrochloride	Central Nervous System	Enzyme	Acetylcholinesterase	16	1223
+16C04	Danthron	Gastroenterology	GPCR	AMP-activated protein kinase, AMPK	16	1224
+16C05	Nitazoxanide	Infectiology	GPCR	Metabotropic glutamate receptor 1, 5	16	1225
+16C06	Nateglinide	Endocrinology	Transmembrane receptor	Sulfonylurea receptor K-ATP channel	16	1226
+16C07	Avobenzone	Dermatology	Not identified		16	1227
+16C08	Algestone acetophenide	Endocrinology	Nuclear receptors	Progesterone receptors	16	1228
+16C09	Actarit	Immunology	Not identified		16	1229
+16C10	Ethoxzolamide	Ophthalmology	Enzyme	Carbonic anhydrase I	16	1230
+16C11	Azatadine maleate	Allergology	GPCR	Histaminergic H1 receptor	16	1231
+16D02	Aminacrine	Infectiology	DNA		16	1232
+16D03	Pidotimod	Immunology	Receptor	Toll-like receptor 2	16	1233
+16D04	Benidipine hydrochloride	Cardiovascular	Ion channel	Voltage-gated L-type Ca2+ channel	16	1234
+16D05	Perospirone hydrochloride	Central Nervous System	GPCR	Dopamine D2, D4 receptor	16	1235
+16D06	Cefpiramide	Infectiology	Enzyme	Transpeptidase	16	1236
+16D07	Fenoldopam	Cardiovascular	GPCR	Dopamine D1 receptor	16	1237
+16D08	Adapalene	Dermatology	Nuclear receptors	Retinoic acid receptor  RARbeta and RARgamma	16	1238
+16D09	Diatrizoic acid dihydrate	Diagnostic	Not identified		16	1239
+16D10	Dofetilide	Cardiovascular	Ion channel	Potassium channel subfamily K member 2	16	1240
+16D11	Phenprobamate	Central Nervous System	Carrier	Adenosine uptake	16	1241
+16E02	Cefuroxime axetil	Infectiology	Protein	Bacterial penicillin-binding protein	16	1242
+16E03	Anagrelide	Hematology	Enzyme	Phosphodiesterase 3	16	1243
+16E04	Clopidogrel	Cardiovascular	GPCR	Purinergic P2Y12 receptor	16	1244
+16E05	Benzoxiquine	Infectiology	Not identified		16	1245
+16E06	Phenothiazine	Central Nervous System	GPCR	Dopamine D2 receptor	16	1246
+16E07	Enalaprilat dihydrate	Cardiovascular	Enzyme	Angiotensin-converting enzyme	16	1247
+16E08	Pregabalin	Central Nervous System	Ion channel	Voltage-gated calcium channel alpha2/delta subunit 1, 2	16	1248
+16E09	Dolutegravir	Infectiology	Enzyme	HIV integrase	16	1249
+16E10	Zoledronic acid hydrate	Oncology	Enzyme	Farnesyl diphosphate synthase	16	1250
+16E11	Cefpodoxime proxetil	Infectiology	Enzyme	Transpeptidase	16	1251
+16F02	Irbesartan	Cardiovascular	GPCR	Angiotensin II receptor type 1	16	1252
+16F03	Indinavir sulfate	Infectiology	Enzyme	Human immunodeficiency virus type 1 protease	16	1253
+16F04	Terbinafine	Infectiology	Enzyme	Squalene epoxidase	16	1254
+16F05	Histamine dihydrochloride	Oncology	GPCR	Histaminergic receptors H1, H2, H3, H4	16	1255
+16F06	Rasagiline	Central Nervous System	Enzyme	Monoamine oxidase B	16	1256
+16F07	Flumethasone pivalate	Dermatology	Nuclear receptors	Glucocorticoid receptor	16	1257
+16F08	Lofepramine	Central Nervous System	Carrier	Noradrenaline uptake	16	1258
+16F09	Valdecoxib	Metabolism	Enzyme	Cyclooxygenase 2	16	1259
+16F10	Besifloxacin hydrochloride	Ophthalmology	Enzyme	Topoisomerase II	16	1260
+16F11	Ritonavir	Infectiology	Enzyme	Protease	16	1261
+16G02	Epirubicin hydrochloride	Oncology	DNA	DNA	16	1262
+16G03	Loteprednol etabonate	Ophthalmology	Nuclear receptors	Glucocorticoid receptor	16	1263
+16G04	Tolterodine tartrate	Neuromuscular	GPCR	Muscarinic M2, M3 receptors	16	1264
+16G05	Lomerizine dihydrochloride	Central Nervous System	Ion channel	Voltage-gated L-type calcium channel	16	1265
+16G06	Ampiroxicam	Immunology	Enzyme	Cyclooxygenases	16	1266
+16G07	Alosetron hydrochloride	Central Nervous System	GPCR	Serotoninergic 5-HT3 receptor	16	1267
+16G08	Risedronic acid monohydrate	Metabolism	Enzyme	Farnesyl diphosphate synthase	16	1268
+16G09	Palonosetron hydrochloride	Central Nervous System	GPCR	Serotoninergic 5-HT3 receptor	16	1269
+16G10	Oxymetholone	Endocrinology	Nuclear receptors	Androgen receptor	16	1270
+16G11	Latanoprost	Ophthalmology	GPCR	Prostanoid FP receptor	16	1271
+16H02	Cisatracurium besylate	Neuromuscular	GPCR	Muscle-type nicotinic acetylcholine receptor	16	1272
+16H03	Pemetrexed disodium	Oncology	Enzyme	Dihydrofolate reductase	16	1273
+16H04	Raltitrexed	Oncology	Enzyme	Thymidylate synthase	16	1274
+16H05	Ceftibuten	Infectiology	Enzyme	Transpeptidase	16	1275
+16H06	Valsartan	Cardiovascular	GPCR	Angiotensin II receptor type 1	16	1276
+16H07	Milnacipran hydrochloride	Central Nervous System	Carrier	Serotonin transporter	16	1277
+16H08	Triclabendazole	Infectiology	Protein	Tubuline	16	1278
+16H09	Brimonidine L-tartrate	Ophthalmology	GPCR	Adrenergic Alpha 2A, 2B, C receptors	16	1279
+16H10	Desonide	Dermatology	Nuclear receptors		16	1280
+16H11	Cefprozil	Infectiology	Protein	Penicillin-binding protein 2B, 1A	16	1281
+17A02	Allopurinol	Neuromuscular	Enzyme	Xanthine oxidase	17	1282
+17A03	Phenyl salicylate	Central Nervous System	Nuclear receptor	Estrogen receptor alpha	17	1283
+17A04	Ampicillin sodium salt	Infectiology	Protein	Bacterial penicillin-binding protein	17	1284
+17A05	Flupentixol dihydrochloride cis-(Z)	Central Nervous System	GPCR	Dopamine D1 receptor 	17	1285
+17A06	Cephalexin monohydrate	Infectiology	Protein	Penicillin-binding proteins	17	1286
+17A07	Cholecalciferol	Metabolism	Nuclear receptor	Vitamin D receptor	17	1287
+17A08	Methylene blue	Dermatology	Enzyme	NADH-cytochrome b5 reductase 3	17	1288
+17A09	Gramicidin	Infectiology	Membrane	bacterial cell membrane	17	1289
+17A10	Levocarnitine	Metabolism	Enzyme	Oxidative phosphorylation	17	1290
+17A11	DO 897/99	Central Nervous System	GPCR	Dopamine D3 receptor	17	1291
+17B02	Carbenicillin disodium salt	Infectiology	Protein	Neprilysin	17	1292
+17B03	Ebselen	Metabolism	Enzyme	Bifunctional epoxide hydrolase 2	17	1293
+17B04	Cefamandole sodium salt	Infectiology	protein	Penicillin-binding protein	17	1294
+17B05	Rolipram	Central Nervous System	Enzyme	 Phosphodiesterase 4A, 4B, 4D 	17	1295
+17B06	Tiletamine hydrochloride	Central Nervous System	Ionotropic receptor	Glutamate [NMDA] receptor subunit	17	1296
+17B07	Netilmicin sulfate	Infectiology	Ribosome	30S ribosomal protein S12	17	1297
+17B08	Loracarbef	Infectiology	Protein	Bacterial penicillin binding protein	17	1298
+17B09	Cyclacillin	Infectiology	Protein	Penicillin-binding proteins	17	1299
+17B10	Thimerosal	Infectiology	Ion channel	inositol 1,4,5-trisphosphate-sensitive calcium-release channel 	17	1300
+17B11	Clindamycin Phosphate	Infectiology	Ribosome	Bacterial 70S ribosome	17	1301
+17C02	Lapatinib	Oncology	Receptor	Receptor protein-tyrosine kinase erbB-2	17	1302
+17C03	Clodronate disodium	Neuromuscular	Enzyme	ADP/ATP translocase 1, 2, 3	17	1303
+17C04	Mevastatin	Cardiovascular	Enzyme	HMG-CoA reductase	17	1304
+17C05	Entecavir	Infectiology	DNA	deoxyguanosine analogue	17	1305
+17C06	Cyclophosphamide	Immunology	DNA	guanine base	17	1306
+17C07	Quinine ethyl carbonate	Infectiology	Enzyme	Ferriprotoporphyrin IX	17	1307
+17C08	Edaravone	Central Nervous System	Cell	Hydroxyl Radical	17	1308
+17C09	Timonacic	Metabolism	Cell	Thrombin	17	1309
+17C10	Tioxolone	Dermatology	Enzyme	Carbonic anhydrase I, II, II, VI 	17	1310
+17C11	Metacetamol	Central Nervous System	Coenzyme	Cytochrome P450 2E1	17	1311
+17D02	Efaroxan hydrochloride	Metabolism	GPCR	alpha2-adrenergic receptors	17	1312
+17D03	Cyromazine	Veterinary	Not identified		17	1313
+17D04	Oxiglutatione	Ophthalmology	Enzyme	Glutathione reductase	17	1314
+17D05	Bucetin	Central Nervous System	Not identified		17	1315
+17D06	Oxeladin citrate	Central Nervous System	Not identified		17	1316
+17D07	Dichlorisone acetate	Central Nervous System	Nuclear receptor	Glucocorticoid receptor	17	1317
+17D08	D-phenylalanine	Central Nervous System	Enzyme	Phenylalanine hydroxylase	17	1318
+17D09	Flopropione	Central Nervous System	GPCR	Serotonin receptor	17	1319
+17D10	Chromocarb	Cardiovascular	Not identified	lipid metabolic process	17	1320
+17D11	Betamipron	Infectiology	Carrier	Solute carrier family 22 member 6, 8	17	1321
+17E02	Exalamide	Infectiology	Not identified		17	1322
+17E03	Anisindione	Hematology	Enzyme	Vitamin K-dependent gamma-carboxylase	17	1323
+17E04	Ancitabine hydrochloride	Oncology	DNA	DNA	17	1324
+17E05	Acetaminosalol	Central Nervous System	Enzyme	Cyclooxygenase	17	1325
+17E06	Tolperisone hydrochloride	Central Nervous System	Ion channel	Sodium channel alpha subunit	17	1326
+17E07	Broxyquinoline	Metabolism	Protein	Acyl-CoA-binding protein	17	1327
+17E08	Ethacridine lactate	Infectiology	Enzyme	Cyclooxygenase-1	17	1328
+17E09	Clofoctol	Infectiology	Cell	Haemophilus influenzae	17	1329
+17E10	D-Pantethine	Cardiovascular	Coenzyme	Acetyl-CoA carboxylase	17	1330
+17E11	Cepharanthine	Immunology	Cell	Mitochondrion, apicoplast of Plasmodium	17	1331
+17F02	Cyclandelate	Cardiovascular	Ion channel	Voltage-gated calcium channel	17	1332
+17F03	Prasterone	Endocrinology	Nuclear receptor	Androgen Receptor	17	1333
+17F04	Beclamide	Central Nervous System	Ionotropic receptor	GABAergic synapse	17	1334
+17F05	Deferiprone	Hematology	Cell	Iron	17	1335
+17F06	Orotic acid	Metabolism	Enzyme	Uridine 5'-monophosphate synthase	17	1336
+17F07	Isaxonine	Neuromuscular	Not identified		17	1337
+17F08	Proflavine hemisulfate	Infectiology	RNA	Bacterial RNA	17	1338
+17F09	Climbazole	Dermatology	Protein	Cytochrome P450	17	1339
+17F10	Moguisteine	Respiratory	Ion channel	ATP-sensitive potassium channel	17	1340
+17F11	Nefiracetam	Central Nervous System	Ionotropic receptor	GABA-A receptor	17	1341
+17G02	Erdosteine	Respiratory	Enzyme	Neutrophil elastase	17	1342
+17G03	Loxoprofen	Neuromuscular	Enzyme	Cyclooxygenase-2, 1	17	1343
+17G04	Acedoben	Immunology	Not identified		17	1344
+17G05	Dimetridazole	Veterinary	Cell	Thioredoxin reductase	17	1345
+17G06	Nikethamide	Central Nervous System	Not identified		17	1346
+17G07	Paroxypropione	Endocrinology	Enzyme	Estradiol 17-beta-dehydrogenase 3	17	1347
+17G08	Nitroxoline	Infectiology	Enzyme	Cyclooxygenase-2	17	1348
+17G09	Mexenone	Dermatology	Not identified		17	1349
+17G10	Sulfacarbamide	Infectiology	Not identified	folic acid biosynthetic process	17	1350
+17G11	Ethenzamide	Central Nervous System	Coenzyme		17	1351
+17H02	Piperonyl butoxide	Dermatology	Coenzyme	Cytochrome P-450	17	1352
+17H03	Eprobemide	Central Nervous System	Enzyme	Amine oxidase [flavin-containing] A	17	1353
+17H04	Tioguanine	Oncology	Enzyme	Inosine-5'-monophosphate dehydrogenase	17	1354
+17H05	Trehalose dihydrate	Neuromuscular	Enzyme	Serine/threonine-protein kinase AKT	17	1355
+17H06	Amezinium metilsulfate	Central Nervous System	Enzyme	Amine oxidase [flavin-containing] A	17	1356
+17H07	Allylestrenol	Endocrinology	Nuclear receptor	Progesterone receptor	17	1357
+17H08	Carazolol	Cardiovascular	GPCR	beta-1, 2 adrenergic receptors	17	1358
+17H09	Benactyzine hydrochloride	Central Nervous System	GPCR	Muscarinic acetylcholine receptor	17	1359
+17H10	Brivudine	Infectiology	DNA	Herpes Virus DNA	17	1360
+17H11	Sulfisomidine	Infectiology	Enzyme	Dihydropteroate synthase	17	1361
+18A02	Epalrestat	Central Nervous System	Enzyme	aldose reductase	18	1362
+18A03	Cefcapene pivoxil hydrochloride monohydrate	Infectiology	Protein	Penicillin-binding protein 1A, 2A	18	1363
+18A04	Ceftezole	Infectiology	Enzyme	Alpha-glucosidase MAL12 	18	1364
+18A05	Carbazochrome	Hematology	GPCR	 alpha adrenergic receptor	18	1365
+18A06	Ivabradine hydrochloride	Cardiovascular	Ion channel	 If (funny channel) ion current	18	1366
+18A07	Oxiracetam	Central Nervous System	Ionotropic receptor	Glutamate receptor ionotropic AMPA	18	1367
+18A08	Zaltoprofen	Central Nervous System	Enzyme	 Cyclooxygenase-2	18	1368
+18A09	Cianidanol	Immunology	Enzyme	 Cyclooxygenase-1, 2	18	1369
+18A10	Sulbenicillin sodium salt	Infectiology	Cell	Bacterial cell wall	18	1370
+18A11	Carbazochrome sodium sulfonate	Hematology	Enzyme	Phosphoinositide hydrolysis	18	1371
+18B02	Lobenzarit disodium	Immunology	Enzyme	Glutathione reductase	18	1372
+18B03	Dalfampridine	Neuromuscular	Ion channel	Voltage-gated potassium channel subunit Kv1.3	18	1373
+18B04	L-Tryptophan	Central Nervous System	Enzyme	Tryptophan--tRNA ligase	18	1374
+18B05	Fenclozic acid	Rheumatology	Protein	Cytochrome P450 1A2	18	1375
+18B06	Exifone	Central Nervous System	Not identified	Anti-radical	18	1376
+18B07	Phenolphthalein	Gastroenterology	Ion channel	Potassium ion export	18	1377
+18B08	Quatacaine	Central Nervous System	Ion channel		18	1378
+18B09	Eperisone Hydrochloride	Neuromuscular	Ion channel	Sodium channels	18	1379
+18B10	Prosultiamine	Metabolism	Enzyme	pan-caspase	18	1380
+18B11	Tiaramide Hydrochloride	Central Nervous System	Enzyme	Cyclooxygenase	18	1381
+18C02	Bendazac	Ophthalmology	Enzyme	 Cyclooxygenases	18	1382
+18C03	Bithionol	Dermatology	Enzyme	Adenylate cyclase type 1	18	1383
+18C04	Methandrostenolone	Endocrinology	Nuclear receptor	androgen receptor	18	1384
+18C05	(R)-Tamsulosin hydrochloride	Neuromuscular	GPCR	alpha-1A and alpha-1B adrenergic receptor	18	1385
+18C06	Fasudil Hydrochloride	Cardiovascular	Enzyme	Rho associated protein kinase	18	1386
+18C07	Acetyl-L-glutamine	Central Nervous System	Enzyme	N-acylamino acid racemase	18	1387
+18C08	Tulobuterol Hydrochloride	Respiratory	GPCR	Beta-2 adrenergic receptor	18	1388
+18C09	Delapril Hydrochloride	Cardiovascular	Enzyme	Renin-angiotensin	18	1389
+18C10	Suplatast Tosylate	Allergology	GPCR	Histamine H1	18	1390
+18C11	Manidipine Dihydrochloride	Cardiovascular	Ion channel	Voltage-gated calcium channel	18	1391
+18D02	Ecabet sodium	Ophthalmology	Enzyme	NADPH oxidase	18	1392
+18D03	Prifinium Bromide	Gastroenterology	GPCR	Muscarinic acetylcholine receptor	18	1393
+18D04	Trandolapril	Cardiovascular	Enzyme	 angiotensin-converting enzyme	18	1394
+18D05	Benziodarone	Cardiovascular	Cell	Proximal tubular reabsorption of uric acid	18	1395
+18D06	Azaribine	Oncology	Enzyme	RNA synthase	18	1396
+18D07	Mebanazine	Central Nervous System	Enzyme	Monoamine oxidase	18	1397
+18D08	Acetanilide	Central Nervous System	Enzyme	Cyclooxygenases	18	1398
+18D09	Fudosteine	Respiratory	Protein	Mucin-5AC	18	1399
+18D10	Mosapride	Gastroenterology	GPCR	Serotonin 5-HT4 receptor	18	1400
+18D11	Inosine	Central Nervous System	Not identified	reactive oxygen species biosynthetic process	18	1401
+18E02	Dichlorophen	Veterinary	Enzyme	Indoleamine 2,3-dioxygenase	18	1402
+18E03	Glutathione	Metabolism	Enzyme	Microsomal glutathione S-transferase 3	18	1403
+18E04	Valethamate bromide	Gastroenterology	GPCR	Muscarinic acetylcholine receptor M1, M2, M3	18	1404
+18E05	Ebastine	Allergology	GPCR	Histamine H1 receptor	18	1405
+18E06	Pirfenidone	Immunology	DNA	DNA	18	1406
+18E07	Chlorquinaldol	Infectiology	Cell	Bacteria growth	18	1407
+18E08	Cypermethrin	Infectiology	Ion channel	Voltage-dependent sodium channels	18	1408
+18E09	Phenothrin	Infectiology	Ion channel	Sodium channel	18	1409
+18E10	Chloramine-T hydrate	Dermatology	Coenzyme	Cytochrome P450 1A1, 2B1, 2E1	18	1410
+18E11	Tolonium chloride	Cardiovascular	DNA	DNA or RNA	18	1411
+18F02	Abemaciclib	Oncology	Enzyme	Cyclin-dependent kinase 4	18	1412
+18F03	Clopidol	Veterinary	Cell	SLC superfamily of solute carriers	18	1413
+18F04	Phthalylsulfacetamide	Infectiology	Enzyme	Dihydropteroate synthetase	18	1414
+18F05	Cresopirine	Central Nervous System	Not identified		18	1415
+18F06	Rufinamide	Central Nervous System	Coenzyme	Cytochrome P450 2E1	18	1416
+18F07	Tinoridine hydrochloride	Rheumatology	Membrane	lipid oxidation	18	1417
+18F08	Chlormidazole	Dermatology	Membrane	synthesis of ergosterol	18	1418
+18F09	Indometacin farnesil	Central Nervous System	Enzyme	Cyclooxygenase-1	18	1419
+18F10	Bosutinib	Oncology	Protein	Tyrosine-protein kinase ABL1	18	1420
+18F11	Tiagabine hydrochloride	Central Nervous System	Membrane	GABA transporter type 1 (GAT1), 3	18	1421
+18G02	Mizoribine	Rheumatology	Enzyme	inosine monophosphate synthase	18	1422
+18G03	Imidapril hydrochloride	Cardiovascular	Enzyme	Angiotensin-converting enzyme	18	1423
+18G04	Cefsulodin Sodium Salt Hydrate	Infectiology	Protein	Penicillin-binding protein	18	1424
+18G05	Malotilate	Metabolism	Enzyme	5-lipoxygenase	18	1425
+18G06	Artesunate	Infectiology	Protein	Malaria protein EXP-1	18	1426
+18G07	Gestodene	Endocrinology	Nuclear receptor	Progesterone receptor	18	1427
+18G08	Stiripentol	Central Nervous System	Ionotropic receptor	GABA-A	18	1428
+18G09	Safinamide	Central Nervous System	Enzyme	Monoamine oxidase B	18	1429
+18G10	Cephradine monohydrate	Infectiology	Enzyme	Bacterial penicillin-binding protein	18	1430
+18G11	Doripenem monohydrate	Infectiology	Enzyme	Bacterial penicillin-binding protein	18	1431
+18H02	Fipronil	Infectiology	Ion channel	Insect GABA-A-gated chloride channel	18	1432
+18H03	Cefpirome sulfate	Infectiology	Enzyme	PLP aminotransferase	18	1433
+18H04	Ufenamate	Dermatology	Enzyme	Cyclooxygenase-1, 2	18	1434
+18H05	Benzarone	Rheumatology	Enzyme	Nonpurine xanthine oxidase	18	1435
+18H06	Bergenin	Immunology	Enzyme	Cyclooxygenase-2	18	1436
+18H07	Nepafenac	Ophthalmology	Enzyme	Cyclooxygenase-1, 2	18	1437
+18H08	Voglibose	Metabolism	Enzyme	alpha glucosidase	18	1438
+18H09	Arotinolol hydrochloride	Cardiovascular	GPCR	Beta-1 and 2 adrenergic receptor	18	1439
+18H10	Clevidipine	Cardiovascular	Ion channel	dihydropyridine calcium channel	18	1440
+18H11	Artenimol	Infectiology	Cell	Ferriprotoporphyrin	18	1441
+19A02	Befunolol	Ophthalmology	GPCR	adrenergic receptor beta1	19	1442
+19A03	Eletriptan	Central Nervous System	GPCR	5-hydroxytryptamine receptor 5-HT1b, 1f, 1d receptor	19	1443
+19A04	Pirprofen	Rheumatology	Enzyme	Cyclooxygenase	19	1444
+19A05	Tripamide	Cardiovascular	Carrier	Sodium-(potassium)-chloride cotransporter	19	1445
+19A06	Zanamivir	Infectiology	Enzyme	Neuraminidase	19	1446
+19A07	Alclofenac	Rheumatology	Enzyme	Prostaglandin H2 synthase	19	1447
+19A08	Angiotensin II (Human) Trifluoroacetic acid salt	Cardiovascular	GPCR	Type-1 angiotensin II receptor	19	1448
+19A09	Anisotropine Methylbromide	Gastroenterology	GPCR	Muscarinic acetylcholine receptor M1, M3	19	1449
+19A10	Barnidipine Hydrochloride	Cardiovascular	Ion channel	L-type calcium channels	19	1450
+19A11	Benzylhydrochlorothiazide	Cardiovascular	Ionotropic receptor	Ion transporter	19	1451
+19B02	Budralazine	Cardiovascular	GPCR	adrenergic receptor	19	1452
+19B03	Bunazosin hydrochloride	Ophthalmology	GPCR	adrenergic receptor alpha1 	19	1453
+19B04	Chlorpromazine Sulfoxide	Central Nervous System	GPCR	Dopamine receptors	19	1454
+19B05	Cycotiamine	Urology	Not identified		19	1455
+19B06	Fenclofenac	Rheumatology	Enzyme	Cyclooxygenases	19	1456
+19B07	Flurbiprofen axetil	Central Nervous System	Enzyme	Cyclooxygenase-1, 2	19	1457
+19B08	Ibuprofen Piconol	Central Nervous System	Enzyme	Cyclooxygenase	19	1458
+19B09	Pilsicainide Hydrochloride	Cardiovascular	Ion channel	Sodium channel alpha subunit	19	1459
+19B10	Tacrolimus Monohydrate	Immunology	Protein	Immunophilin FKBP-12	19	1460
+19B11	Tandospirone	Central Nervous System	GPCR	Serotonin 5-HT1a receptor	19	1461
+19C02	Kanamycin B	Infectiology	Ribosome	Bacterial 70S ribosome	19	1462
+19C03	Mitomycin C	Oncology	DNA	DNA	19	1463
+19C04	Nafamostat Mesylate	Hematology	Enzyme	Tryptase beta-1	19	1464
+19C05	Bisbentiamine	Metabolism	Not identified		19	1465
+19C06	Camostat mesylate	Gastroenterology	Enzyme	Matriptase	19	1466
+19C07	Ticagrelor	Cardiovascular	GPCR	Purinergic receptor P2Y1	19	1467
+19C08	Feprazone	Rheumatology	Enzyme	Cyclooxygenase	19	1468
+19C09	Lanoconazole	Dermatology	Enzyme	Lanosterol 14-alpha demethylase	19	1469
+19C10	Lumiracoxib	Rheumatology	Enzyme	Prostaglandin synthase 2 (COX2) 	19	1470
+19C11	Oxyphenisatin	Gastroenterology	Not identified	Peristalsis	19	1471
+19D02	Prasugrel	Cardiovascular	GPCR	Purinergic receptor P2Y12	19	1472
+19D03	Ramosetron hydrochloride	Gastroenterology	Ionotropic receptor	Serotonin 3a (5-HT3a) receptor	19	1473
+19D04	Seratrodast	Respiratory	GPCR	Thromboxane A2 receptor 	19	1474
+19D05	Sofalcone	Gastroenterology	Not identified	Prostaglandin Synthesis	19	1475
+19D06	Sarpogrelate hydrochloride	Cardiovascular	GPCR	Serotonin 5-HT2b, 5HT-2a	19	1476
+19D07	Sapropterin dihydrochloride	Metabolism	Enzyme	Nitric-oxide synthase endothelial	19	1477
+19D08	Mibefradil hydrochloride	Central Nervous System	Ion channel	Voltage-gated L-type calcium channel alpha-1C subunit	19	1478
+19D09	Midecamycin	Infectiology	Ribosome	Ribosome	19	1479
+19D10	Thyrotropin-Releasing Hormone	Diagnostic	GPCR	Thyrotropin-releasing hormone receptor	19	1480
+19D11	Cyclofenil	Endocrinology	Nuclear receptor	Estrogen receptor beta	19	1481
+19E02	Temocapril hydrochloride	Cardiovascular	Enzyme	Angiotensin-I converting enzyme	19	1482
+19E03	Flosequinan	Cardiovascular	Enzyme	Phosphodiesterase 3	19	1483
+19E04	Etravirine	Infectiology	Enzyme	HIV1 reverse transcriptase	19	1484
+19E05	Empagliflozin	Endocrinology	Carrier	Sodium-Glucose Cotransporter 2	19	1485
+19E06	Crisaborole	Dermatology	Enzyme	cAMP-specific 3',5'-cyclic phosphodiesterase 4B	19	1486
+19E07	Avanafil	Cardiovascular	Enzyme	Phosphodiesterase 5A	19	1487
+19E08	Salinomycin sodium	Veterinary	Ionotropic receptor	Sodium/potassium-transporting ATPase	19	1488
+19E09	Enocitabine	Oncology	Cell	Cell growth	19	1489
+19E10	Dilevalol	Cardiovascular	GPCR	beta-2 adrenergic	19	1490
+19E11	Repirinast	Respiratory	Carrier	Histamine release	19	1491
+19F02	Ebrotidine	Gastroenterology	GPCR	Histaminergic H2 receptor	19	1492
+19F03	Nedocromil sodium	Respiratory	Cell	eosinophil chemotaxis	19	1493
+19F04	Frovatriptan succinate	Cardiovascular	GPCR	Serotonin 5-HT1b receptor	19	1494
+19F05	Vonoprazan	Gastroenterology	Pump	H+ K+ ATPase	19	1495
+19F06	Azasetron hydrochloride	Central Nervous System	Ionotropic receptor	Serotonin 5-HT3 receptor	19	1496
+19F07	Buformin	Endocrinology	Enzyme	AMP-activated protein kinase	19	1497
+19F08	Nilotinib	Oncology	Enzyme	Bcr/Abl kinase fusion protein	19	1498
+19F09	Lomitapide	Metabolism	Protein	Microsomal triglycerid transfer protein	19	1499
+19F10	Rimonabant	Metabolism	GPCR	Cannabinoid receptor CB1, CB2	19	1500
+19F11	Flupirtine	Neuromuscular	Ionotropic receptor	Glutamate [NMDA] receptor	19	1501
+19G02	Cinacalcet hydrochloride	Endocrinology	Receptor	Extracellular calcium-sensing receptor	19	1502
+19G03	Ibufenac	Rheumatology	Enzyme	cyclooxygenases COX-1 and -2 	19	1503
+19G04	Mofezolac	Central Nervous System	Enzyme	Cyclooxygenase-1	19	1504
+19G05	Hopantenate calcium	Central Nervous System	GPCR	GABA-B receptor	19	1505
+19G06	Pyricarbate	Metabolism	GPCR	Bradykinin B2 receptor	19	1506
+19G07	Phenoxypropazine dihydrochloride	Central Nervous System	Enzyme	Monoamine oxidase	19	1507
+19G08	Valganciclovir hydrochloride	Infectiology	DNA	viral DNA polymerase	19	1508
+19G09	Sobuzoxane	Oncology	Enzyme	DNA Topoisomerase II	19	1509
+19G10	Cefozopran hydrochloride	Infectiology	Protein	Bacterial penicillin-binding protein	19	1510
+19G11	Oseltamivir phosphate	Infectiology	Enzyme	Neuraminidase	19	1511
+19H02	Vandetanib	Oncology	Enzyme	Src kinase	19	1512
+19H03	Bromfenac	Ophthalmology	Enzyme	Cyclooxygenase-1, 2	19	1513
+19H04	Acetyl spiramycin	Infectiology	Ribosome	50S ribosome	19	1514
+19H05	Talampicillin hydrochloride	Metabolism	Protein	Bacterial penicillin-binding protein	19	1515
+19H06	Cinepazide maleate	Cardiovascular	Ion channel	Voltage-gated calcium channel	19	1516
+19H07	Procaterol hydrochloride	Central Nervous System	GPCR	Beta-2 adrenergic receptor	19	1517
+19H08	Chicago sky blue 6B	Central Nervous System	Carrier	Vesicular glutamate transporter	19	1518
+19H09	Etiroxate hydrochloride	Cardiovascular	Not identified	cholesterol metabolic process	19	1519
+19H10	Hippuric acid	Infectiology		Solute carrier family 22	19	1520
+19H11	Riboflavine	Metabolism	Coenzyme	Flavin mononucleotide	19	1521
+01A02	Veliparib (ABT-888)	DNA Damage		PARP	20	1522
+01B02	Selumetinib (AZD6244)	MAPK		MEK	20	1523
+01C02	Afatinib (BIBW2992)	Protein Tyrosine Kinase		EGFR,HER2	20	1524
+01D02	PD184352 (CI-1040)	MAPK		MEK	20	1525
+01E02	PD0325901	MAPK		MEK	20	1526
+01F02	Tozasertib (VX-680, MK-0457)	Cell Cycle		Aurora Kinase	20	1527
+01G02	Y-27632 2HCl	Cell Cycle		Autophagy,ROCK	20	1528
+01H02	Olaparib (AZD2281, Ku-0059436)	DNA Damage		PARP	20	1529
+01A03	SL-327	MAPK		MEK	20	1530
+01B03	SB431542	TGF-beta/Smad		TGF-beta/Smad	20	1531
+01C03	MK-2206 2HCl	PI3K/Akt/mTOR		Akt	20	1532
+01D03	Refametinib (RDEA119, Bay 86-9766)	MAPK		MEK	20	1533
+01E03	KU-55933 (ATM Kinase Inhibitor)	DNA Damage		ATM/ATR	20	1534
+01F03	GSK1904529A	Protein Tyrosine Kinase		IGF-1R	20	1535
+01G03	PF-04217903	Protein Tyrosine Kinase		c-Met	20	1536
+01H03	U0126-EtOH	MAPK		MEK	20	1537
+01A04	BI 2536	Cell Cycle		PLK	20	1538
+01B04	JNJ-38877605	Protein Tyrosine Kinase		c-Met	20	1539
+01C04	Odanacatib (MK-0822)	Proteases		Cysteine Protease	20	1540
+01D04	SRT1720 HCl	Epigenetics		Sirtuin	20	1541
+01E04	Alisertib (MLN8237)	Cell Cycle		Aurora Kinase	20	1542
+01F04	Tanespimycin (17-AAG)	Cytoskeletal Signaling		HSP (e.g. HSP90)	20	1543
+01G04	Barasertib (AZD1152-HQPA)	Cell Cycle		Aurora Kinase	20	1544
+01H04	CP-724714	Protein Tyrosine Kinase		EGFR,HER2	20	1545
+01A05	TGX-221	PI3K/Akt/mTOR		PI3K	20	1546
+01B05	WZ3146	Protein Tyrosine Kinase		EGFR	20	1547
+01C05	WZ4002	Protein Tyrosine Kinase		EGFR	20	1548
+01D05	WZ8040	Protein Tyrosine Kinase		EGFR	20	1549
+01E05	BIBR 1532	DNA Damage		Telomerase	20	1550
+01F05	Anastrozole	Endocrinology & Hormones		Aromatase	20	1551
+01G05	Aprepitant	Others		Substance P	20	1552
+01H05	TAK-700 (Orteronel)	Metabolism		P450 (e.g. CYP17)	20	1553
+01A06	PFI-1 (PF-6405761)	Epigenetics		Epigenetic Reader Domain	20	1554
+01B06	KU-0063794	PI3K/Akt/mTOR		mTOR	20	1555
+01C06	CHIR-99021 (CT99021)	PI3K/Akt/mTOR		GSK-3	20	1556
+01D06	PD173074	Angiogenesis		FGFR,VEGFR	20	1557
+01E06	WYE-354	PI3K/Akt/mTOR		mTOR	20	1558
+01F06	Vemurafenib (PLX4032, RG7204)	MAPK		Raf	20	1559
+01G06	BX-795	PI3K/Akt/mTOR		I?B/IKK,PDK	20	1560
+01H06	BX-912	PI3K/Akt/mTOR		PDK	20	1561
+01A07	TG100-115	PI3K/Akt/mTOR		PI3K	20	1562
+01B07	Pelitinib (EKB-569)	Protein Tyrosine Kinase		EGFR	20	1563
+01C07	Aurora A Inhibitor I	Cell Cycle		Aurora Kinase	20	1564
+01D07	Ispinesib (SB-715992)	Cytoskeletal Signaling		Kinesin	20	1565
+01E07	Zibotentan (ZD4054)	GPCR & G Protein		Endothelin Receptor	20	1566
+01F07	Safinamide Mesylate	Metabolism		MAO	20	1567
+01G07	GSK429286A	Cell Cycle		ROCK	20	1568
+01H07	Pimasertib (AS-703026)	MAPK		MEK	20	1569
+01A08	Daclatasvir (BMS-790052)	Proteases		HCV Protease	20	1570
+01B08	Tadalafil	Metabolism		PDE	20	1571
+01C08	Adavosertib ?MK-1775?	Cell Cycle		Wee1	20	1572
+01D08	CP-673451	Protein Tyrosine Kinase		PDGFR	20	1573
+01E08	Saxagliptin	Proteases		DPP-4	20	1574
+01F08	Selisistat (EX 527)	Epigenetics		Sirtuin	20	1575
+01G08	Dapagliflozin	GPCR & G Protein		SGLT	20	1576
+01H08	Nebivolol HCl	Neuronal Signaling		Adrenergic Receptor	20	1577
+01A09	Pimobendan	Metabolism		PDE	20	1578
+01B09	AZD8055	PI3K/Akt/mTOR		mTOR	20	1579
+01C09	KU-60019	DNA Damage		ATM/ATR	20	1580
+01D09	Tie2 kinase inhibitor	Protein Tyrosine Kinase		Tie-2	20	1581
+01E09	Apixaban	Metabolism		Factor Xa	20	1582
+01F09	Orlistat	Metabolism		Lipase,Fatty Acid Synthase	20	1583
+01G09	Tetrabenazine (Xenazine)	Neuronal Signaling		Dopamine Receptor	20	1584
+01H09	Raltegravir (MK-0518)	Microbiology		Integrase	20	1585
+01A10	PCI-34051	Epigenetics		HDAC	20	1586
+01B10	Ambrisentan	GPCR & G Protein		Endothelin Receptor	20	1587
+01C10	Pantoprazole	Transmembrane Transporters		Proton Pump	20	1588
+01D10	AG-14361	DNA Damage		PARP	20	1589
+01E10	SB743921 HCl	Cytoskeletal Signaling		Kinesin	20	1590
+01F10	AST-1306	Protein Tyrosine Kinase		EGFR	20	1591
+01G10	Sapitinib (AZD8931)	Protein Tyrosine Kinase		EGFR,HER2	20	1592
+01H10	GSK461364	Cell Cycle		PLK	20	1593
+01A11	Mubritinib (TAK 165)	Protein Tyrosine Kinase		HER2	20	1594
+01B11	UK 383367	Metabolism		Procollagen C Proteinase	20	1595
+01C11	Cryptotanshinone	JAK/STAT		STAT	20	1596
+01D11	Daidzin	Metabolism		Dehydrogenase	20	1597
+01E11	Icariin	Metabolism		PDE	20	1598
+01F11	Phenoxybenzamine HCl	GPCR & G Protein		Adrenergic Receptor	20	1599
+01G11	Sulbactam sodium	Microbiology		Anti-infection	20	1600
+01H11	Dimethyl Fumarate	Others		Others	20	1601
+02A02	OSI-027	PI3K/Akt/mTOR		mTOR	21	1602
+02B02	Rabusertib (LY2603618)	Cell Cycle		Chk	21	1603
+02C02	URB597	Metabolism		FAAH	21	1604
+02D02	A66	PI3K/Akt/mTOR		PI3K	21	1605
+02E02	ICG-001	Stem Cells &  Wnt		Wnt/beta-catenin	21	1606
+02F02	PF-3845	Metabolism		FAAH	21	1607
+02G02	Trametinib (GSK1120212)	MAPK		MEK	21	1608
+02H02	Ibrutinib (PCI-32765)	Angiogenesis		BTK	21	1609
+02A03	CHIR-124	Cell Cycle		Chk	21	1610
+02B03	Mardepodect (PF-2545920)	Metabolism		PDE	21	1611
+02C03	WAY-600	PI3K/Akt/mTOR		mTOR	21	1612
+02D03	Nepicastat (SYN-117) HCl	Metabolism		Hydroxylase	21	1613
+02E03	RS-127445	Neuronal Signaling		5-HT Receptor	21	1614
+02F03	CP-91149	Metabolism		Phosphorylase	21	1615
+02G03	Dacomitinib (PF299804, PF299)	Protein Tyrosine Kinase		EGFR	21	1616
+02H03	SB415286	PI3K/Akt/mTOR		GSK-3	21	1617
+02A04	Crenolanib (CP-868596)	Protein Tyrosine Kinase		PDGFR	21	1618
+02B04	GSK1070916	Cell Cycle		Aurora Kinase	21	1619
+02C04	Niraparib (MK-4827)	DNA Damage		PARP	21	1620
+02D04	CHIR-98014	PI3K/Akt/mTOR		GSK-3	21	1621
+02E04	AMG-458	Protein Tyrosine Kinase		c-Met	21	1622
+02F04	HER2-Inhibitor-1	Protein Tyrosine Kinase		EGFR,HER2	21	1623
+02G04	Tivantinib (ARQ 197)	Protein Tyrosine Kinase		c-Met	21	1624
+02H04	Canagliflozin	GPCR & G Protein		SGLT	21	1625
+02A05	NVP-BVU972	Protein Tyrosine Kinase		c-Met	21	1626
+02B05	MK-5108 (VX-689)	Cell Cycle		Aurora Kinase	21	1627
+02C05	SB705498	Others		TRPV	21	1628
+02D05	GW842166X	GPCR & G Protein		Cannabinoid Receptor	21	1629
+02E05	Vistusertib (AZD2014)	PI3K/Akt/mTOR		mTOR	21	1630
+02F05	A-803467	Transmembrane Transporters		Sodium Channel	21	1631
+02G05	Sirtinol	Epigenetics		Sirtuin	21	1632
+02H05	Ipatasertib (GDC-0068)	PI3K/Akt/mTOR		Akt	21	1633
+02A06	Sapanisertib (INK 128, MLN0128)	PI3K/Akt/mTOR		mTOR	21	1634
+02B06	Tyrphostin AG 879	Protein Tyrosine Kinase		HER2	21	1635
+02C06	Torin 2	PI3K/Akt/mTOR		ATM/ATR,mTOR	21	1636
+02D06	Tideglusib	PI3K/Akt/mTOR		GSK-3	21	1637
+02E06	JNJ-1661010	Metabolism		FAAH	21	1638
+02F06	Carfilzomib (PR-171)	Proteases		Proteasome	21	1639
+02G06	SB 271046 hydrochloride	Neuronal Signaling		5-HT Receptor	21	1640
+02H06	CTEP (RO4956371)	Neuronal Signaling		GluR	21	1641
+02A07	Alogliptin?SYK-322?benzoate	Proteases		DPP-4	21	1642
+02B07	T0070907	DNA Damage		PPAR	21	1643
+02C07	Prucalopride	Neuronal Signaling		5-HT Receptor	21	1644
+02D07	GW441756	Protein Tyrosine Kinase		Trk receptor	21	1645
+02E07	SB742457	Neuronal Signaling		5-HT Receptor	21	1646
+02F07	ZM 323881 HCl	Protein Tyrosine Kinase		VEGFR	21	1647
+02G07	GNF-2	Angiogenesis		Bcr-Abl	21	1648
+02H07	Lumiracoxib	Neuronal Signaling		COX	21	1649
+02A08	JNJ-7777120	Neuronal Signaling		Histamine Receptor	21	1650
+02B08	IOX2	Angiogenesis		HIF	21	1651
+02C08	PF-4981517	Metabolism		P450 (e.g. CYP17)	21	1652
+02D08	CHIR-99021 (CT99021) HCl	PI3K/Akt/mTOR		GSK-3	21	1653
+02E08	Rivaroxaban	Metabolism		Factor Xa	21	1654
+02F08	Aspirin	Metabolism		COX	21	1655
+02G08	PMSF	Proteases		Serine Protease,Cysteine Protease	21	1656
+02H08	Linagliptin	Proteases		DPP-4	21	1657
+02A09	Vildagliptin (LAF-237)	Proteases		DPP-4	21	1658
+02B09	Azilsartan Medoxomil	Endocrinology & Hormones		RAAS	21	1659
+02C09	Medetomidine HCl	Neuronal Signaling		Adrenergic Receptor	21	1660
+02D09	Triflusal	Others		Thrombin	21	1661
+02E09	Sulfaphenazole	Metabolism		P450 (e.g. CYP17)	21	1662
+02F09	PTP Inhibitor II	Others		phosphatase	21	1663
+02G09	N-Ethylmaleimide (NEM)	Proteases		Cysteine Protease	21	1664
+02H09	Avibactam sodium	Microbiology		Anti-infection	21	1665
+02A10	Sitagliptin phosphate monohydrate	Proteases		DPP-4	21	1666
+02B10	Avanafil	Metabolism		PDE	21	1667
+02C10	Eprosartan Mesylate	Endocrinology & Hormones		RAAS	21	1668
+02D10	Carprofen	Neuronal Signaling		COX	21	1669
+02E10	Tranylcypromine (2-PCPA) HCl	Metabolism		MAO	21	1670
+02F10	4-Chloro-DL-phenylalanine	Metabolism		Hydroxylase	21	1671
+02G10	Mebendazole	Microbiology		Anti-infection	21	1672
+02H10	Saxagliptin hydrate	Proteases		DPP-4	21	1673
+02A11	Daminozide	Epigenetics		Histone Demethylase	21	1674
+02B11	Bedaquiline fumarate	Microbiology		Anti-infection	21	1675
+02C11	Iproniazid	Metabolism		MAO	21	1676
+02D11	JNK-IN-8	MAPK		JNK	21	1677
+02E11	JZL184	Metabolism		Lipase	21	1678
+02F11	SC-514	NF-?B		I?B/IKK	21	1679
+02G11	(R)-Nepicastat HCl	Metabolism		Hydroxylase	21	1680
+02H11	Asunaprevir	Proteases		HCV Protease	21	1681
+03A02	Trelagliptin succinate	Proteases		DPP-4	22	1682
+03B02	Dabrafenib Mesylate	MAPK		Raf	22	1683
+03C02	Argatroban Monohydrate	Others		Thrombin	22	1684
+03D02	Osimertinib mesylate	Protein Tyrosine Kinase		EGFR	22	1685
+03E02	Sitagliptin	Proteases		DPP-4	22	1686
+03F02	Raltegravir potassium	Microbiology		Integrase,HIV Protease	22	1687
+03G02	Alogliptin	Proteases		DPP-4	22	1688
+03H02	Dasabuvir(ABT-333)	Proteases		HCV Protease	22	1689
+03A03	Ertugliflozin	Ion-Channel		SGLT2	22	1690
+03B03	Rolapitant	GPCR		NK1-receptor	22	1691
+03C03	Dapagliflozin propanediol monohydrate	GPCR & G Protein		SGLT	22	1692
+03D03	Bedaquiline	Immunology		tuberculosis	22	1693
+03E03	Fruquintinib	VEGFR		VEGFRs	22	1694
+03F03	JNJ0966	Others		Others	22	1695
+03G03	Alvimopan dihydrate	Others		Others	22	1696
+03H03	Rasagiline	Metabolism		MAO	22	1697
+03A04	acalisib (GS-9820)	PI3K/Akt/mTOR		PI3K	22	1698
+03B04	MRE-269(ACT-333679)	Immunology & Inflammation		Immunology & Inflamm	22	1699
+03C04	BRL-50481	Metabolism		PDE	22	1700
+03D04	Canagliflozin hemihydrate	GPCR & G Protein		SGLT	22	1701
+03E04	JANEX-1	JAK/STAT		JAK	22	1702
+03F04	Anagliptin	Proteases		DPP-4	22	1703
+03G04	GSK 5959	Epigenetics		Epigenetic Reader Do	22	1704
+03H04	Pitolisant hydrochloride	Neuronal Signaling		Histamine Receptor	22	1705
+03A05	K 858	Cytoskeletal Signaling		Kinesin	22	1706
+03B05	Alvimopan	Neuronal Signaling		Opioid Receptor	22	1707
+03C05	JNJ 31020028	Others		Others	22	1708
+03D05	B-Raf IN 1	MAPK		Raf	22	1709
+03E05	BI-4464	Angiogenesis		FAK	22	1710
+03F05	BAY-61-3606	Angiogenesis		Syk	22	1711
+03G05	PP2	Angiogenesis		Src	22	1712
+03H05	Stattic	JAK/STAT		STAT	22	1713
+03A06	GSK2656157	Apoptosis		PERK	22	1714
+03B06	PD168393	Protein Tyrosine Kinase		EGFR	22	1715
+03C06	CGI1746	Angiogenesis		BTK	22	1716
+03D06	LY2090314	PI3K/Akt/mTOR		GSK-3	22	1717
+03E06	MK-8745	Cell Cycle		Aurora Kinase	22	1718
+03F06	Tepotinib (EMD 1214063)	Protein Tyrosine Kinase		c-Met	22	1719
+03G06	SGC 0946	Epigenetics		Histone Methyltransferase	22	1720
+03H06	GSK2334470	PI3K/Akt/mTOR		PDK	22	1721
+03A07	IPA-3	Cytoskeletal Signaling		PAK	22	1722
+03B07	VE-822	PI3K/Akt/mTOR		ATM/ATR	22	1723
+03C07	(+)-JQ1	Epigenetics		Epigenetic Reader Domain	22	1724
+03D07	Zebularine	Epigenetics		DNA Methyltransferase	22	1725
+03E07	PYR-41	Ubiquitin		E1 Activating	22	1726
+03F07	TCID	Ubiquitin		DUB	22	1727
+03G07	DMH1	TGF-beta/Smad		TGF-beta/Smad	22	1728
+03H07	ML347	TGF-beta/Smad		TGF-beta/Smad,ALK	22	1729
+03A08	UNC1999	Epigenetics		Histone Methyltransferase	22	1730
+03B08	SSR128129E	Angiogenesis		FGFR	22	1731
+03C08	Spebrutinib (CC-292, AVL-292)	Angiogenesis		BTK	22	1732
+03D08	SKI II	GPCR & G Protein		S1P Receptor	22	1733
+03E08	PF-543	GPCR & G Protein		S1P Receptor	22	1734
+03F08	BAF312 (Siponimod)	GPCR & G Protein		S1P Receptor	22	1735
+03G08	CID755673	Apoptosis		Serine/threonin kinase,CaMK	22	1736
+03H08	1-Azakenpaullone	PI3K/Akt/mTOR		GSK-3	22	1737
+03A09	CNX-2006	Protein Tyrosine Kinase		EGFR	22	1738
+03B09	Bisindolylmaleimide I (GF109203X)	TGF-beta/Smad		PKC	22	1739
+03C09	Thiamet G	Others		Others	22	1740
+03D09	Alvelestat (AZD9668)	Proteases		Serine Protease	22	1741
+03E09	RGFP966	Epigenetics		HDAC	22	1742
+03F09	UNC0642	Epigenetics		Histone Methyltransferase	22	1743
+03G09	NVP-TNKS656	DNA Damage		PARP	22	1744
+03H09	AGI-6780	Metabolism		Dehydrogenase	22	1745
+03A10	Ro3280	Cell Cycle		PLK	22	1746
+03B10	NMS-P937 (NMS1286937)	Cell Cycle		PLK	22	1747
+03C10	CNX-774	Angiogenesis		BTK	22	1748
+03D10	AZD1981	Endocrinology & Hormones		GPR	22	1749
+03E10	SRPIN340	Others		Others	22	1750
+03F10	4?8C	Others		Others	22	1751
+03G10	NMS-E973	Cytoskeletal Signaling		HSP (e.g. HSP90)	22	1752
+03H10	Rociletinib (CO-1686, AVL-301)	Protein Tyrosine Kinase		EGFR	22	1753
+03A11	PFI-2 HCl	Epigenetics		Histone Methyltransferase	22	1754
+03B11	Apabetalone (RVX-208)	Epigenetics		Epigenetic Reader Domain	22	1755
+03C11	Osimertinib (AZD9291)	Protein Tyrosine Kinase		EGFR	22	1756
+03D11	GSK2606414	Apoptosis		PERK	22	1757
+03E11	Z-DEVD-FMK	Apoptosis		Caspase	22	1758
+03F11	HTH-01-015	PI3K/Akt/mTOR		AMPK	22	1759
+03G11	6H05	Cell Cycle		Rho	22	1760
+03H11	IPI-3063	PI3K/Akt/mTOR		PI3K	22	1761
+04A02	Bay 11-7085	NF-?B		I?B/IKK	23	1762
+04B02	EPZ004777	Epigenetics		Histone Methyltransferase	23	1763
+04C02	Poziotinib (HM781-36B)	Protein Tyrosine Kinase		HER2,EGFR	23	1764
+04D02	Atglistatin	Metabolism		Lipase	23	1765
+04E02	AEBSF HCl	Proteases		Serine Protease	23	1766
+04F02	Z-FA-FMK	Proteases		Cysteine Protease	23	1767
+04G2	Loxistatin Acid (E-64C)	Proteases		Cysteine Protease	23	1768
+04H02	Aloxistatin	Proteases		Cysteine Protease	23	1769
+04A03	CA-074 methyl ester (CA-074 Me)	Proteases		Cysteine Protease	23	1770
+04B03	CGP 57380	MAPK		MNK	23	1771
+04C03	MI-2 (MALT1 inhibitor)	Immunology & Inflammation		MALT	23	1772
+04D03	SB-3CT	Proteases		MMP	23	1773
+04E03	AR-A014418	PI3K/Akt/mTOR		GSK-3	23	1774
+04F03	NH125	Neuronal Signaling		CaMK	23	1775
+04G03	XEN445	Metabolism		Lipase	23	1776
+04H03	LDC000067	Cell Cycle		CDK	23	1777
+04A04	PI-1840	Proteases		Proteasome	23	1778
+04B04	FTI 277 HCl	Metabolism		Transferase	23	1779
+04C04	Nexturastat A	DNA Damage		HDAC	23	1780
+04D04	ESI-09	GPCR & G Protein		cAMP	23	1781
+04E04	HJC0350	GPCR & G Protein		cAMP	23	1782
+04F04	HO-3867	JAK/STAT		STAT	23	1783
+04G04	JNK Inhibitor IX	MAPK		JNK	23	1784
+04H04	Trelagliptin	Proteases		DPP-4	23	1785
+04A05	Darapladib (SB-480848)	Metabolism		Phospholipase (e.g. PLA)	23	1786
+04B05	XMD8-92	MAPK		ERK	23	1787
+04C05	PTC-209 HBr	Cell Cycle		BMI-1	23	1788
+04D05	THZ1 2HCl	Cell Cycle		CDK	23	1789
+04E05	CL-387785 (EKI-785)	Protein Tyrosine Kinase		EGFR	23	1790
+04F05	SAR125844	Protein Tyrosine Kinase		c-Met	23	1791
+04G05	A-366	Epigenetics		Histone Methyltransferase	23	1792
+04H05	GSK-LSD1 2HCl	Epigenetics		Histone Demethylase	23	1793
+04A06	LLY-507	Epigenetics		Histone Methyltransferase	23	1794
+04B06	Santacruzamate A (CAY10683)	DNA Damage		HDAC	23	1795
+04C06	CAY10603	DNA Damage		HDAC	23	1796
+04D06	GSK1324726A (I-BET726)	Epigenetics		Epigenetic Reader Domain	23	1797
+04E06	SD-208	TGF-beta/Smad		TGF-beta/Smad	23	1798
+04F06	TH588	DNA Damage		MTH1	23	1799
+04G06	SB225002	GPCR & G Protein		CXCR	23	1800
+04H06	CPI-360	Epigenetics		Histone Methyltransferase	23	1801
+04A07	Picropodophyllin (PPP)	Protein Tyrosine Kinase		IGF-1R	23	1802
+04B07	Savolitinib(AZD6094, HMPL-504)	Protein Tyrosine Kinase		c-Met	23	1803
+04C07	SP2509	Epigenetics		Histone Demethylase	23	1804
+04D07	VX-11e	MAPK		ERK	23	1805
+04E07	FIIN-2	Protein Tyrosine Kinase		FGFR	23	1806
+04F07	SBE 13 HCl	Cell Cycle		PLK	23	1807
+04G07	BLZ945	Protein Tyrosine Kinase		CSF-1R	23	1808
+04H07	LFM-A13	Angiogenesis		BTK	23	1809
+04A08	EPZ015666(GSK3235025)	Epigenetics		Histone Methyltransferase	23	1810
+04B08	VER155008	Cytoskeletal Signaling		HSP (e.g. HSP90)	23	1811
+04C08	BPTES	Proteases		Glutaminase	23	1812
+04D08	AZ6102	DNA Damage		PPAR	23	1813
+04E08	Emricasan	Apoptosis		Caspase	23	1814
+04F08	Fumagillin	Microbiology		Anti-infection	23	1815
+04G08	Erlotinib	Protein Tyrosine Kinase		EGFR	23	1816
+04H08	ORY-1001 (RG-6016) 2HCl	Epigenetics		Histone Demethylase	23	1817
+04A09	GSK2879552 2HCl	Epigenetics		Histone Demethylase	23	1818
+04B09	Afatinib (BIBW2992) Dimaleate	Protein Tyrosine Kinase		EGFR,HER2	23	1819
+04C09	EPZ020411 2HCl	Epigenetics		Histone Methyltransferase	23	1820
+04D09	Nazartinib (EGF816, NVS-816)	Angiogenesis		EGFR	23	1821
+04E09	I-BRD9	Epigenetics		Epigenetic Reader Domain	23	1822
+04F09	SirReal2	Epigenetics		Sirtuin	23	1823
+04G09	BDA-366	Apoptosis		Bcl-2	23	1824
+04H09	NVP-CGM097	Apoptosis		Mdm2	23	1825
+04A10	CC-223	PI3K/Akt/mTOR		mTOR	23	1826
+04B10	PFI-4	Epigenetics		Epigenetic Reader Domain	23	1827
+04C10	BIO-acetoxime	PI3K/Akt/mTOR		GSK-3	23	1828
+04D10	GSK2292767	PI3K/Akt/mTOR		PI3K	23	1829
+04E10	SIS3 HCl	TGF-beta/Smad		TGF-beta/Smad	23	1830
+04F10	Larotrectinib (LOXO-101) sulfate	Protein Tyrosine Kinase		Trk receptor	23	1831
+04G10	PLX7904	MAPK		Raf	23	1832
+04H10	VPS34-IN1	PI3K/Akt/mTOR		PI3K	23	1833
+04A11	A-196	Epigenetics		Histone Methyltransferase	23	1834
+04B11	LDC4297 (LDC044297)	Cell Cycle		CDK	23	1835
+04C11	SMI-4a	JAK/STAT		Pim	23	1836
+04D11	GW9508	Endocrinology & Hormones		GPR	23	1837
+04E11	GW0742	Metabolism		PPAR	23	1838
+04F11	Empagliflozin (BI 10773)	GPCR & G Protein		SGLT	23	1839
+04G11	TCS 359	Angiogenesis		FLT3	23	1840
+04H11	GSK3787	Metabolism		PPAR	23	1841
+05A02	NSC 23766	Cell Cycle		Rho	24	1842
+05B02	GDC-0349	PI3K/Akt/mTOR		mTOR	24	1843
+05C02	Cobimetinib (GDC-0973, RG7420)	MAPK		MEK	24	1844
+05D02	GW2580	Protein Tyrosine Kinase		CSF-1R	24	1845
+05E02	BMS-345541	NF-?B		I?B/IKK	24	1846
+05F02	Dynasore	Cytoskeletal Signaling		Dynamin	24	1847
+05G2	Venetoclax (ABT-199, GDC-0199)	Apoptosis		Bcl-2	24	1848
+05H02	Tubastatin A	HDAC		others	24	1849
+05A03	Z-VAD(OH)-FMK (Caspase Inhibitor VI)	Apoptosis		Caspase	24	1850
+05B03	Acalabrutinib (ACP-196)	Angiogenesis		BTK	24	1851
+05C03	Cl-amidine	Immunology & Inflammation		Immunology & Inflammation related	24	1852
+05D03	ARS-853 (ARS853)	Cell Cycle		Rho	24	1853
+05E03	ONO-4059 (GS-4059) hydrochloride	Angiogenesis		BTK	24	1854
+05F03	AMG 337	Protein Tyrosine Kinase		c-Met	24	1855
+05G03	PF-CBP1 HCl	Epigenetics		Epigenetic Reader Domain	24	1856
+05H03	CPI-637	Epigenetics		Epigenetic Reader Domain	24	1857
+05A04	BI-78D3	MAPK		JNK	24	1858
+05B04	SB366791	Transmembrane Transporters		TRPV	24	1859
+05C04	Etomoxir (Na salt)	Metabolism		Transferase	24	1860
+05D04	Thiomyristoyl	DNA Damage		Sirtuin	24	1861
+05E04	CCT245737	Cell Cycle		Chk	24	1862
+05F04	GSK6853	Epigenetics		Epigenetic Reader Domain	24	1863
+05G04	SHP099 HCl	Others		phosphatase	24	1864
+05H04	Selonsertib (GS-4997)	Apoptosis		ASK	24	1865
+05A05	dBET1	Epigenetics		Epigenetic Reader Do	24	1866
+05B05	KYA1797K	Stem Cells &  Wnt		Wnt/beta-catenin	24	1867
+05C05	IPI-549	PI3K/Akt/mTOR		PI3K	24	1868
+05D05	1400W 2HCl	Immunology & Inflammation		NOS	24	1869
+05E05	SGC2085	Epigenetics		Histone Methyltransferase	24	1870
+05F05	Irbinitinib (ARRY-380, ONT-380)	Protein Tyrosine Kinase		HER2	24	1871
+05G05	NMS-P118	DNA Damage		PARP	24	1872
+05H05	Naquotinib(ASP8273)	Angiogenesis		EGFR	24	1873
+05A06	T-3775440 HCl	Epigenetics		Histone Demethylase	24	1874
+05B06	8-OH-DPAT (8-Hydroxy-DPAT)	Neuronal Signaling		5-HT Receptor	24	1875
+05C06	BAY-876	Metabolism		GLUT	24	1876
+05D06	VPS34 inhibitor 1 (Compound 19, PIK-III analogue)	PI3K/Akt/mTOR		PI3K	24	1877
+05E06	UK-371804 HCl	Proteases		Serine Protease	24	1878
+05F06	GSK'872 (GSK2399872A)	Apoptosis		Serine/threonin kinase	24	1879
+05G06	LLY-284	Epigenetics		Histone Methyltransferase	24	1880
+05H06	GSK180736A (GSK180736)	Cell Cycle		ROCK	24	1881
+05A07	PD-166866 (PD166866)	Angiogenesis		FGFR	24	1882
+05B07	WT161	Epigenetics		HDAC	24	1883
+05C07	BLU-554 (BLU554)	Angiogenesis		FGFR	24	1884
+05D07	LY3214996	MAPK		ERK	24	1885
+05E07	PF-06651600	JAK/STAT		JAK	24	1886
+05F07	FM-381	JAK/STAT		JAK	24	1887
+05G07	AZ31	DNA Damage		ATM/ATR	24	1888
+05H07	Tofogliflozin(CSG 452)	GPCR & G Protein		SGLT	24	1889
+05A08	INF39	Immunology & Inflammation		Immunology & Inflammation related	24	1890
+05B08	Omarigliptin (MK-3102)	Proteases		DPP-4	24	1891
+05C08	PRN1371	Angiogenesis		FGFR	24	1892
+05D08	Serabelisib (INK-1117,MLN-1117,TAK-117)	PI3K/Akt/mTOR		PI3K	24	1893
+05E08	FX1	Apoptosis		Bcl-6	24	1894
+05F08	Pamiparib (BGB-290)	DNA Damage		PARP	24	1895
+05G08	NCT-503	Metabolism		Dehydrogenase	24	1896
+05H08	BMS-986205	others		IDO1	24	1897
+05A09	Chk2 Inhibitor II (BML-277)	Cell Cycle		Chk	24	1898
+05B09	Ipragliflozin (ASP1941)	GPCR & G Protein		SGLT	24	1899
+05C09	Diphenyleneiodonium chloride (DPI)	Immunology & Inflammation		NADPH-oxidase	24	1900
+05D09	Nec-1s (7-Cl-O-Nec1)	Apoptosis		TNF-alpha	24	1901
+05E09	GSK'963	NF-?B		NF-?B,TNF-alpha	24	1902
+05F09	GNF-6231	Stem Cells &  Wnt		Wnt/beta-catenin	24	1903
+05G09	ACY-738	Epigenetics		HDAC	24	1904
+05H09	Skp2 inhibitor C1 (SKPin C1)	Cell Cycle		CDK	24	1905
+05A10	PF-06840003	Metabolism		IDO	24	1906
+05B10	GI254023X	Immunology & Inflammation		Immunology & Inflammation related	24	1907
+05C10	BAY 1895344 (BAY-1895344)	DNA Damage		ATM/ATR	24	1908
+05D10	Tenalisib (RP6530)	PI3K/Akt/mTOR		PI3K	24	1909
+05E10	H3B-6527	Protein Tyrosine Kinase		FGFR	24	1910
+05F10	Glumetinib	Protein Tyrosine Kinase		c-Met	24	1911
+05G10	Cu-CPT22	Immunology & Inflammation		TLR	24	1912
+05H10	AZD1390	PI3K/Akt/mTOR		ATM/ATR	24	1913
+05A11	Selective JAK3 inhibitor 1	JAK/STAT		JAK	24	1914
+05B11	Selective PI3K? Inhibitor 1 (compound 7n)	PI3K/Akt/mTOR		PI3K	24	1915
+05C11	Atuveciclib (BAY-1143572)	Cell Cycle		CDK	24	1916
+05D11	Avitinib (AC0010)	Protein Tyrosine Kinase		EGFR	24	1917
+05E11	LXH254	MAPK		Raf	24	1918
+05F11	H3B-5942	Endocrinology & Hormones		Estrogen/progestogen	24	1919
+05G11	S55746 (S 055746,BCL201)	Apoptosis		Bcl-2	24	1920
+05H11	WM-1119	Epigenetics		Histone Acetyltransf	24	1921
+06A02	Evobrutinib	Protein Tyrosine Kinase		BTK	25	1922
+06B02	GSK'547	Apoptosis		TNF-alpha	25	1923
+06C02	Zanubrutinib (BGB-3111)	Protein Tyrosine Kinase		BTK	25	1924
+06D02	CC-90003	MAPK		ERK	25	1925
+06E02	LIT-927	Immunology & Inflammation		CXCR	25	1926
+06F02	Ligandrol (LGD-4033, VK-5211)	Endocrinology & Hormones		Androgen Receptor	25	1927
+06G02	JNJ-38877618(OMO-1)	Protein Tyrosine Kinase		c-Met	25	1928
+06H02	ZT-12-037-01	Apoptosis		Serine/threonin kina	25	1929
+06A03	GSK8612	Apoptosis		Serine/threonin kina	25	1930
+06B03	4-Hydroxyquinazoline	antiplatelet		Others	25	1931
+06C03	Valbenazine tosylate	Others		VMAT2	25	1932
+06D03	Irosustat (STX64, BN83495)	Others		Others	25	1933
+06E03	BMS309403	Others		Others	25	1934
+06F03	AMG-333	Others		Others	25	1935
+06G03	PF-06282999	Others		Others	25	1936
+06H03	TCS-OX2-29	GPCR & G Protein		OX Receptor	25	1937
+06A04	PCI 29732	Protein Tyrosine Kinase		BTK	25	1938
+06B04	AZD7648	DNA Damage		DNA-PK	25	1939
+06C04	PDD00017273	Others		Others	25	1940
+06D04	FF-10101	Angiogenesis		FLT3	25	1941
+06E04	4-IPP	Immunology & Inflammation		Immunology & Inflammation related	25	1942
+06F04	SIB 1757	Neuronal Signaling		GluR	25	1943
+06G04	ETC-206 (AUM 001)	MAPK		MNK	25	1944
+06H04	G150	Others		Others	25	1945
+06A05	SC-560	Immunology & Inflammation		COX	25	1946
+06B05	TED-347	Stem Cells &  Wnt		Hippo pathway	25	1947
+06C05	Verdiperstat	Metabolism		Peroxidases	25	1948
+06D05	Tubastatin A TFA	Epigenetics		HDAC	25	1949
+06E05	BI 894999	Epigenetics		Epigenetic Reader Domain	25	1950
+06F05	JSH-150	Cell Cycle		CDK	25	1951
+06G05	Orelabrutinib	Angiogenesis		BTK	25	1952
+06H05	MLi-2	Autophagy		LRRK2	25	1953
+06A06	IRAK4-IN-1	Immunology & Inflammation		IRAK	25	1954
+06B06	ML277	Transmembrane Transporters		Potassium Channel	25	1955
+06C06	VX-150	Transmembrane Transporters		Sodium Channel	25	1956
+06D06	CYM-5520	GPCR & G Protein		S1P Receptor	25	1957
+06E06	CBA (TRPM4-IN-5)	Transmembrane Transporters		TRP Channel	25	1958
+06F06	CPI-455	Epigenetics		Histone Demethylase	25	1959
+06G06	IU1-47	Ubiquitin		DUB	25	1960
+06H06	Sulfopin	Others		Others	25	1961
+06A07	CITCO	Metabolism		CAR	25	1962
+06B07	Pizuglanstat (TAS-205)	Metabolism		PGDS	25	1963
+06C07	Tegoprazan	Transmembrane Transporters		ATPase	25	1964
+06D07	Gemigliptin	Proteases		DPP-4	25	1965
+06A08	Palbociclib (PD-0332991) HCl	Cell Cycle		CDK	25	1966
+06B08	Palbociclib (PD0332991) Isethionate	Cell Cycle		CDK	25	1967
+06C08	Sodium Monofluorophosphate	Others		phosphatase	25	1968
+06D08	Eflornithine hydrochloride hydrate	Metabolism		Decarboxylase	25	1969
+06E08	LDN-193189 2HCl	TGF-beta/Smad		TGF-beta/Smad	25	1970
+06F08	MCC950(CP-456773)	Immunology & Inflammation		Immunology & Inflammation related	25	1971
+06G08	bpV (HOpic)	Others		PTEN	25	1972
+06A09	Erlotinib HCl (OSI-744)	Protein Tyrosine Kinase		Autophagy,EGFR	25	1973
+06B09	TAE684 (NVP-TAE684)	Protein Tyrosine Kinase		ALK	25	1974
+06C09	SGX-523	Protein Tyrosine Kinase		c-Met	25	1975
+06D09	Neratinib (HKI-272)	Protein Tyrosine Kinase		EGFR,HER2	25	1976
+06E09	(-)-Huperzine A (HupA)	Neuronal Signaling		GluR,AChR	25	1977
+06F09	CX-5461	DNA Damage		DNA/RNA Synthesis	25	1978
+06G09	MK-8776 (SCH 900776)	Cell Cycle		CDK,Chk	25	1979
+06H09	CCT137690	Cell Cycle		Aurora Kinase	25	1980
+06A10	Capmatinib (INCB28060)	Protein Tyrosine Kinase		c-Met	25	1981
+06B10	Torin 1	PI3K/Akt/mTOR		Autophagy,mTOR	25	1982
+06C10	pomaglumetad (LY404039)	Neuronal Signaling		GluR	25	1983
+06D10	Branaplam (LMI070)	Others		Others	25	1984
+06E10	EPZ005687	Epigenetics		Histone Methyltransferase	25	1985
+06F10	XL388	PI3K/Akt/mTOR		mTOR	25	1986
+06G10	GSK126	Epigenetics		Histone Methyltransferase	25	1987
+06H10	Tazemetostat (EPZ-6438)	Epigenetics		Histone Methyltransferase	25	1988
+06A11	GSK343	Epigenetics		Histone Methyltransf	25	1989
+06B11	ISRIB (trans-isomer)	Apoptosis		PERK	25	1990
+06C11	A-1210477	Apoptosis		Bcl-2	25	1991
+06D11	BLU9931	Angiogenesis		FGFR	25	1992
+06E11	Otenabant (CP-945598) HCl	GPCR & G Protein		Cannabinoid Receptor	25	1993
+06F11	FGF401	Protein Tyrosine Kinase		FGFR	25	1994
+06G11	Lazertinib (YH25448,GNS-1480)	Protein Tyrosine Kinase		EGFR	25	1995

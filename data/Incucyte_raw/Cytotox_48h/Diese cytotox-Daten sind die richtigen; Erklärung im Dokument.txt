@@ -1,0 +1,4 @@
+Diese Daten enthalten den 48h Zeitpunkt der Cytotox-Messungen vom 10.11.2023 und 16.11.2023 (20 Platten, alle außer Platte 1, 16, 20, 22, 24), sowie 08.12.2023 und 25.01.2024 (Platten 1, 16, 20, 22, 24).
+Bei den letzten fünf Zeitpunkten liegt das erste und zweite Replikat weit auseinander, da Kontaminationen im Labor waren. Daher wurde eine neue Platte aus dem Freezer genommen, 
+einmal mit Medium verdünnt (und für das AdV eine Woche vorher benutzt) und für eine Woche eingefroren und dann genutzt, 
+sodass die freeze-thaw cycles der jeweils zweiten Replikate der beiden Experimente relativ identisch sind.
