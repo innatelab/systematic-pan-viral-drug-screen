@@ -1,3 +1,0 @@
-Vessel Name: 20221203_AlHe_InCu_VSV_Round2_PlateCTRL
-Date Time	Elapsed	(Empty)	DMSO außen 0.1%	DMSO innen 0.1%	IFN außen 100 U/ml	IFN innen 100 U/ml	(Empty) (Std Err Img)	DMSO außen 0.1% (Std Err Img)	DMSO innen 0.1% (Std Err Img)	IFN außen 100 U/ml (Std Err Img)	IFN innen 100 U/ml (Std Err Img)
-03.12.2022 12:26:00	0	17,82422	15,95984	17,56709	0,3296282	0,08789537	1,829547	4,144002	2,230418	0,2961226	0,04075334
